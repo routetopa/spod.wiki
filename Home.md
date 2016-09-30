@@ -1,4 +1,4 @@
 Welcome to the spod wiki! <br>
 
 
-All release notes: [[Releases Notes]] 
+List of all release notes: [[Release-Notes-List]] 
