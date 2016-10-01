@@ -7,7 +7,7 @@ Among the relevant features of “Nash”:
 ***
 ## Major features: 
 
-* Migration of SPOD project (source code ) towards  Git Hub platform, an open source software (https://github.com/routetopa/) 
+* **Migration of SPOD project** (source code ) towards  Git Hub platform, an open source software (https://github.com/routetopa/) 
  1. Source code of the project
  2. Initial analysis of the feedback previously sent.
 * Cocreation room:  a new management of the services allows to re-connect each service when they are shut down.
