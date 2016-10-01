@@ -30,5 +30,3 @@ Major features:
 
 ** Agora: in admin panel rename the agora for each room
 (Issy Feedback, September 16th, 2016) (Taiga #316)
-
-***
