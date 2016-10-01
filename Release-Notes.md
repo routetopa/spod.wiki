@@ -16,7 +16,7 @@ Among the relevant features of “Nash”:
   (Issy Feedback, September 2016) (GitHub #8)
 
 ## Minor features and improvements
-* SPOD profile page and registration form: user registration with new data   (Year of birth (age),  Marital status (single, widower, marrried, divorced) and the household, information (number of kids) , Employment status (employed, unemployed, student, pensioner etc) , Residence (city district), Education level
+* **SPOD profile page **and registration form: user registration with new data   (Year of birth (age),  Marital status (single, widower, marrried, divorced) and the household, information (number of kids) , Employment status (employed, unemployed, student, pensioner etc) , Residence (city district), Education level
 
  (Warsaw meeting in May 24-25, 2016) (GitHub #14)
 
