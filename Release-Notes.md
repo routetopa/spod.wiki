@@ -3,7 +3,9 @@
 The Social Platform for Open Data (SPOD) allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
 It will not have any significant feature but only minor bug fixing and importing SPOD source code to GitHub.
 Among the relevant features of “Nash”: 
-Major features: 
+
+***
+
 ## Major features: 
 
 * Migration of SPOD project (source code ) towards  Git Hub platform, an open source software (https://github.com/routetopa/ ) 
