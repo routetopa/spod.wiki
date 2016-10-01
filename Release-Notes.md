@@ -29,6 +29,5 @@ Among the relevant features of “Nash”:
 ** Member : available only (English and Italian versions)
 ** Internationalization: Delete the flag to denote Language 
 (OKF, Prato Meeting feedback, September, 16th 2016) 
-
 ** Agora: in admin panel rename the agora for each room
 (Issy Feedback, September 16th, 2016) (Taiga #316)
