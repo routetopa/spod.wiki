@@ -13,6 +13,7 @@ Among the relevant features of “Nash”:
 * Cocreation room:  a new management of the services allows to re-connect each service when they are shut down.
 
   (Groningen Feedback, July 7th 2016) ([Issue #11](https://github.com/routetopa/spod/issues/11))
+
   (Issy Feedback, September 2016) ([Issue #8](https://github.com/routetopa/spod/issues/8))
 
 ## Minor features and improvements
