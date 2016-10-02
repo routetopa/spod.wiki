@@ -27,7 +27,7 @@ Among the relevant features of “Nash”:
 * **Quick Helper online**
 1. Cocreation: a question mark in the co-creation room (also in data and knolwdge)  describe what you can do in the co-creation room (English and Italian versions)
 
-   (Groningen Feedback,  July 7th 2016) ([Issue #11](https://github.com/routetopa/spod/issues/11))
+   (Groningen Feedback,  July 7th 2016) ([Issue #13](https://github.com/routetopa/spod/issues/13))
 2. Member: available only (English and Italian versions)
 
 * **Internationalization**: Delete the flag to denote Language 
