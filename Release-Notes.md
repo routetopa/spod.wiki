@@ -12,22 +12,22 @@ Among the relevant features of “Nash”:
  2. Initial analysis of the feedback previously sent.
 * Cocreation room:  a new management of the services allows to re-connect each service when they are shut down.
 
-  (Groningen Feedback, July 7th 2016) (GitHub #11)
-  (Issy Feedback, September 2016) (GitHub #8)
+  (Groningen Feedback, July 7th 2016) ([Issue #11](https://github.com/routetopa/spod/issues/11))
+  (Issy Feedback, September 2016) ([Issue #8](https://github.com/routetopa/spod/issues/8))
 
 ## Minor features and improvements
 * **SPOD profile page** and registration form: user registration with new data   (Year of birth (age),  Marital status (single, widower, marrried, divorced) and the household, information (number of kids) , Employment status (employed, unemployed, student, pensioner etc) , Residence (city district), Education level.
 
- (Warsaw meeting in May 24-25, 2016) (GitHub #14)
+ (Warsaw meeting in May 24-25, 2016) ([Issue #14](https://github.com/routetopa/spod/issues/14))
 * **Data policy** (only English version)
 * **Agora**:  update the dates in Agora 
 
-(Issy Feedback, September 2016) (GitHub #5)
+(Issy Feedback, September 2016) ([Issue #5](https://github.com/routetopa/spod/issues/5))
 
 * **Quick Helper online**
 1. Cocreation: a question mark in the co-creation room (also in data and knolwdge)  describe what you can do in the co-creation room (English and Italian versions)
 
-   (Groningen Feedback,  July 7th 2016) (GitHub #11)
+   (Groningen Feedback,  July 7th 2016) ([Issue #11](https://github.com/routetopa/spod/issues/11))
 2. Member: available only (English and Italian versions)
 
 * **Internationalization**: Delete the flag to denote Language 
