@@ -16,10 +16,12 @@ Among the relevant features of “Nash”:
   (Issy Feedback, September 2016) (GitHub #8)
 
 ## Minor features and improvements
-* **SPOD profile page** and registration form: user registration with new data   (Year of birth (age),  Marital status (single, widower, marrried, divorced) and the household, information (number of kids) , Employment status (employed, unemployed, student, pensioner etc) , Residence (city district), Education level
+* **SPOD profile page** and registration form: user registration with new data   (Year of birth (age),  Marital status (single, widower, marrried, divorced) and the household, information (number of kids) , Employment status (employed, unemployed, student, pensioner etc) , Residence (city district), Education level.
+
  (Warsaw meeting in May 24-25, 2016) (GitHub #14)
 * **Data policy** (only English version)
 * **Agora**:  update the dates in Agora 
+
 (Issy Feedback, September 2016) (GitHub #5)
 
 * **Quick Helper online**
@@ -29,6 +31,8 @@ Among the relevant features of “Nash”:
 2. Member: available only (English and Italian versions)
 
 * **Internationalization**: Delete the flag to denote Language 
+
    (OKF, Prato Meeting feedback, September, 16th 2016) 
-* **Agora**: in admin panel rename the agora for each room
+* **Agora**: in admin panel, it is oissible to rename each room in Agora
+
    (Issy Feedback, September 16th, 2016) (Taiga #316)
