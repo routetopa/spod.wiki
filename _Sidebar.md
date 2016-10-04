@@ -1,4 +1,4 @@
 * [HOME](https://github.com/routetopa/spod/wiki)
- * [Getting Started](http://ocos.it)
- * [Manuals](http://ocos.it)
-   * [Install](http://ocos.it)
+ * [Getting Started]()
+ * [Manuals]()
+   * [Install](https://github.com/routetopa/spod/wiki/SPOD-Installation)
