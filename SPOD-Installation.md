@@ -57,11 +57,11 @@ In your Apache HTML/PHP root directory create ad Datalet-Ecosystem-Provider dire
 inside this directory:
 
 * Clone COMPONENTS project 
- * `git clone http://service.routetopa.eu:7480/WebCompDev/COMPONENTS.git`
+ * `git clone https://github.com/routetopa/deep-components.git`
 * Clone DEEP project 
- * `git clone http://service.routetopa.eu:7480/isislab/DEEP.git`
+ * `git clone https://github.com/routetopa/deep.git`
 * Clone DEEPCLIENT project 
- * `git clone http://service.routetopa.eu:7480/isislab/DEEPCLIENT.git`
+ * `git clone https://github.com/routetopa/deep-client.git`
 * Configure DEEP project: Edit file configuration.xml in DEEP directory
 
    ```xml
@@ -80,30 +80,30 @@ inside this directory:
 ## Install SPOD
 * Place in ow_plugins directory
 * Clone ODE plugin
-  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_ode.git ./ode]`
+  * `git clone https://github.com/routetopa/spod-plugin-ode.git ./ode`
 * Clone OPEN ID CONNECT plugin
-  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_openid_connect.git ./openid`
+  * `git clone https://github.com/routetopa/spod-plugin-openid.git ./openid`
 * Clone MySpace plugin
-  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_private_room.git ./spodpr`
+  * `git clone https://github.com/routetopa/spod-plugin-myspace.git ./spodpr`
 * Clone AGORA plugin
-  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_public_room.git ./spodpublic`
+  * `git clone https://github.com/routetopa/spod-plugin-agora.git ./spodpublic`
 * Clone OPEN WALL plugin 
-  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_open_wall.git ./openwall`
+  * `git clone https://github.com/routetopa/spod-plugin-openwall.git ./openwall`
 * Clone TCHAT plugin
-  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_tchat.git ./tchat`
+  * `git clone https://github.com/routetopa/spod-plugin-tchat.git ./tchat`
 * Clone WIDGET plugin
-  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_widgets.git ./widgets`
+  * `git clone https://github.com/routetopa/spod-plugin-widgets.git ./widgets`
 * Clone Notification System plugin
-  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_notification_system.git ./notification_system`
+  * `git clone https://github.com/routetopa/spod-plugin-notification-system.git ./notification_system`
 * Clone SPOD API plugin
-  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_api.git ./apodapi`
+  * `git clone https://github.com/routetopa/spod-plugin-api.git ./spodapi`
 * Clone AGORA EXPORTER plugin
-  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_agora_exporter.git ./agora_exporter`
+  * `git clone https://github.com/routetopa/spod-plugin-agora-exporter.git ./agora_exporter`
 * Clone Cocreatrion plugin
-  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_cocreation.git ./cocreation`
+  * `git clone https://github.com/routetopa/spod-plugin-cocreation.git ./cocreation`
 * Clone SPOD theme 
   * `cd /var/www/html/ow_themes`
-  * `git clone http://service.routetopa.eu:7480/isislab/spod_theme_matter.git ./spod_theme_matter`
+  * `git clone https://github.com/routetopa/spod-theme-matter.git ./spod_theme_matter`
 * Set-up a cronjob that opens `http://YOUR_SITE/ow_cron/run.php
 * Place in ow_plugins/notification_system/static/script directory
   * `sudo sh install_spod_notification_service.sh`
