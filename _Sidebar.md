@@ -1,8 +1,3 @@
-[HOME](http://www.google.it)
-
-[MANUALS]
-..*[INSTALLATION](http://www.google.it)
-
 1. First ordered list item
 2. Another item
 ⋅⋅* Unordered sub-list. 
