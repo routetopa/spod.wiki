@@ -1,6 +1,13 @@
 # From Zero to SPOD
 A full guide for SPOD installation
 
+## Index
+*SPOD Requirements
+*Install OXWALL
+*Install DEEP
+*Install SPOD
+*Configure SPOD
+
 ## SPOD Requirements
 * Linux (this guided is tested on [ubuntu-14.04.5-server-amd64](http://releases.ubuntu.com/14.04.5/ubuntu-14.04.5-server-amd64.iso))
 
@@ -104,6 +111,9 @@ inside this directory:
 * Clone SPOD theme 
   * `cd /var/www/html/ow_themes`
   * `git clone https://github.com/routetopa/spod-theme-matter.git ./spod_theme_matter`
+
+# Configure SPOD
+
 * Set-up a cronjob that opens `http://YOUR_SITE/ow_cron/run.php
 * Place in ow_plugins/notification_system/static/script directory
   * `sudo sh install_spod_notification_service.sh`
