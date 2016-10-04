@@ -2,4 +2,4 @@
 
 [MANUALS]
 
-*[INSTALLATION](http://www.google.it)
+..*[INSTALLATION](http://www.google.it)
