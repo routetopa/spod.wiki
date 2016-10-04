@@ -33,3 +33,110 @@ A full guide for SPOD installation
 
 * NPM
  * `sudo apt-get install npm`
+
+* Git shell client
+
+* GitHub account
+
+* Root access on local machine
+
+## Install OXWALL
+
+* Download [OXWALL](https://developers.oxwall.com/download) archive
+* Unzip the archive in your Apache HTML/PHP root directory
+* Create SPOD database 
+ * `mysql -u root -pyour_password_here -e “CREATE DATABASE SPOD”`
+* Change oxwall file user owner to www-data (or wathever is your php user)
+ * `sudo chown www-data:www-data -R /var/www/html`
+* Browse to http://your_machine_address/install
+* Complete the Oxwall installation wizard
+
+## Install DEEP
+In your Apache HTML/PHP root directory create ad Datalet-Ecosystem-Provider directory,
+`mkdir Datalet-Ecosystem-Provider` 
+inside this directory:
+
+* Clone COMPONENTS project 
+ * `git clone http://service.routetopa.eu:7480/WebCompDev/COMPONENTS.git`
+* Clone DEEP project 
+ * `git clone http://service.routetopa.eu:7480/isislab/DEEP.git`
+* Clone DEEPCLIENT project 
+ * `git clone http://service.routetopa.eu:7480/isislab/DEEPCLIENT.git`
+* Configure DEEP project: Edit file configuration.xml in DEEP directory
+
+   ```xml
+<configuration>
+    <deep_datalet_configuration>
+      <components_repository_url_reference>DATALETS_REPOSITORY_URL</components_repository_url_reference>
+    </deep_datalet_configuration>
+
+    <deep_controllets_configuration>
+        <components_repository_url_reference>CONTROLLETS_REPOSITORY_URL</components_repository_url_reference>
+    </deep_controllets_configuration>
+
+</configuration>
+   ```
+
+## Install SPOD
+* Place in ow_plugins directory
+* Clone ODE plugin
+  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_ode.git ./ode]`
+* Clone OPEN ID CONNECT plugin
+  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_openid_connect.git ./openid`
+* Clone MySpace plugin
+  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_private_room.git ./spodpr`
+* Clone AGORA plugin
+  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_public_room.git ./spodpublic`
+* Clone OPEN WALL plugin 
+  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_open_wall.git ./openwall`
+* Clone TCHAT plugin
+  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_tchat.git ./tchat`
+* Clone WIDGET plugin
+  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_widgets.git ./widgets`
+* Clone Notification System plugin
+  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_notification_system.git ./notification_system`
+* Clone SPOD API plugin
+  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_api.git ./apodapi`
+* Clone AGORA EXPORTER plugin
+  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_agora_exporter.git ./agora_exporter`
+* Clone Cocreatrion plugin
+  * `git clone http://service.routetopa.eu:7480/isislab/spod_plugin_cocreation.git ./cocreation`
+* Clone SPOD theme 
+  * `cd /var/www/html/ow_themes`
+  * `git clone http://service.routetopa.eu:7480/isislab/spod_theme_matter.git ./spod_theme_matter`
+* Set-up a cronjob that opens `http://YOUR_SITE/ow_cron/run.php
+* Place in ow_plugins/notification_system/static/script directory
+  * `sudo sh install_spod_notification_service.sh`
+    * on menu select 1
+* Place in ow_plugins/cocreation/static/script/etherpad directory
+  * `sudo sh install_etherpad.sh`
+    * on menu select 1
+* Place in ow_plugins/cocreation/static/script/ethesheet directory
+  * `sudo sh install_ethersheet.sh`
+    * on menu select 1
+* Reboot the machine
+* Login as spodadmin/xxxxxxx
+* Install the following plug-ins:
+  * SPOD Open Data Enabler
+  * SPOD OpenID Connect
+  * SPOD Private Room
+  * SPOD Public Room
+  * SPOD Open Wall
+  * SPOD THREADED CHAT
+  * SPOD Widgets
+  * SPOD Notification System
+  * SPOD APIs
+  * SPOD AGORA EXPORTER
+  * Co-Creation Space for Knowledge and Data
+* Configure SPOD Open Data Enabler
+  * DEEP URL [mandatory]: URL of DEEP service
+  * DEEP DATALET LIST [mandatory]: URL of DEEP datalet list service
+  * DEEP CLIENT [mandatory]: URL of deepClient.js
+  * POLYMER WEBCOMPONENT [mandatory]: URL of webcomponents-lite.js
+  * OPEN DATA PROVIDER: Dataset provider base addresss (coma separated)
+  * ORGANIZATION [only for CKAN]: Name of the selected organization
+* CONFIGURE SPOD Private Room
+  * COMPONENTS URL [mandatory]: URL of DEEP COMPONENTS
+* SPOD Open Wall
+  * Add relevant Open Data Provider URL and click on “Create cache”
+* Activate SPOD Theme
