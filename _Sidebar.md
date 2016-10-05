@@ -2,7 +2,7 @@
  * [Getting Started](https://github.com/routetopa/spod/wiki/Getting-Started)
    * [Install](https://github.com/routetopa/spod/wiki/SPOD-Installation)
  * [Architecture]()
-    * [Oxwall]()
+    * [Oxwall](https://github.com/routetopa/spod/wiki/OXWALL)
     * [Plugins]()
       * [ODE]() 
     * [Controllets]()
