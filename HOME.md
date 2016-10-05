@@ -1,1 +1,10 @@
-https://github.com/routetopa/spod/wiki/SPODhttps://github.com/routetopa/spod/wiki/SPOD
+* [SPOD](https://github.com/routetopa/spod/wiki/SPOD)
+ * [Getting Started](https://github.com/routetopa/spod/wiki/Getting-Started)
+   * [Install](https://github.com/routetopa/spod/wiki/SPOD-Installation)
+ * [Architecture](https://github.com/routetopa/spod/wiki/Architecture)
+    * [Oxwall](https://github.com/routetopa/spod/wiki/OXWALL)
+    * [Plugins]()
+      * [ODE]() 
+    * [Controllets]()
+    * [Datalets]()
+ * [Release Note](https://github.com/routetopa/spod/wiki/Release-Notes) 
