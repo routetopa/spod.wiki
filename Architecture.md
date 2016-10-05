@@ -31,7 +31,7 @@ Oxwall is written in PHP based on MVC design pattern. It is created to power onl
 
 **Oxwall MVC model**
 
-Oxwall architecture follow the Model View Controller and Front Controller design patterns, as shown in figure.
+Oxwall architecture follow the Model View Controller and Front Controller design patterns, as shown in figure below.
 
 ![Oxwall MVC model](https://github.com/routetopa/spod/blob/master/images/oxwall_mvc_model.png)
 
