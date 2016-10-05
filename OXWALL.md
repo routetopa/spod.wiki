@@ -1,5 +1,3 @@
-# OXWALL
-
 Oxwall is a free and Open Source Software (FOSS) written in PHP based on MVC design pattern. It is
 created to power online social networks and community-enabled websites for various purposes. Oxwall project
 is developed and curated by Oxwall Foundation. Oxwall provides all the classical mechanism of social networks.
