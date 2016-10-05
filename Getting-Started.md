@@ -1,1 +1,6 @@
-Here we'll collect all the guide for SPOD installation and configuration and user and administrator guide. Since we're still developing SPOD the information here can change quickly.
+Here we'll collect:
+ * SPOD installation and configuration guide.
+ * User manual.
+ * Administrator guide. 
+
+Since we're still developing SPOD the information here can change quickly.
