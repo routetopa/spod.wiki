@@ -2,4 +2,5 @@
  * [Getting Started]()
    * [Install](https://github.com/routetopa/spod/wiki/SPOD-Installation)
  * [Plugins]()
-   * [ODE]()   
+   * [ODE]()  
+ * [Release Note]() 
