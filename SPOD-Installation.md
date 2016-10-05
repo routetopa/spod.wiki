@@ -1,14 +1,13 @@
-# From Zero to SPOD
 A full guide for SPOD installation
 
-## Index
+### Index
 * [SPOD Requirements](#SPOD-requirements)
 * [Install OXWALL](#install-oxwall)
 * [Install DEEP](#install-deep)
 * [Install SPOD](#install-spod)
 * [Configure SPOD](#configure-spod)
 
-## SPOD Requirements
+### SPOD Requirements
 * Linux (this guided is tested on [ubuntu-14.04.5-server-amd64](http://releases.ubuntu.com/14.04.5/ubuntu-14.04.5-server-amd64.iso))
 
 * Apache Web Server (local installation)
@@ -61,7 +60,7 @@ A full guide for SPOD installation
 
 * Root access on local machine
 
-## Install OXWALL
+### Install OXWALL
 
 * Download [OXWALL](https://developers.oxwall.com/download) archive
 * Unzip the archive in your Apache HTML/PHP root directory
@@ -76,7 +75,7 @@ A full guide for SPOD installation
 * Browse to http://your_machine_address/install
 * Complete the Oxwall installation wizard
 
-## Install DEEP
+### Install DEEP
 In your Apache HTML/PHP root directory create a `Datalet-Ecosystem-Provider` (you can use a different directory name) and clone the [components](https://github.com/routetopa/deep-components), [deep](https://github.com/routetopa/deep) and [deepclient](https://github.com/routetopa/deep-client) repositories.
 ```bash
 mkdir Datalet-Ecosystem-Provider
@@ -100,7 +99,7 @@ Edit `configuration.xml` in `Datalet-Ecosystem-Provider` directory:
 </configuration>
 ```
 
-## Install SPOD
+### Install SPOD
 Go to the Oxwall directory clone the SPOD plugins and theme repositories.
 ```bash
 cd ow_plugins
