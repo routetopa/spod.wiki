@@ -124,20 +124,19 @@ git clone https://github.com/routetopa/spod-theme-matter.git spod-theme-matter
 * Set-up a cronjob that opens `http://YOUR_SITE/ow_cron/run.php` every minute (use `wget`, for instance)
 * Go to Oxwall directory and run:
   ```bash
-  pushd ow_plugins/notification_system/static/script
+  > ow_plugins/notification_system/static/script
   sudo sh install_spod_notification_service.sh
   # select 1 on menu
-  popd
+ 
   
-  pushd ow_plugins/cocreation/static/script/etherpad
+  > ow_plugins/cocreation/static/script/etherpad
   sudo sh install_etherpad.sh
   # select 1 on menu
-  popd
   
-  pushd ow_plugins/cocreation/static/script/ethersheet
+  
+  > ow_plugins/cocreation/static/script/ethersheet
   sudo sh install_ethersheet.sh
   # on menu select 1
-  popd
   ```
 
 * Reboot the machine
