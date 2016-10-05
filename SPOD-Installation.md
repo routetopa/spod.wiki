@@ -118,7 +118,7 @@ git clone https://github.com/routetopa/spod-plugin-cocreation.git cocreation
 cd ../ow_themes
 git clone https://github.com/routetopa/spod-theme-matter.git spod-theme-matter
 ```
-# Configure SPOD
+### Configure SPOD
 
 * Set-up a cronjob that opens `http://YOUR_SITE/ow_cron/run.php` every minute (use `wget`, for instance)
 * Go to Oxwall directory and run:
