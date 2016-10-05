@@ -1,1 +1,1 @@
- 
+Here we'll collect all the guide for SPOD installation and configuration and user and administrator guide. Since we're still developing SPOD the information here can change quickly.
