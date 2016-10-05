@@ -12,34 +12,48 @@ A full guide for SPOD installation
 * Linux (this guided is tested on [ubuntu-14.04.5-server-amd64](http://releases.ubuntu.com/14.04.5/ubuntu-14.04.5-server-amd64.iso))
 
 * Apache Web Server (local installation)
-  * `sudo apt-get install apache2`
-
-* Enable Apache mod-rewrite
-  * `sudo a2enmod rewrite`
-  * `sudo vim /etc/apache2/apache2.conf`
-  * Locate the <Directory /var/www/> section and change AllowOverride value to All, the section will look like this:
-
-        ```xml
-        <Directory /var/www/>
-            Options Indexes FollowSymLinks
-            AllowOverride All
-            Require all granted
-        </Directory>
-         ```
-  * `sudo service apache2 restart`
+  ```bash
+  sudo apt-get install apache2
+  ```
+  
+  * Enable Apache mod-rewrite
+  ```bash
+  sudo a2enmod rewrite
+  sudo vim /etc/apache2/apache2.conf
+  ```
+    
+  * Locate the `<Directory /var/www/>` section and change `AllowOverride` value to `All`, the section will look like this:
+  ```xml
+  <Directory /var/www/>
+    Options Indexes FollowSymLinks
+    AllowOverride All
+    Require all granted
+  </Directory>
+  ```
+    
+  * Restart Apache
+  ```bash
+  sudo service apache2 restart
+  ```
 
 * MySql Server (local or remote installation) (Take note of your root password)
-  * `sudo apt-get install mysql-server`
+  ```bash
+  sudo apt-get install mysql-server
+  ```
 
-* Install PHP and all the required PHP module
- * `sudo apt-get install php5`
- * `sudo apt-get install php5-gd`
- * `sudo apt-get install php5-mysql`
- * `sudo apt-get install php5-curl`
- * `sudo service apache2 restart`
+* PHP and all the required PHP module
+  ```bash
+  sudo apt-get install php5
+  sudo apt-get install php5-gd
+  sudo apt-get install php5-mysql
+  sudo apt-get install php5-curl
+  sudo service apache2 restart
+  ````
 
 * NPM
- * `sudo apt-get install npm`
+  ```bash
+  sudo apt-get install npm
+  ```
 
 * Git shell client
 
@@ -52,78 +66,80 @@ A full guide for SPOD installation
 * Download [OXWALL](https://developers.oxwall.com/download) archive
 * Unzip the archive in your Apache HTML/PHP root directory
 * Create SPOD database 
- * `mysql -u root -pyour_password_here -e “CREATE DATABASE SPOD”`
+  ```bash
+  mysql -u root -pyour_password_here -e "CREATE DATABASE SPOD"
+  ```
 * Change oxwall file user owner to www-data (or wathever is your php user)
- * `sudo chown www-data:www-data -R /var/www/html`
+  ```bash
+  sudo chown www-data:www-data -R /var/www/html
+  ```
 * Browse to http://your_machine_address/install
 * Complete the Oxwall installation wizard
 
 ## Install DEEP
-In your Apache HTML/PHP root directory create ad Datalet-Ecosystem-Provider directory,
-`mkdir Datalet-Ecosystem-Provider` 
-inside this directory:
-
-* Clone COMPONENTS project 
- * `git clone https://github.com/routetopa/deep-components.git`
-* Clone DEEP project 
- * `git clone https://github.com/routetopa/deep.git`
-* Clone DEEPCLIENT project 
- * `git clone https://github.com/routetopa/deep-client.git`
-* Configure DEEP project: Edit file configuration.xml in DEEP directory
-
-   ```xml
+In your Apache HTML/PHP root directory create a `Datalet-Ecosystem-Provider` (you can use a different directory name) and clone the [components](https://github.com/routetopa/deep-components), [deep](https://github.com/routetopa/deep) and [deepclient](https://github.com/routetopa/deep-client) repositories.
+```bash
+mkdir Datalet-Ecosystem-Provider
+cd Datalet-Ecosystem-Provider
+git clone https://github.com/routetopa/deep-components.git
+git clone https://github.com/routetopa/deep.git
+git clone https://github.com/routetopa/deep-client.git
+```
+Edit `configuration.xml` in `Datalet-Ecosystem-Provider` directory: 
+```xml
 <configuration>
-    <deep_datalet_configuration>
-      <components_repository_url_reference>DATALETS_REPOSITORY_URL</components_repository_url_reference>
-    </deep_datalet_configuration>
 
-    <deep_controllets_configuration>
-        <components_repository_url_reference>CONTROLLETS_REPOSITORY_URL</components_repository_url_reference>
-    </deep_controllets_configuration>
+  <deep_datalet_configuration>
+    <components_repository_url_reference>DATALETS_REPOSITORY_URL</components_repository_url_reference>
+  </deep_datalet_configuration>
+  
+  <deep_controllets_configuration>
+    <components_repository_url_reference>CONTROLLETS_REPOSITORY_URL</components_repository_url_reference>
+  </deep_controllets_configuration>
 
 </configuration>
-   ```
+```
 
 ## Install SPOD
-* Place in ow_plugins directory
-* Clone ODE plugin
-  * `git clone https://github.com/routetopa/spod-plugin-ode.git ./ode`
-* Clone OPEN ID CONNECT plugin
-  * `git clone https://github.com/routetopa/spod-plugin-openid.git ./openid`
-* Clone MySpace plugin
-  * `git clone https://github.com/routetopa/spod-plugin-myspace.git ./spodpr`
-* Clone AGORA plugin
-  * `git clone https://github.com/routetopa/spod-plugin-agora.git ./spodpublic`
-* Clone OPEN WALL plugin 
-  * `git clone https://github.com/routetopa/spod-plugin-openwall.git ./openwall`
-* Clone TCHAT plugin
-  * `git clone https://github.com/routetopa/spod-plugin-tchat.git ./tchat`
-* Clone WIDGET plugin
-  * `git clone https://github.com/routetopa/spod-plugin-widgets.git ./widgets`
-* Clone Notification System plugin
-  * `git clone https://github.com/routetopa/spod-plugin-notification-system.git ./notification_system`
-* Clone SPOD API plugin
-  * `git clone https://github.com/routetopa/spod-plugin-api.git ./spodapi`
-* Clone AGORA EXPORTER plugin
-  * `git clone https://github.com/routetopa/spod-plugin-agora-exporter.git ./agora_exporter`
-* Clone Cocreatrion plugin
-  * `git clone https://github.com/routetopa/spod-plugin-cocreation.git ./cocreation`
-* Clone SPOD theme 
-  * `cd /var/www/html/ow_themes`
-  * `git clone https://github.com/routetopa/spod-theme-matter.git ./spod_theme_matter`
+Go to the Oxwall directory clone the SPOD plugins and theme repositories.
+```bash
+cd ow_plugins
+git clone https://github.com/routetopa/spod-plugin-ode.git ode
+git clone https://github.com/routetopa/spod-plugin-openid.git openid
+git clone https://github.com/routetopa/spod-plugin-myspace.git spodpr
+git clone https://github.com/routetopa/spod-plugin-agora.git spodpublic
+git clone https://github.com/routetopa/spod-plugin-openwall.git openwall
+git clone https://github.com/routetopa/spod-plugin-tchat.git tchat
+git clone https://github.com/routetopa/spod-plugin-widgets.git widgets
+git clone https://github.com/routetopa/spod-plugin-notification-system.git notification_system
+git clone https://github.com/routetopa/spod-plugin-api.git spodapi
+git clone https://github.com/routetopa/spod-plugin-agora-exporter.git agora_exporter
+git clone https://github.com/routetopa/spod-plugin-cocreation.git cocreation
 
+cd ../ow_themes
+git clone https://github.com/routetopa/spod-theme-matter.git spod-theme-matter
+```
 # Configure SPOD
 
-* Set-up a cronjob that opens `http://YOUR_SITE/ow_cron/run.php
-* Place in ow_plugins/notification_system/static/script directory
-  * `sudo sh install_spod_notification_service.sh`
-    * on menu select 1
-* Place in ow_plugins/cocreation/static/script/etherpad directory
-  * `sudo sh install_etherpad.sh`
-    * on menu select 1
-* Place in ow_plugins/cocreation/static/script/ethesheet directory
-  * `sudo sh install_ethersheet.sh`
-    * on menu select 1
+* Set-up a cronjob that opens `http://YOUR_SITE/ow_cron/run.php` every minute (use `wget`, for instance)
+* Go to Oxwall directory and run:
+  ```bash
+  pushd ow_plugins/notification_system/static/script
+  sudo sh install_spod_notification_service.sh
+  # select 1 on menu
+  popd
+  
+  pushd ow_plugins/cocreation/static/script/etherpad
+  sudo sh install_etherpad.sh
+  # select 1 on menu
+  popd
+  
+  pushd ow_plugins/cocreation/static/script/ethersheet
+  sudo sh install_ethersheet.sh
+  # on menu select 1
+  popd
+  ```
+
 * Reboot the machine
 * Login as spodadmin/xxxxxxx
 * Install the following plug-ins:
