@@ -2,13 +2,13 @@
 A full guide for SPOD installation
 
 ## Index
-* [SPOD Requirements](#requirements)
-* [Install OXWALL](#install_oxwall)
-* [Install DEEP](#install_deep)
-* [Install SPOD](#install_spod)
-* [Configure SPOD](#configure_spod)
+* [SPOD Requirements](#SPOD-requirements)
+* [Install OXWALL](#install-oxwall)
+* [Install DEEP](#install-deep)
+* [Install SPOD](#install-spod)
+* [Configure SPOD](#configure-spod)
 
-## SPOD Requirements(#requirements)
+## SPOD Requirements
 * Linux (this guided is tested on [ubuntu-14.04.5-server-amd64](http://releases.ubuntu.com/14.04.5/ubuntu-14.04.5-server-amd64.iso))
 
 * Apache Web Server (local installation)
@@ -61,7 +61,7 @@ A full guide for SPOD installation
 
 * Root access on local machine
 
-## Install OXWALL(#install_oxwall)
+## Install OXWALL
 
 * Download [OXWALL](https://developers.oxwall.com/download) archive
 * Unzip the archive in your Apache HTML/PHP root directory
