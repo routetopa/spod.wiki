@@ -5,6 +5,7 @@
     * [Oxwall](https://github.com/routetopa/spod/wiki/OXWALL)
     * [Plugins]()
       * [ODE]() 
+      * [WIDGETS]()
     * [Controllets]()
     * [Datalets]()
  * [Release Note](https://github.com/routetopa/spod/wiki/Release-Notes) 
