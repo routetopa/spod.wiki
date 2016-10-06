@@ -1,0 +1,1 @@
+The ["SPOD Agora Exporter"](https://github.com/routetopa/spod-plugin-agora-exporter) allows administrators to export comments and datalets from Agora rooms.
