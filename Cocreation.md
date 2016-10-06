@@ -1,0 +1,1 @@
+The ["SPOD CoCreation"](https://github.com/routetopa/spod-plugin-cocreation) plugin allows user to collaborate in creating shared knowledge and datasets.
