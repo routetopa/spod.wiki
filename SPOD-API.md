@@ -1,0 +1,1 @@
+The ["SPOD API"](https://github.com/routetopa/spod-plugin-api) plugin provides interoperability between SPOD and TET.
