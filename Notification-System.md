@@ -1,0 +1,1 @@
+The ["SPOD Notification System"](https://github.com/routetopa/spod-plugin-notification-system) is used by several SPOD plugins for real-time notifications and back-end features.
