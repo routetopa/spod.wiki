@@ -1,0 +1,1 @@
+The ["SPOD Open Data Enabler"](https://github.com/routetopa/spod-plugin-ode) plugin enables the use of datalets and data providers in SPOD.
