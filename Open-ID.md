@@ -1,0 +1,1 @@
+The ["SPOD OpenID"](https://github.com/routetopa/spod-plugin-openid) plugin enables users' authentication via an OpenID endpoint.
