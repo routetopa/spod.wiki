@@ -40,4 +40,3 @@ The datalet life-cycle in SPOD can be described in the following way:
 
 <div align="center"><img src="https://github.com/routetopa/spod/blob/master/images/datalet_lifecycle.png" height="400"></div>
 
-A repositiory of [datalets and controllets](https://github.com/routetopa/deep-components).
