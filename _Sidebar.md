@@ -3,7 +3,7 @@
    * [SPOD Installation](https://github.com/routetopa/spod/wiki/SPOD-Installation)
  * [Architecture](https://github.com/routetopa/spod/wiki/Architecture)
     * [Oxwall](https://github.com/routetopa/spod/wiki/OXWALL)
-    * [Plugins]()
+    * [Plugins](https://github.com/routetopa/spod/wiki/Plugins)
       * [Agora](https://github.com/routetopa/spod/wiki/Agora)
       * [Cocreation](https://github.com/routetopa/spod/wiki/Cocreation)
       * [Notification System](https://github.com/routetopa/spod/wiki/Notification-System)
