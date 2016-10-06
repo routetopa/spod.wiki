@@ -1,0 +1,1 @@
+The ["SPOD Agorà"](https://github.com/routetopa/spod-plugin-agora) plugin enables discussion within public rooms called Agorà (an ancient greek word for "gathering place").
