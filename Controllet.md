@@ -1,0 +1,1 @@
+A controllet is a view controller WC that implements control behaviour like form, slider, etc. It generally uses a set of Polymer core elements realizing a more complex component using composition paradigm. This kind of WC is used to design and develop SPOD functionalities.
