@@ -1,1 +1,1 @@
-aa
+SPOD is based on the Oxwall architecture, and is customized for our purposes through the implementation of plugins and is personalized through the themes.
