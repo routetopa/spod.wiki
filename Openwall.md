@@ -1,0 +1,1 @@
+The ["SPOD Openwall"](https://github.com/routetopa/spod-plugin-openwall) plugin serves as front page for SPOD.
