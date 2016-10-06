@@ -18,7 +18,7 @@
       * [TCHAT](https://github.com/routetopa/spod/wiki/TCHAT)
     * [Theme](https://github.com/routetopa/spod/wiki/Theme)
       * [SPOD Theme](https://github.com/routetopa/spod/wiki/SPOD-Theme)
-    * [Components]()
+    * [Components](https://github.com/routetopa/spod/wiki/Components)
       * [Controllets](https://github.com/routetopa/spod/wiki/Controllet)
       * [Datalets](https://github.com/routetopa/spod/wiki/Datalets)
  * [Release Note](https://github.com/routetopa/spod/wiki/Release-Notes) 
