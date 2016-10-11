@@ -128,12 +128,12 @@ git clone https://github.com/routetopa/spod-theme-matter.git spod-theme-matter
   # select 1 on menu
  
   
-  > ow_plugins/cocreation/static/script/etherpad
+  > ow_plugins/cocreation/static/scripts/etherpad
   sudo sh install_etherpad.sh
   # select 1 on menu
   
   
-  > ow_plugins/cocreation/static/script/ethersheet
+  > ow_plugins/cocreation/static/scripts/ethersheet
   sudo sh install_ethersheet.sh
   # on menu select 1
   ```
