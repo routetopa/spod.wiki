@@ -69,7 +69,7 @@ A full guide for SPOD installation
   mysql -u root -pyour_password_here -e "CREATE DATABASE SPOD"
   ```
 * Change oxwall file user owner to www-data (or wathever is your php user)
-  ```bash
+  ```
   sudo chown www-data:www-data -R /var/www/html
   ```
 * Browse to http://your_machine_address/install
