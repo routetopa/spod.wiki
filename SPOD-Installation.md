@@ -84,7 +84,7 @@ git clone https://github.com/routetopa/deep-components.git
 git clone https://github.com/routetopa/deep.git
 git clone https://github.com/routetopa/deep-client.git
 ```
-Edit `configuration.xml` in `Datalet-Ecosystem-Provider` directory: 
+Edit `configuration.xml` in `Datalet-Ecosystem-Provider/deep` directory: 
 ```xml
 <configuration>
 
