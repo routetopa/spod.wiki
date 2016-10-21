@@ -116,7 +116,7 @@ git clone https://github.com/routetopa/spod-plugin-agora-exporter.git agora_expo
 git clone https://github.com/routetopa/spod-plugin-cocreation.git cocreation
 
 cd ../ow_themes
-git clone https://github.com/routetopa/spod-theme-matter.git spod-theme-matter
+git clone https://github.com/routetopa/spod-theme-matter.git spod_theme_matter
 ```
 ### Configure SPOD
 
