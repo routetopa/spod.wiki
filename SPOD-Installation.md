@@ -75,7 +75,7 @@ A full guide for SPOD installation
   ```
   sudo chown www-data:www-data -R /var/www/html
   ```
-* Browse to http://your_machine_address/install
+* Browse to http://your_machine_address/INSTALL.txt
 * Complete the Oxwall installation wizard
 
 ### Install DEEP
