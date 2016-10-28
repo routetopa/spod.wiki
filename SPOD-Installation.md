@@ -79,13 +79,15 @@ A full guide for SPOD installation
 * Complete the Oxwall installation wizard
 
 ### Install DEEP
-In your Apache HTML/PHP root directory create a `Datalet-Ecosystem-Provider` (you can use a different directory name) and clone the [components](https://github.com/routetopa/deep-components), [deep](https://github.com/routetopa/deep) and [deepclient](https://github.com/routetopa/deep-client) repositories.
+In your Apache HTML/PHP root directory create a `Datalet-Ecosystem-Provider` (you can use a different directory name) and three subdirectories `COMPONENTS`, `DEEP` and `DEEPCLIENT` than clone respectively the [components](https://github.com/routetopa/deep-components), [deep](https://github.com/routetopa/deep) and [deepclient](https://github.com/routetopa/deep-client) repositories.
 ```bash
 mkdir Datalet-Ecosystem-Provider
-cd Datalet-Ecosystem-Provider
-git clone https://github.com/routetopa/deep-components.git
-git clone https://github.com/routetopa/deep.git
-git clone https://github.com/routetopa/deep-client.git
+cd Datalet-Ecosystem-Provider/COMPONENTS
+sudo git clone https://github.com/routetopa/deep-components.git
+cd ../DEEP
+sudo git clone https://github.com/routetopa/deep.git
+cd ../DEEPCLIENT
+sudo git clone https://github.com/routetopa/deep-client.git
 ```
 Edit `configuration.xml` in `Datalet-Ecosystem-Provider/deep` directory: 
 ```xml
