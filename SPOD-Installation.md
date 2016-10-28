@@ -64,10 +64,13 @@ A full guide for SPOD installation
 
 * Download [OXWALL](https://developers.oxwall.com/download) archive
 * Unzip the archive in your Apache HTML/PHP root directory
-* Create SPOD database 
+* Create SPOD database
+
+  ```bash
+  mysql -u root -p
+  create database spod;
   ```
-  mysql -u root -pyour_password_here -e "CREATE DATABASE SPOD"
-  ```
+
 * Change oxwall file user owner to www-data (or wathever is your php user)
   ```
   sudo chown www-data:www-data -R /var/www/html
