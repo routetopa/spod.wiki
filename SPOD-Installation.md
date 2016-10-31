@@ -160,8 +160,6 @@ git clone https://github.com/routetopa/spod-theme-matter.git spod_theme_matter
   * DEEP DATALET LIST [mandatory]: URL of DEEP datalet list service
   * DEEP CLIENT [mandatory]: URL of deepClient.js
   * POLYMER WEBCOMPONENT [mandatory]: URL of webcomponents-lite.js
-  * OPEN DATA PROVIDER: Dataset provider base addresss (coma separated)
-  * ORGANIZATION [only for CKAN]: Name of the selected organization
 * CONFIGURE SPOD Private Room
   * COMPONENTS URL [mandatory]: URL of DEEP COMPONENTS
 * SPOD Open Wall
