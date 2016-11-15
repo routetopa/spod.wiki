@@ -23,6 +23,6 @@ Among the relevant features of “Okul”:
 * Controllet: Map with null fields
 (Dublin pre-workshop demo Feedback, October 2016) ([99])
 * Internationalization 
-(Issy feedback , October 2016) ([18], [20], [21])
+(Issy feedback , October 2016) ([18](https://github.com/routetopa/spod/issues/18) [18], [20], [21])
 (Prato feedback, November 2016 ) ([108])
 
