@@ -14,15 +14,19 @@ Among the relevant features of “Okul”:
 
 ## Minor features and improvements
 * My space:  fixed bug “Datalets disappear in ‘MySpace’ room”
-(Dublin pre-workshop demo Feedback, October 2016) ([98]) 
+(Dublin pre-workshop demo Feedback, October 2016) ([98]
+***
+) 
 * Agora:
 * Enhancement user interface in the comment in the room
-(Dublin pre-workshop demo, Prato and Issy Feedback, October 2016) ([19], [78])
+(Dublin pre-workshop demo, Prato and Issy Feedback, October 2016) ([19````], [78])
 * Open Wall, Feedbacks, What’s new: Enhancements 
 (Prato feedback , October 2016) ([18], [20], [21], [92], [93], [94], [95], [96])
 * Controllet: Map with null fields
 (Dublin pre-workshop demo Feedback, October 2016) ([99])
 * Internationalization 
-(Issy feedback , October 2016) ([18](https://github.com/routetopa/spod/issues/18) [18], [20], [21])
+(Issy feedback , October 2016) ([18](https://github.com/routetopa/spod/issues/18), [20], [21])
 (Prato feedback, November 2016 ) ([108])
 
+
+***
