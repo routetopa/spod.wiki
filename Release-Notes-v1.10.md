@@ -19,14 +19,14 @@ Among the relevant features of “Okul”:
 ) 
 * Agora:
 * Enhancement user interface in the comment in the room
-(Dublin pre-workshop demo, Prato and Issy Feedback, October 2016) ([19````], [78])
+(Dublin pre-workshop demo, Prato and Issy Feedback, October 2016) ([19] (https://github.com/routetopa/spod/issues/19), [78] (https://github.com/routetopa/spod/issues/78))
 * Open Wall, Feedbacks, What’s new: Enhancements 
-(Prato feedback , October 2016) ([18], [20], [21], [92], [93], [94], [95], [96])
+(Prato feedback , October 2016) ([18] (https://github.com/routetopa/spod/issues/18), [20] (https://github.com/routetopa/spod/issues/20), [21] (https://github.com/routetopa/spod/issues/21), [92] (https://github.com/routetopa/spod/issues/92), [93] (https://github.com/routetopa/spod/issues/93), [94] (https://github.com/routetopa/spod/issues/94), [95] (https://github.com/routetopa/spod/issues/95), [96] (https://github.com/routetopa/spod/issues/96))
 * Controllet: Map with null fields
-(Dublin pre-workshop demo Feedback, October 2016) ([99])
+(Dublin pre-workshop demo Feedback, October 2016) ([99] (https://github.com/routetopa/spod/issues/99))
 * Internationalization 
 (Issy feedback , October 2016) ([18](https://github.com/routetopa/spod/issues/18), [20] (https://github.com/routetopa/spod/issues/20), [21] (https://github.com/routetopa/spod/issues/21))
-(Prato feedback, November 2016 ) ([108])
+(Prato feedback, November 2016 ) ([108] (https://github.com/routetopa/spod/issues/108))
 
 
 ***
