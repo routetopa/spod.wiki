@@ -26,7 +26,7 @@ Among the relevant features of “Okul”:
 (Dublin pre-workshop demo Feedback, October 2016) ([99] (https://github.com/routetopa/spod/issues/99))
 * Internationalization 
 (Issy feedback , October 2016) ([18](https://github.com/routetopa/spod/issues/18), [20] (https://github.com/routetopa/spod/issues/20), [21] (https://github.com/routetopa/spod/issues/21))
-(Prato feedback, November 2016 )# # `` ([108] (https://github.com/routetopa/spod/issues/108))
+(Prato feedback, November 2016 ) ([108] (https://github.com/routetopa/spod/issues/108))
 
 
 
