@@ -26,7 +26,14 @@ Among the relevant features of “Okul”:
 (Dublin pre-workshop demo Feedback, October 2016) ([99] (https://github.com/routetopa/spod/issues/99))
 * Internationalization 
 (Issy feedback , October 2016) ([18](https://github.com/routetopa/spod/issues/18), [20] (https://github.com/routetopa/spod/issues/20), [21] (https://github.com/routetopa/spod/issues/21))
-(Prato feedback, November 2016 ) ([108] (https://github.com/routetopa/spod/issues/108))
+(Prato feedback, November 2016 )# # `` ([108] (https://github.com/routetopa/spod/issues/108))
+
 
 
 ***
+SPOD 1.10 requires:
+* to clear the browser’cache ,  more details are available at http://www.wikihow.com/Clear-Your-Browser%27s-Cache.  
+* Delete each datalet created with previous  versions in the “My space”. 
+***
+
+
