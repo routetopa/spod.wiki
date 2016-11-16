@@ -31,6 +31,7 @@ Among the relevant features of “Okul”:
 
 
 ***
+## Notes
 SPOD 1.10 requires:
 * to clear the browser’cache ,  more details are available at [How to Clear Your Browser's Cache](http://www.wikihow.com/Clear-Your-Browser%27s-Cache).  
 * Delete each datalet created with previous  versions in the “My space”.
