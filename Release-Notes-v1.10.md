@@ -4,7 +4,7 @@ The Social Platform for Open Data (SPOD) allows easy discussions, effective co-c
 It will not have any significant feature but only minor bug fixing and importing SPOD source code to GitHub.
 Among the relevant features of “Okul”:
 ***
-## Major features: 
+## Major features
 1. **Cocreation**: a new User Interface design with refactoring   
 (feedback from extensive use in Hetor project, June-October  2016)
 2. **Privacy settings**: it is now possible to configure the SPOD so that Agora rooms are visible (read-only) from an unauthenticated user. By default, the situation is the same as before, i.e., the rooms are visible only to authenticated users, but it is possible to change it in the admin plugin, per site. 
