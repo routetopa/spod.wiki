@@ -16,7 +16,7 @@
       * [ODE](https://github.com/routetopa/spod/wiki/ODE) 
       * [Widgets](https://github.com/routetopa/spod/wiki/WIDGETS)
       * [TCHAT](https://github.com/routetopa/spod/wiki/TCHAT)
-      * [Blogs](https://github.com/routetopa/spod-plugin-blog)
+      * [Blogs](https://github.com/routetopa/spod/wiki/Blogs)
     * [Theme](https://github.com/routetopa/spod/wiki/Theme)
       * [SPOD Theme](https://github.com/routetopa/spod/wiki/SPOD-Theme)
     * [Components](https://github.com/routetopa/spod/wiki/Components)
