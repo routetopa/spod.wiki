@@ -1,4 +1,4 @@
-# SPOD "[Okul](https://en.wikipedia.org/wiki/Pi_Capricorni)" (v. 1.10) (November 15th 2016 )
+# SPOD "[Okul](https://en.wikipedia.org/wiki/Pi_Capricorni)" (v. 1.10) (November 15th 2016)
 
 The Social Platform for Open Data (SPOD) allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
 It will not have any significant feature but only minor bug fixing and importing SPOD source code to GitHub.
