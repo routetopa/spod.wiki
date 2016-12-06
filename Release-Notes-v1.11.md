@@ -86,7 +86,8 @@ All updated  Pilots platforms, also Groningen platform updated from version 1.4 
 
 ## Note
 SPOD 1.10 requires:
-•	To clear the browser’cache ,  more details are available at http://www.wikihow.com/Clear-Your-Browser%27s-Cache.  
-•	Delete each datalet created with previous versions in the “My space”. 
+ * To clear the browser’cache ,  more details are available at http://www.wikihow.com/Clear-Your-Browser%27s-Cache.  
+ * Delete each datalet created with previous versions in the “My space”. 
+
 Some screenshots of the main features in “Polaris” (v.1.11) follow:
 
