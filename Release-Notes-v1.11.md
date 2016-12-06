@@ -39,49 +39,52 @@ Re-send verification e-mail if user lose it
  (Issy feedback, September 2016) (GitHub #10, #135)
 
 * Cocreation data room
-+ Default  User Interface  in cocreation data room to display the  sheet to create the dataset on the left side and the discussion on the right side    
-(Prato feedback, November 2016, GitHub #151)
+  * Default  User Interface  in cocreation data room to display the  sheet to create the dataset on the left side and the discussion on the right side.
+    (Prato feedback, November 2016, GitHub #151)
 
-** A long title of the room shifts the list of invited users under.
-(Prato feedback, November 2016, GitHub #148)
+  * A long title of the room shifts the list of invited users under.
+    (Prato feedback, November 2016, GitHub #148)
 
-** Search of a user inside the cocreation is case insensitive.
-(Prato feedback, November 2016, GitHub #146)
+   * Search of a user inside the cocreation is case insensitive.
+    (Prato feedback, November 2016, GitHub #146)
 
-** A List of the cocreated dataset shows a badge on the owner avatar in the user column ( #137)
+* A **List of the cocreated dataset** shows a badge on the owner avatar in the user column ( #137)
 
-** Controllet: first step organization of resources in dataset (consisting of possibly several resources), showing a drop down list with all resources.
+* **Controllet**: first step organization of resources in dataset (consisting of possibly several resources), showing a drop down list with all resources.
 (Prato feedback, November 2016, #117)
 
-** Helper online for Cocreation: the white question mark, on the top right side of the SPOD platform,  displays a quick user guide for cocreation, cocreation data and knowledge (available in English and Italian languages) 
+* **Helper online for Cocreation**: the white question mark, on the top right side of the SPOD platform,  displays a quick user guide for cocreation, cocreation data and knowledge (available in English and Italian languages) 
 (Groningen feedback July 11 2016, #13 )
 
-##Fixed bugs
-•	Cocreation data room: 
-o	Export and import features works fine with all resolution and zooms 
-(Prato feedback, November 2016, #112)
-o	A new code refactoring for the “Add new user” feature to improve  the insertion of a new user to  the room
-(Prato feedback, November 2016, #90)
-o	Duplicated member when a data room created: a user can invite himself
-(Prato feedback, November 2016, #106)
-o	The search of a user inside the Cocreation is case sensitive
-(Prato feedback, November 2016, #146)
-o	A long title of the room modify the User Interface
-(Prato feedback, November 2016, #148)
-o	List of co-created datasets: the "copy link" does not work  ( #142)
-•	Controllet
-o	Pagination in Controllet does not navigate through search results 
-(#143)
-•	Cocreation knowledge room
-o	White spaces  appears  between texts in IDEA, OUTCOME and EXPLORE documents  
-(Den Haag feedback in pilot session in November 23th 2016, GithHub #152)
-o	Agora: encoding  " (double quote) in "comments graph" 
-(Prato feedback, #114, Issy feedback #4)
-Upgraded SPOD platforms:
+## Fixed bugs
+ * **Cocreation data room**: 
+     * Export and import features works fine with all resolution and zooms 
+       (Prato feedback, November 2016, #112)
+     * A new code refactoring for the “Add new user” feature to improve  the insertion of a new user to  the room
+       (Prato feedback, November 2016, #90)
+     * Duplicated member when a data room created: a user can invite himself
+       (Prato feedback, November 2016, #106)
+     * The search of a user inside the Cocreation is case sensitive
+       (Prato feedback, November 2016, #146)
+      * A long title of the room modify the User Interface
+        (Prato feedback, November 2016, #148)
+      * List of co-created datasets: the "copy link" does not work  ( #142)
+ * **Controllet**
+      * Pagination in Controllet does not navigate through search results 
+        (#143)
+ * **Cocreation knowledge room**
+     * White spaces  appears  between texts in IDEA, OUTCOME and EXPLORE documents  
+       (Den Haag feedback in pilot session in November 23th 2016, GithHub #152)
+ * **Agora**: encoding  " (double quote) in "comments graph" 
+     (Prato feedback, #114)
+     (Issy feedback,  #4)
+ * **Upgraded SPOD platforms**
 All updated  Pilots platforms, also Groningen platform updated from version 1.4 to the 1.11 version.
 
 
-Note
+***
+
+## Note
 SPOD 1.10 requires:
 •	To clear the browser’cache ,  more details are available at http://www.wikihow.com/Clear-Your-Browser%27s-Cache.  
 •	Delete each datalet created with previous versions in the “My space”. 
