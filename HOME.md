@@ -25,5 +25,6 @@
  * [Release Note](https://github.com/routetopa/spod/wiki/Release-Notes) 
     * [1.9/Nash](https://github.com/routetopa/spod/wiki/Release-Notes-v1.9)
     * [1.10/Okul](https://github.com/routetopa/spod/wiki/Release-Notes-v1.10)
+    * [1.11/Polaris](https://github.com/routetopa/spod/wiki/Release-Notes-v1.11)
  * [Manual]
     * [1.10/Administrator Guide](https://github.com/routetopa/spod/wiki/Administrator Guide -v1.10)
