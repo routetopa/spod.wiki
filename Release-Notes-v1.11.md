@@ -90,5 +90,5 @@ SPOD 1.10 requires:
  * Delete each datalet created with previous versions in the “My space”. 
 
 Some screenshots of the main features in “Polaris” (v.1.11) follow:
-![Maplet in SPOD](http://service.routetopa.eu:8000/f/86c568f310/)
-<img src="http://service.routetopa.eu:8000/f/86c568f310/" alt="Mountain View" style="width:304px;height:228px;">
+![Maplet in SPOD][[http://service.routetopa.eu:8000/f/86c568f310/]]
+
