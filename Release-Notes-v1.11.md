@@ -91,4 +91,4 @@ SPOD 1.10 requires:
 
 Some screenshots of the main features in “Polaris” (v.1.11) follow:
 ![Maplet in SPOD][[http://service.routetopa.eu:8000/f/86c568f310/]]
-
+![Image of Yaktocat](http://service.routetopa.eu:8000/f/86c568f310/)
