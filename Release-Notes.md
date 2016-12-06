@@ -1,2 +1,3 @@
  * [v1.9/Nash](https://github.com/routetopa/spod/wiki/Release-Notes-v1.9) - September 30th 2016 
  * [v1.10/Okul](https://github.com/routetopa/spod/wiki/Release-Notes-v1.10) - November  15th 2016
+ * [v1.11/Polaris](https://github.com/routetopa/spod/wiki/Release-Notes-v1.11) - December  6th 2016
