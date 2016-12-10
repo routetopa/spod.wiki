@@ -27,5 +27,5 @@
     * [1.10/Okul](https://github.com/routetopa/spod/wiki/Release-Notes-v1.10)
     * [1.11/Polaris](https://github.com/routetopa/spod/wiki/Release-Notes-v1.11)]
  * [Video]
-   * [Italian videos] (https://github.com/routetopa/spod/wiki/Italian videos)
-   * [English videos] (https://github.com/routetopa/spod/wiki/English videos)
+   * [Italian videos](https://github.com/routetopa/spod/wiki/Italian videos)
+   * [English videos](https://github.com/routetopa/spod/wiki/English videos)
