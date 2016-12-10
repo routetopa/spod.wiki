@@ -39,9 +39,6 @@ Re-send verification e-mail if user lose it
  (Issy feedback, September 2016) (GitHub #10, #135)
 
 * Cocreation data room
-  * Default  User Interface  in cocreation data room to display the  sheet to create the dataset on the left side and the discussion on the right side.
-    (Prato feedback, November 2016, GitHub #151)
-
   * A long title of the room shifts the list of invited users under.
     (Prato feedback, November 2016, GitHub #148)
 
@@ -85,14 +82,13 @@ All updated  Pilots platforms, also Groningen platform updated from version 1.4 
 ***
 
 ## Note
-SPOD 1.10 requires:
+SPOD 1.11 requires:
  * To clear the browser’cache ,  more details are available at http://www.wikihow.com/Clear-Your-Browser%27s-Cache.  
  * Delete each datalet created with previous versions in the “My space”. 
 
 Some screenshots of the main features in “Polaris” (v.1.11) follow:
 # Integration of multilayer Ancitel map datalet and map creator in SPOD platform:
-
-A new button for map in SPOD: 
+ 
 A new button for map in SPOD: 
 [image](http://service.routetopa.eu:8000/f/86c568f310/)
 
