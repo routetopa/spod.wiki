@@ -1,4 +1,4 @@
-# SPOD "[Nash](https://en.wikipedia.org/wiki/Gamma2_Sagittarii)" (v. 1.9)
+# SPOD "[Nash](https://en.wikipedia.org/wiki/Gamma2_Sagittarii)" (v. 1.9) (September 30, 2016)
 
 The Social Platform for Open Data (SPOD) allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
 It will not have any significant feature but only minor bug fixing and importing SPOD source code to GitHub.
