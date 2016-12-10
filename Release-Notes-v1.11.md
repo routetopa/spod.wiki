@@ -86,12 +86,3 @@ SPOD 1.11 requires:
  * To clear the browser’cache ,  more details are available at http://www.wikihow.com/Clear-Your-Browser%27s-Cache.  
  * Delete each datalet created with previous versions in the “My space”. 
 
-Some screenshots of the main features in “Polaris” (v.1.11) follow:
-# Integration of multilayer Ancitel map datalet and map creator in SPOD platform:
- 
-A new button for map in SPOD: 
-[image](http://service.routetopa.eu:8000/f/86c568f310/)
-
-
-
-![Image of Yaktocat](http://service.routetopa.eu:8000/f/86c568f310/)
