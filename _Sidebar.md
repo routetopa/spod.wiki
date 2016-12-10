@@ -28,4 +28,4 @@
     * [1.11/Polaris](https://github.com/routetopa/spod/wiki/Release-Notes-v1.11)
  * [Video]
    * [Italian videos](https://github.com/routetopa/spod/wiki/Italian videos)
-   * [English videos](https://github.com/routetopa/spod/wiki/English videos)
+    * [English videos](https://github.com/routetopa/spod/wiki/English videos)
