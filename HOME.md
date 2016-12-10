@@ -30,5 +30,5 @@
     * [1.10/Administrator Guide](https://github.com/routetopa/spod/wiki/Administrator Guide -v1.10)
     * [1.10/User Guide](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf)
  * [Video]
-   * [Italian video](https://github.com/routetopa/spod/wiki/Italian video)
-   * [English video](https://github.com/routetopa/spod/wiki/English video)
+    * [Italian video](https://github.com/routetopa/spod/wiki/Italian video)
+    * [English video](https://github.com/routetopa/spod/wiki/English video)
