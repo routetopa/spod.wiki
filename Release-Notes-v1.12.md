@@ -1,5 +1,5 @@
 # SPOD "[Regulus](https://en.wikipedia.org/wiki/Regulus)" (v. 1.12) 
-### (December xxth 2016)
+### (December 21th 2016)
 
 The Social Platform for Open Data (SPOD) allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
 It will not have any significant feature but only minor bug fixing and importing SPOD source code to GitHub.
