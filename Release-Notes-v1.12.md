@@ -33,7 +33,7 @@ A datalet (a new datalet or select a datalet from private space (i.e., My space 
   (Prato Feedback, December 2016 [#164] (https://github.com/routetopa/spod/issues/164))
 * Controllet: first step  is not aligned on TET-Prato provider
   (Prato Feedback, December 2016 [#163] (https://github.com/routetopa/spod/issues/163))
- * My space: problems uploading an excel file
+* My space: problems uploading an excel file
   (Issy Feedback, December 14, 2016, [#167] (https://github.com/routetopa/spod/issues/167))
 
 
