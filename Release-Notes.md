@@ -2,4 +2,4 @@
  * [v1.10/Okul](https://github.com/routetopa/spod/wiki/Release-Notes-v1.10) - November  15th 2016
  * [v1.11/Polaris](https://github.com/routetopa/spod/wiki/Release-Notes-v1.11) - December  6th 2016
  * [v1.12/Regulus](https://github.com/routetopa/spod/wiki/Release-Notes-v1.12) - December  22th 2016
- * [v2.0/Beta] (https://github.com/routetopa/spod/wiki/Release-Notes-v2.0) - Januari  31th 2017
+ * [v2.0/Beta] (https://github.com/routetopa/spod/wiki/Release-Notes-v2.0) - January  31th 2017
