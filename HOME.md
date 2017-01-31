@@ -27,9 +27,11 @@
     * [1.10/Okul](https://github.com/routetopa/spod/wiki/Release-Notes-v1.10)
     * [1.11/Polaris](https://github.com/routetopa/spod/wiki/Release-Notes-v1.11)
     * [1.12/Regulus](https://github.com/routetopa/spod/wiki/Release-Notes-v1.12)
+    * [2.0/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v2.0)
+
  * [Manuals] (https://github.com/routetopa/spod/wiki/Manuals) 
-    * [1.10/Administrator Guide](https://github.com/routetopa/spod/wiki/Administrator Guide -v1.10)
-    * [1.10/User Guide](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf)
+    * [2.0/Administrator Guide](https://github.com/routetopa/spod/wiki/Administrator Guide -v1.10)
+    * [2.0/User Guide](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf)
  * [Video]
     * [Italian videos](https://github.com/routetopa/spod/wiki/Italian videos)
     * [English videos](https://github.com/routetopa/spod/wiki/English videos)
