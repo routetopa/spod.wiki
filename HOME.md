@@ -30,7 +30,7 @@
     * [2.0/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v2.0)
 
  * [Manuals] (https://github.com/routetopa/spod/wiki/Manuals) 
-    * [2.0/Administrator Guide](https://github.com/routetopa/spod/wiki/Administrator Guide -v1.10)
+    * [2.0/Administrator Guide](https://github.com/routetopa/spod/wiki/Administrator Guide)
     * [2.0/User Guide](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf)
  * [Video]
     * [Italian videos](https://github.com/routetopa/spod/wiki/Italian videos)
