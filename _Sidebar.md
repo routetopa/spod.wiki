@@ -1,7 +1,7 @@
 * [SPOD](https://github.com/routetopa/spod/wiki/SPOD)
  * [Getting Started](https://github.com/routetopa/spod/wiki/Getting-Started)
    * [SPOD Installation](https://github.com/routetopa/spod/wiki/SPOD-Installation)
-   * [All-in-one Virtual Machine](https://github.com/routetopa/spod/wiki/The-All-in-one-Virtual-Machine)
+    * [All-in-one Virtual Machine](https://github.com/routetopa/spod/wiki/The-All-in-one-Virtual-Machine)
  * [Architecture](https://github.com/routetopa/spod/wiki/Architecture)
     * [DEEP](https://github.com/routetopa/spod/wiki/DEEP)
     * [Oxwall](https://github.com/routetopa/spod/wiki/OXWALL)
