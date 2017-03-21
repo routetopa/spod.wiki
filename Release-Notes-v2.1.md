@@ -35,3 +35,5 @@ SPOD 2.1 requires:
  * To clear the browser’cache ,  more details are available at http://www.wikihow.com/Clear-Your-Browser%27s-Cache.  
  * Delete each datalet created with previous versions in the “My space”. 
 
+## Attached Release Note
+[Release Note](http://service.routetopa.eu:8000/f/f3fd037312/)
