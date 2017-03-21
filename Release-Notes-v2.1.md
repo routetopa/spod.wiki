@@ -1,0 +1,36 @@
+# SPOD "[Sol](https://https://en.wikipedia.org/wiki/Sun)" (v. 2.1) 
+### (March 21th 2017)
+
+The Social Platform for Open Data (SPOD) allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
+It will not have any significant feature but only minor bug fixing and importing SPOD source code to GitHub.
+
+***
+## Major features
+
+1. **Agora and each public room** have been totally redesigned with a new User Interface.  New features have been introduced such as:
+    * Email Notifications in each discussion room of the Agora
+    * Show relevant, popular, latest and own discussion rooms
+    * Show statistics for views, comments and datalets in each discussion room
+    * Show suggested datasets
+Main new features in discussion room have been introduced such as: 
+    * Enable email Notifications 
+    * Weekly Messages Notifications
+    * Search in the discussion room
+    * A preview of  added datalet in a discussion room 
+    (Issy Feedback, October 5 2016, Taiga #286,GitHub [#22](https://github.com/routetopa/spod/issues/22); 
+    Prato, DenHaag, Groningen, Issy Feedback, GitHub Issue [#179](https://github.com/routetopa/spod/issues/179), [#155](https://github.com/routetopa/spod/issues/155))
+
+2. **Cocreation data room: **:  A very improved cocreation data room that now allows management and uploads of images, search in the data being co-created, maps and images preview and improved performances and stability for large cocreated datasets with pagination
+    
+
+## Main Issues
+ * In the Agora, the export of discussion room for data analyses is not yet available. (GitHub Issue #207)
+ * French translation to complete (Issy feedback, GitHub Issue #200)
+ * Search in the Agora (GitHUb #210)
+
+
+## Note
+SPOD 2.1 requires:
+ * To clear the browser’cache ,  more details are available at http://www.wikihow.com/Clear-Your-Browser%27s-Cache.  
+ * Delete each datalet created with previous versions in the “My space”. 
+
