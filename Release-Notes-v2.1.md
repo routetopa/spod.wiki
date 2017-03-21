@@ -36,4 +36,4 @@ SPOD 2.1 requires:
  * Delete each datalet created with previous versions in the “My space”. 
 
 ## Attached Release Note
-[Release Note](http://service.routetopa.eu:8000/f/f3fd037312/)
+The Release notes are available here: [Release Note](http://service.routetopa.eu:8000/f/f3fd037312/)
