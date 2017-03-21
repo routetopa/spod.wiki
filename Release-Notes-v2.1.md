@@ -20,7 +20,7 @@ Main new features in discussion room have been introduced such as:
     (Issy Feedback, October 5 2016, Taiga #286,GitHub [#22](https://github.com/routetopa/spod/issues/22); 
     Prato, DenHaag, Groningen, Issy Feedback, GitHub Issue [#179](https://github.com/routetopa/spod/issues/179), [#155](https://github.com/routetopa/spod/issues/155))
 
-2. **Cocreation data room: **:  A very improved cocreation data room that now allows management and uploads of images, search in the data being co-created, maps and images preview and improved performances and stability for large cocreated datasets with pagination
+2. **Cocreation data room**:  A very improved cocreation data room that now allows management and uploads of images, search in the data being co-created, maps and images preview and improved performances and stability for large cocreated datasets with pagination
     
 
 ## Main Issues
