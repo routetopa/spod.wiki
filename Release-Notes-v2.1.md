@@ -17,6 +17,7 @@ Main new features in discussion room have been introduced such as:
     * Weekly Messages Notifications
     * Search in the discussion room
     * A preview of  added datalet in a discussion room 
+
     (Issy Feedback, October 5 2016, Taiga #286,GitHub [#22](https://github.com/routetopa/spod/issues/22); 
     Prato, DenHaag, Groningen, Issy Feedback, GitHub Issue [#179](https://github.com/routetopa/spod/issues/179), [#155](https://github.com/routetopa/spod/issues/155))
 
@@ -26,8 +27,7 @@ Main new features in discussion room have been introduced such as:
 ## Main Issues
  * In the Agora, the export of discussion room for data analyses is not yet available. (GitHub Issue #207)
  * French translation to complete (Issy feedback, GitHub Issue #200)
- * Search in the Agora (GitHUb #210)
-
+ * Search in the Agora GitHub Issue [#210](https://github.com/routetopa/spod/issues/210)
 
 ## Note
 SPOD 2.1 requires:
