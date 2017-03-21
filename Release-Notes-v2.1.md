@@ -27,7 +27,7 @@ Main new features in discussion room have been introduced such as:
 ## Main Issues
  * In the Agora, the export of discussion room for data analyses is not yet available. (GitHub [#207](https://github.com/routetopa/spod/issues/207)) 
  * French translation to complete (Issy feedback, GitHub [#200](https://github.com/routetopa/spod/issues/200))
- * Search in the Agora (GitHub [#210](https://github.com/routetopa/spod/issues/210)
+ * Search in the Agora (GitHub [#210](https://github.com/routetopa/spod/issues/210))
 
 ## Note
 SPOD 2.1 requires:
