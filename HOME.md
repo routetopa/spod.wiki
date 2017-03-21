@@ -29,6 +29,7 @@
     * [1.11/Polaris](https://github.com/routetopa/spod/wiki/Release-Notes-v1.11)
     * [1.12/Regulus](https://github.com/routetopa/spod/wiki/Release-Notes-v1.12)
     * [2.0/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v2.0)
+    * [2.1/Sol](https://github.com/routetopa/spod/wiki/Release-Notes-v2.1)
 
  * [Manuals] (https://github.com/routetopa/spod/wiki/Manuals) 
     * [2.0/Administrator Guide](https://github.com/routetopa/spod/wiki/Administrator Guide)
