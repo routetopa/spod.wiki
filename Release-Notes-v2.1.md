@@ -37,3 +37,9 @@ SPOD 2.1 requires:
 
 ## Attached Release Notes
 The Release Notes are available here: [Release Note](http://service.routetopa.eu:8000/f/f3fd037312/)
+
+
+***
+# Agora 
+
+![Agora](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Agora.png)
