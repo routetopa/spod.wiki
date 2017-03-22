@@ -41,5 +41,30 @@ The Release Notes are available here: [Release Note](http://service.routetopa.eu
 
 ***
 # Agora 
-
+* New redesign of Agora with notifications of new posts by email in a discussion room, statistic for views, comments and datalets. 
 ![Agora](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Agora.png)
+* New features in Agora, i.e., show Most relevant, Most popular, Latest and My Agora discussion rooms, number  of unread messages in a discussion room
+![Features in Agora](https://github.com/SPOD-Lab/Deployment/blob/master/Images/AgoraFetaures.png)
+![Features in Agora](https://github.com/SPOD-Lab/Deployment/blob/master/Images/AgoraFetaures-2.png)
+* New features in Agora: Statistics for views, comments, datalets, Suggested Datasets and Email Notification
+![Features in Agora](https://github.com/SPOD-Lab/Deployment/blob/master/Images/AgoraFetaures-2.png)
+# Public room
+* A new design of public room
+![Public Room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublicRoomDesign.png)
+* All features in a public room (i.e., Weekly Messages Notifications, Sentiments, Users and Datalets Graphs Search)
+![Public Room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublicRoomLeftSide.png)
+* Weekly Messages Notifications and Email notifications in discussion room
+![Public Room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublicRoomLMessages.png)
+* Search in a discussion room
+![Public Room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublicRoomSearch.png)
+* Preview of added datalet in a discussion room
+https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublicRoomPreview.png
+# Cocreation data room
+* Uploaded and preview of images, paging  and search  in each dataset 
+https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationImages.png
+***
+https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationImages-2.png
+
+***
+
+https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationPaging.png
