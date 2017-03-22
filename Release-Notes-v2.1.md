@@ -45,7 +45,6 @@ The Release Notes are available here: [Release Note](http://service.routetopa.eu
 ![Agora](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Agora.png)
 * New features in Agora, i.e., show Most relevant, Most popular, Latest and My Agora discussion rooms, number  of unread messages in a discussion room
 ![Features in Agora](https://github.com/SPOD-Lab/Deployment/blob/master/Images/AgoraFetaures.png)
-![Features in Agora](https://github.com/SPOD-Lab/Deployment/blob/master/Images/AgoraFetaures-2.png)
 * New features in Agora: Statistics for views, comments, datalets, Suggested Datasets and Email Notification
 ![Features in Agora](https://github.com/SPOD-Lab/Deployment/blob/master/Images/AgoraFetaures-2.png)
 # Public room
@@ -61,10 +60,10 @@ The Release Notes are available here: [Release Note](http://service.routetopa.eu
 https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublicRoomPreview.png
 # Cocreation data room
 * Uploaded and preview of images, paging  and search  in each dataset 
-https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationImages.png
+![Co creation room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationImages.png)
 ***
-https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationImages-2.png
+![Co creation data room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationImages-2.png)
 
 ***
 
-https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationPaging.png
+![Cocreation data room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationPaging.png)
