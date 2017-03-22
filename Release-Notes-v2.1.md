@@ -60,7 +60,7 @@ The Release Notes are available here: [Release Note](http://service.routetopa.eu
 * Search in a discussion room
 ![Public Room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublicRoomSearch.png)
 * Preview of added datalet in a discussion room
-https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublicRoomPreview.png
+![Preview of datalet](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublicRoomPreview.png)
 # Cocreation data room
 * Uploaded and preview of images, paging  and search  in each dataset 
 ![Co creation room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationImages.png)
