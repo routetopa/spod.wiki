@@ -40,6 +40,9 @@ The Release Notes are available here: [Release Note](http://service.routetopa.eu
 
 
 ***
+# Screenhots
+***
+
 # Agora 
 * New redesign of Agora with notifications of new posts by email in a discussion room, statistic for views, comments and datalets. 
 ![Agora](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Agora.png)
