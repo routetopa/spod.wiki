@@ -32,5 +32,5 @@
     * [2.1/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v2.1)
 
  * [Video]
-   * [Italian videos](https://github.com/routetopa/spod/wiki/Italian videos)
+   * [Italian videos](https://github.com/routetopa/spod/wiki/Italian-videos-for-SPOD-platform)
    * [English videos](https://github.com/routetopa/spod/wiki/English videos)
