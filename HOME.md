@@ -30,6 +30,8 @@
     * [1.12/Regulus](https://github.com/routetopa/spod/wiki/Release-Notes-v1.12)
     * [2.0/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v2.0)
     * [2.1/Sol](https://github.com/routetopa/spod/wiki/Release-Notes-v2.1)
+    * [2.2/Tabit](https://github.com/routetopa/spod/wiki/Release-Notes-v2.2)
+
 
  * [Manuals](https://github.com/routetopa/spod/wiki/Manuals) 
     * [2.1/Administrator Guide](https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/AdministratorGuide_v2.2.pdf)
