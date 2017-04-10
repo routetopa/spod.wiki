@@ -60,4 +60,4 @@ The Release Notes are available here: [Release Note](xxxxxx)
 ![Map in Cocreation data room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MapsCocreation2.2.png)
   * Map Datalet: Map now clusters the markers and shows the number of items in each cluster. 
 ![Cluster of markers in map](https://github.com/SPOD-Lab/Deployment/blob/master/Images/ClusterMarkersMap2_2.2.png)
-
+![Cluster of markers in Museum](https://github.com/SPOD-Lab/Deployment/blob/master/Images/ClusterMarkersMap_2.2.png)
