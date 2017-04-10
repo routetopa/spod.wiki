@@ -1,5 +1,5 @@
 # SPOD "[Tabit](https://en.wikipedia.org/wiki/Pi3_Orionis)" (v. 2.2) 
-### (April 11th 2017)
+### (April 10th 2017)
 
 The Social Platform for Open Data (SPOD) allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
 It will not have any significant feature but only minor bug fixing and importing SPOD source code to GitHub.
@@ -11,7 +11,7 @@ It will not have any significant feature but only minor bug fixing and importing
 
    (End User Advisor Board Suggestion, Meeting March 3rd 2017, Rome, OKF Feedback March 5 2017, GitHub Issue [#201](https://github.com/routetopa/spod/issues/201))
 
-2. **Agora and each public room** have been totally redesigned with a new User Interface. Improvements of  previous features such as:
+2. **Agora and public rooms** have been totally redesigned with a new User Interface, according to several feedback from pilots. Improvements of  features, previously presented, such as:
     * Delete or modify a post/comment: Only the comment owner, or an administrator, can modify and delete comments.
     * Agora export: Administrator panel allows to delete or rename the detail of a discussion room
     * Administration panel allows to analyse  data of each discussion room of the Agora it is possible to export excel  
@@ -20,8 +20,9 @@ It will not have any significant feature but only minor bug fixing and importing
     (Issy Feedback, March 22 2017, GitHub  issue [#215](https://github.com/routetopa/spod/issues/215), [#7](https://github.com/routetopa/spod/issues/7))	
 
 3. **Cocreation data room**: A very improved cocreation data room that now allows:
-    * Images  gallery  
-    * Improvement for map in the cocreated dataset
+    * To add images in a cell, seen also, all together, in an Image  gallery  
+    * Streamlining user interface for map in the cocreated dataset
+4. **Map Datalet**: Map now clusters the markers and shows the number of items in each cluster.
 
 ## Fixed Issues
 * *User Interface* in SPOD: Layout tested resolution at different Screen Resolutions 
@@ -57,3 +58,6 @@ The Release Notes are available here: [Release Note](xxxxxx)
 ![Images gallery in Cocreation data room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/GalleryCocreation2_2.2.png)
   * Improvements  for Maps in cocreated dataset
 ![Map in Cocreation data room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MapsCocreation2.2.png)
+  * Map Datalet: Map now clusters the markers and shows the number of items in each cluster. 
+![Cluster of markers in map](https://github.com/SPOD-Lab/Deployment/blob/master/Images/ClusterMarkersMap2_2.2.png)
+
