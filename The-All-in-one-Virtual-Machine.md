@@ -1,3 +1,8 @@
+> # How to download
+>
+> The *All in one Virtual Machine* is updated very often and it is a very large file.
+> In order to request the latest download link, please send email to **coordinator@routetopa.eu**
+
 Once you have downloaded the All-in-one Virtual Machine containing SPOD, TET and Wordpress, you can follow these instructions to customize it.
 
 1. Update CKAN's redirect on Homepage
@@ -62,8 +67,8 @@ Once you have downloaded the All-in-one Virtual Machine containing SPOD, TET and
 
 1. Update OpenID_Connect's preferences
     ```bash
-mysql -uroot -p spod -e "update ow_base_preference set defaultValue = 'http://<YOUR_URL>/openid/index.php' where \`key\` = 'openidconnect_provider_url';"
-mysql -uroot -p spod -e "update ow_base_preference set defaultValue = 'http://<YOUR_URL>/openid/index.php/logout' where \`key\` =  'openidconnect_logout_url';"
+    mysql -uroot -p spod -e "update ow_base_preference set defaultValue = 'http://<YOUR_URL>/openid/index.php' where \`key\` = 'openidconnect_provider_url';"
+    mysql -uroot -p spod -e "update ow_base_preference set defaultValue = 'http://<YOUR_URL>/openid/index.php/logout' where \`key\` =  'openidconnect_logout_url';"
     ```
 
 1. Update Wordpress' URL
