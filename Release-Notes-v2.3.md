@@ -30,3 +30,9 @@ It will not have any significant feature but only minor bug fixing and importing
 * Notification from Agora: not to the commenter (GitHub Issue [#240](https://github.com/routetopa/spod/issues/#240)
 
 
+## Attached Release Notes
+The Release Notes are available here: [Release Note](xxxxxx)
+
+## Some screenshots of the main features in “Tabit” (v.2.2) follow:
+### Agora: Mentions in the discussion room: Typing @ symbol, followed by a username, will notify the person so that she/he can access and read the comment. 
+![Mentions in discussion room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/AgoraMentions_v2.3.png) 
