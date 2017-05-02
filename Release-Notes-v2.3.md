@@ -29,3 +29,4 @@ It will not have any significant feature but only minor bug fixing and importing
 * Layout of the new Agora room is taking too space in vertical (GitHub #243)
 * Notification from Agora: not to the commenter (GitHub Issue [#240](https://github.com/routetopa/spod/issues/#240)
 
+
