@@ -1,0 +1,31 @@
+# SPOD "[Unukalhai](https://en.wikipedia.org/wiki/Alpha_Serpentis)" (v. 2.3) 
+### (May 03th 2017)
+
+The Social Platform for Open Data (SPOD) allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
+It will not have any significant feature but only minor bug fixing and importing SPOD source code to GitHub.
+
+***
+## Major features
+
+1. **Agora and public rooms**: Improvements in discussion room:
+     * Mentions in the discussion room: Typing @ symbol, followed by a username, will notify the person so that she/he can 
+     access and read the comment
+2. **Cocreation data room**: A very improved cocreation data room that now allows notification activity for new messages in discussion room and for a new created room:
+     * Configure e-mail notification for Administrator: the administrator  will be notified for each new cocreated room in 
+ SPOD and activities in the discussion room in Cocreation data room.
+     * Configure e-mail notification for users (e.g., Immediately, Every day and Every month): each user will be notified  
+      when a new message is added in the discussion room
+      (Issy Feedback, GitHub Issue #233
+3. **Datalet with data grouping**: Datalets (only with “large” datasets) now introduce a slider to allow the user to filter in/out and zooming. Grouping is activated when there are many data points in the chart and it increases performance it makes it easier to spot trends in a chart.
+(Prato Feedback, GitHub Issue #249) 
+     * Cocreation data room in Admin dashboard:
+     * Private cocreated rooms are now visible only for the administrator of the SPOD platform
+
+## Minor features
+* Updated Quick helper  
+(Issy Feedback, GitHub Issue #235)
+
+## Fixed Issues
+* Layout of the new Agora room is taking too space in vertical (GitHub #243)
+* Notification from Agora: not to the commenter (GitHub #240)
+
