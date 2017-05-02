@@ -34,5 +34,18 @@ It will not have any significant feature but only minor bug fixing and importing
 The Release Notes are available here: [Release Note](xxxxxx)
 
 ## Some screenshots of the main features in “Tabit” (v.2.2) follow:
-### Agora: Mentions in the discussion room: Typing @ symbol, followed by a username, will notify the person so that she/he can access and read the comment. 
+### Agora
+*  **Mentions in the discussion room**: Typing @ symbol, followed by a username, will notify the person so that she/he can access and read the comment. 
 ![Mentions in discussion room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/AgoraMentions_v2.3.png) 
+
+### Large datsets in Datalets: 
+* Datalets introduce slider to allow the user to filter in/out  and zooming with large datasets. 
+
+### Notification in Cocreation:
+A new feature allows notification activity for new messages in discussion room and for a new created room:
+* Configure e-mail notification for Administrator: the administrator will be notified for each new cocreated room in SPOD and activities in the discussion room in Cocreation data room
+* Configure e-mail notification for users (e.g., Immediately, Every day and Every month)
+
+### Cocreation data room in Admin dashboard
+* Private cocreated rooms are visible for the administrator of the SPOD platform
+
