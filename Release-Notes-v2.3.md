@@ -10,14 +10,17 @@ It will not have any significant feature but only minor bug fixing and importing
 1. **Agora and public rooms**: Improvements in discussion room:
      * Mentions in the discussion room: Typing @ symbol, followed by a username, will notify the person so that she/he can 
      access and read the comment
+
    (Issy Feedback, GitHub Issue [#29](https://github.com/routetopa/spod/issues/#29)
 2. **Cocreation data room**: A very improved cocreation data room that now allows notification activity for new messages in discussion room and for a new created room:
      * Configure e-mail notification for Administrator: the administrator  will be notified for each new cocreated room in 
  SPOD and activities in the discussion room in Cocreation data room.
      * Configure e-mail notification for users (e.g., Immediately, Every day and Every month): each user will be notified  
-      when a new message is added in the discussion room
+      when a new message is added in the discussion room 
+
       (Issy Feedback, GitHub Issue [#233](https://github.com/routetopa/spod/issues/#233)
 3. **Datalet with data grouping**: Datalets (only with “large” datasets) now introduce a slider to allow the user to filter in/out and zooming. Grouping is activated when there are many data points in the chart and it increases performance it makes it easier to spot trends in a chart.
+
 (Prato Feedback, GitHub Issue [#249](https://github.com/routetopa/spod/issues/#249)) 
      * Cocreation data room in Admin dashboard:
      * Private cocreated rooms are now visible only for the administrator of the SPOD platform
