@@ -28,6 +28,7 @@ It will not have any significant feature but only minor bug fixing and importing
 ## Minor features
 * Updated Quick helper  
 (Issy Feedback, GitHub Issue [#235](https://github.com/routetopa/spod/issues/#235))
+* Updated [Administrator Guide](https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/AdministratorGuide_20170503_v2.3.pdf) and [User Guide](https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/TestingManual_20170502_v2.3_en.pdf). 
 
 ## Fixed Issues
 * Layout of the new Agora room is taking too space in vertical (GitHub #243)
@@ -55,8 +56,6 @@ A new feature allows notification activity for new messages in discussion room a
 * Configure e-mail notification for users (e.g., Immediately, Every day and Every month)
 
 ![Notification for user](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationNotifications_2_v2.3.png)
-
-
 
 ### Cocreation data room in Admin dashboard
 * Private cocreated rooms are visible for the administrator of the SPOD platform
