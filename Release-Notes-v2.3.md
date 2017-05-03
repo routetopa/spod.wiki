@@ -57,4 +57,4 @@ A new feature allows notification activity for new messages in discussion room a
 
 ### Cocreation data room in Admin dashboard
 * Private cocreated rooms are visible for the administrator of the SPOD platform
-
+![Admin dashboard in Cocreationdata room] (https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationAdminDashboard_v2.3.png
