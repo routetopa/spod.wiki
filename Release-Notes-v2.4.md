@@ -27,7 +27,7 @@ The Release Notes are available here:[Release Note](xxxxxx)
 ## Notes
     * To clear the browser’cache,  more details are available [here](http://www.wikihow.com/Clear-Your-Browser%27s-Cache).  
 
-How clear browsing data in the cache:
+### How clear browsing data in the cache:
 
 ![Clear cache browser](https://github.com/SPOD-Lab/Deployment/blob/master/Images/ClearCacheBrowser.png)
 
@@ -39,9 +39,9 @@ How clear browsing data in the cache:
 
   2. **Media Slider**
 
-![Slideshow - 1](https://![Slodeshow](https://github.com/SPOD-Lab/Deployment/blob/master/Images/mediaslider-datalet-1.png)
+![Slideshow_1](https://github.com/SPOD-Lab/Deployment/blob/master/Images/mediaslider-datalet-1.png)
 
-![Slideshow - 2](https://github.com/SPOD-Lab/Deployment/blob/master/Images/mediaslider-datalet-2.png)
+![Slideshow_2](https://github.com/SPOD-Lab/Deployment/blob/master/Images/mediaslider-datalet-2.png)
   
   3.  Full screen of a datalet 
 ![Full screen datalet](https://github.com/SPOD-Lab/Deployment/blob/master/Images/datalet-enlarge.png)
