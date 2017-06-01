@@ -16,11 +16,10 @@ It will not have any significant feature but only minor bug fixing and importing
 ## Fixed Issues
 1. Agora
      * On the right side, in French, UI cuts string (Activer les notifications)  (Issy Feedback, GitHub Issue #250)
-     * Double click to open a room (Utrecht Feedback, Github  #266)
-     * Agora: Not clear how the "Sentiment" feature works 
-    (Issy Feedback, GitHub Issue #251)
-     * User graph in Agora with tooltip (GitHub Issue #263)
-     * Controllet: coordinates in a single field reduce the amount of balloons available (GitHub Issue #262)
+     * Double click to open a room (Utrecht Feedback, Github Issue [#266](https://github.com/routetopa/spod/issues/266))
+     * Agora: Not clear how the "Sentiment" feature works (Issy Feedback, GitHub Issue [#251](https://github.com/routetopa/spod/issues/251))
+     * User graph in Agora with tooltip (GitHub Issue [#263] (https://github.com/routetopa/spod/issues/263))
+     * Controllet: coordinates in a single field reduce the amount of balloons available (GitHub Issue [#262](https://github.com/routetopa/spod/issues/262))
 ## Attached Release Notes
 The Release Notes are available here: [Release Note](xxxxxx)
 
