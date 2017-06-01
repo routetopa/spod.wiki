@@ -36,14 +36,14 @@ It will not have any significant feature but only minor bug fixing and importing
 
 
 ## Attached Release Notes
-The Release Notes are available here: [Release Note](xxxxxx)
+The Release Notes are available here: [Release Note](https://github.com/SPOD-Lab/Deployment/blob/master/ReleaseNotes/SPOD_Tabit_ReleaseNotes-20170410.pdf)
 
 ## Some screenshots of the main features in “Tabit” (v.2.2) follow:
 ### Agora
 *  **Mentions in the discussion room**: Typing @ symbol, followed by a username, will notify the person so that she/he can access and read the comment. 
 ![Mentions in discussion room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/AgoraMentions_v2.3.png) 
 
-### Large datsets in Datalets: 
+### Large datasets in Datalets: 
 * Datalets introduce slider to allow the user to filter in/out  and zooming with large datasets. 
 ![Large dataset](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Largedatalets_v2.3.png)
 
