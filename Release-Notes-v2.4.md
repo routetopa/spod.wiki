@@ -22,10 +22,10 @@ It will not have any significant feature but only minor bug fixing and importing
      * User graph in Agora with tooltip (GitHub Issue #263)
      * Controllet: coordinates in a single field reduce the amount of balloons available (GitHub Issue #262)
 ## Attached Release Notes
-The Release Notes are available here:[Release Note](xxxxxx)
+The Release Notes are available here: [Release Note](xxxxxx)
 
-## Notes
-    * To clear the browser’cache,  more details are available [here](http://www.wikihow.com/Clear-Your-Browser%27s-Cache).  
+## **Notes**
+ To clear the browser’cache,  more details are available [here](http://www.wikihow.com/Clear-Your-Browser%27s-Cache).  
 
 ### How clear browsing data in the cache:
 
