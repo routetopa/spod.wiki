@@ -14,10 +14,10 @@ It will not have any significant feature but only minor bug fixing and importing
 2. **Agora  and images**: to each post in a discussion room,  it is possible to upload  an image
       * In a discussion room a new  button allows uploading images
 3.  **Controllet: new datalets and enhancements have been introduced**
-      * __Timeline enables anyone to build visually rich (e.g., images), interactive timelines. 
+      * _Timeline_ enables anyone to build visually rich (e.g., images), interactive timelines. 
 The data items can take place on a single date, or have a start and end date (a range). You can freely move and zoom in the timeline. 
 This visualization allows picking stories with a chronologic narrative, or an evolution of storytelling with pictures.
-      * __Media Slider: a catalogue of media (e.g. images ) with descriptions is available among the SPOD datalets 
+      * _Media Slider_: a catalogue of media (e.g. images ) with descriptions is available among the SPOD datalets 
 4. **Cocreation data room**: a lightweight, high performance web server proxy has been introduced to enhance performance, memory management and to resolve firewall problem.
 Refactor ethersheet server side to improve performance and stability
       * Search of a created data room 
