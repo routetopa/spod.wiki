@@ -53,8 +53,11 @@ The Release Notes are available here: [Release Note](xxxxxx)
 
 ## Some screenshots of the main features in “Vega” (v.2.4) follow:
 ### SPOD shares datalets on social media (e.g., Facebook , Twitter, Google +) 
-How share a posting with datalet  on social media, namely Facebook ,Twitter and Google+, respectively, clicking on the left side of each datalet on the social media button:
-![Share datalet on Facebook](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPOD-Facebook.png)
+How share a posting with datalet  on social media, namely Facebook ,Twitter and Google+, respectively, clicking on the right side of each datalet on the social media button:
+* Share datalet on Facebook
+![Share datalet on Facebook](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPOD-Facebook-v.2.4.png)
+* Share datalet on  Twitter
+![Share datalet on Facebook](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPOD-Twitter-v.2.4.png)
 ### New datalets in Controllet
   1. **Timeline**
 
