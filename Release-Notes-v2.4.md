@@ -18,6 +18,22 @@ It will not have any significant feature but only minor bug fixing and importing
 The data items can take place on a single date, or have a start and end date (a range). You can freely move and zoom in the timeline. 
 This visualization allows picking stories with a chronologic narrative, or an evolution of storytelling with pictures.
       * __Media Slider: a catalogue of media (e.g. images ) with descriptions is available among the SPOD datalets 
+4. **Cocreation data room**: a lightweight, high performance web server proxy has been introduced to enhance performance, memory management and to resolve firewall problem.
+Refactor ethersheet server side to improve performance and stability
+      * Search of a created data room 
+      * Refactoring of a new discussion room
+5. **Compatibility with Ortelio’s Ultraclarity engine**: now it is possible to show data coming from a query to the Ortelio Ultraclarity engine. 
+      * UltraClarity is indexing the full text of 425 documents (PDF, DOC, etc) published in the following repository  
+        (**Prato** Town Council (Italy): http://prato-tet.routetopa.eu 
+      * UltraClarity is indexing the full text of 3,280 documents (PDF, DOC, etc) published in the following repositories  (**Netherland**): "https://www.dataplatform.nl/data" and   "https://data.openstate.eu"
+      * UltraClarity is indexing the full text of 1,463 documents (PDF, DOC, etc) published in the following repositories (Dublin): "https://data.dublinked.ie/dataset" and "http://vmdatagov01.deri.ie:8080/"
+(**Ortelio Feedback**, GitHub Issue #121)
+
+6. Stress/load test for Agora and Cocreation data room 
+ (GitHub Issue [#245](https://github.com/routetopa/spod/issues/245))
+
+
+
 ## Fixed Issues
 1. Agora
      * On the right side, in French, UI cuts string (Activer les notifications)  (Issy Feedback, GitHub Issue #250)
