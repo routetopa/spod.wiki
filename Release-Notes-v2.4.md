@@ -6,13 +6,18 @@ It will not have any significant feature but only minor bug fixing and importing
 
 ***
 ## Major features
-1. **Controllet**
-      * _Timeline_
-
-      * _Mediaslider_
-
-2. **Cocreation data room**
-
+1. **Sharing SPOD  on social media , i.e. Facebook, Twitter and Google+**:  SPOD allows to users to share  any data visualization of the daily life activities (i.e., datalets) on Twitter,  Facebook  and Google+. A “Share” button in each datalet will pop up a new window to pre-fill a tweet with a link of a SPOD datalet ,  a post on Facebook  or google plus  with a content embedded  a preview of the datalet.
+      * Share on Facebook
+      * Share on Twitter 
+      * Share on Google+
+(Dublin plenary meeting Feedback, May 25th 2017)
+2. **Agora  and images**: to each post in a discussion room,  it is possible to upload  an image
+      * In a discussion room a new  button allows uploading images
+3.  **Controllet: new datalets and enhancements have been introduced**
+      * __Timeline enables anyone to build visually rich (e.g., images), interactive timelines. 
+The data items can take place on a single date, or have a start and end date (a range). You can freely move and zoom in the timeline. 
+This visualization allows picking stories with a chronologic narrative, or an evolution of storytelling with pictures.
+      * __Media Slider: a catalogue of media (e.g. images ) with descriptions is available among the SPOD datalets 
 ## Fixed Issues
 1. Agora
      * On the right side, in French, UI cuts string (Activer les notifications)  (Issy Feedback, GitHub Issue #250)
