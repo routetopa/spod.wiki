@@ -1,5 +1,5 @@
 # SPOD "[Vega](https://en.wikipedia.org/wiki/Alpha_Serpentis)" (v. 2.4) 
-### (July 5 2017)
+### (July 05th 2017)
 
 The Social Platform for Open Data (SPOD) allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
 It will not have any significant feature but only minor bug fixing and importing SPOD source code to GitHub.
