@@ -80,7 +80,7 @@ How share a posting with datalet  on social media, namely Facebook ,Twitter and 
 
 ![Slideshow_2](https://github.com/SPOD-Lab/Deployment/blob/master/Images/mediaslider-datalet-2.png)
   
-  3.  Full screen of a datalet 
+  3.  **Full screen of a datalet **
 ![Full screen datalet](https://github.com/SPOD-Lab/Deployment/blob/master/Images/datalet-enlarge.png)
 
 
@@ -88,17 +88,19 @@ How share a posting with datalet  on social media, namely Facebook ,Twitter and 
 In the Controllet, “FROM extended search“  tab  (see 1 in the screenshot ) allows to search a dataset (see 3 in the screenshot) filling in the “search” field (see 2 in the screenshot) 
 (1) Dublin repository (e.g, Search = “bike”)
 
-
+![Dublin repository](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Utraclarity-1.png)
 -------------------- Image 
 (2) Prato repository (e.g., Search = “Alberi”)
 
-
-----------------Image
+![Prato repository](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Utraclarity-2.png)
 
 (3) Dataplatform repository (e.g., Search = “Openbare Verlichting Dordrecht”)
 
-
--------Image
+![Dataplatform repository](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Utraclarity-3.png)
 
 ### A new user interface  of discussion room in Cocreation data room
 ![Discussion in Cocreation data](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationDiscussion.PNG)
+
+### Agora: Uploading images
+In each discussion room, a new button allows to upload photos 
+![Uploading images](https://github.com/SPOD-Lab/Deployment/blob/master/Images/UploadImageAgora-1400.png)
