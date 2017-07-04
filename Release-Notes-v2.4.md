@@ -88,12 +88,15 @@ How share a posting with datalet  on social media, namely Facebook ,Twitter and 
 In the Controllet, “FROM extended search“  tab  (see 1 in the screenshot ) allows to search a dataset (see 3 in the screenshot) filling in the “search” field (see 2 in the screenshot) 
 (1) Dublin repository (e.g, Search = “bike”)
 
+
 -------------------- Image 
 (2) Prato repository (e.g., Search = “Alberi”)
 
+
 ----------------Image
 
-(3)dataplatform repository (e.g., Search = “Openbare Verlichting Dordrecht”)
+(3) Dataplatform repository (e.g., Search = “Openbare Verlichting Dordrecht”)
+
 
 -------Image
 
