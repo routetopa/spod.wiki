@@ -74,7 +74,7 @@ How share a posting with datalet  on social media, namely Facebook ,Twitter and 
 
 ![Timeline](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Timeline.png)
 
-  2. **Media Slider**
+  2. **Media Slider**: a catalogue of photos with descriptions
 
 ![Slideshow_1](https://github.com/SPOD-Lab/Deployment/blob/master/Images/mediaslider-datalet-1.png)
 
@@ -83,6 +83,19 @@ How share a posting with datalet  on social media, namely Facebook ,Twitter and 
   3.  Full screen of a datalet 
 ![Full screen datalet](https://github.com/SPOD-Lab/Deployment/blob/master/Images/datalet-enlarge.png)
 
- 4. A new user interface  of discussion room in Cocreation data room
-![Discussion in Cocreation data](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationDiscussion.PNG)
 
+### Integrating SPOD with Ultraclarity
+In the Controllet, “FROM extended search“  tab  (see 1 in the screenshot ) allows to search a dataset (see 3 in the screenshot) filling in the “search” field (see 2 in the screenshot) 
+(1) Dublin repository (e.g, Search = “bike”)
+
+-------------------- Image 
+(2) Prato repository (e.g., Search = “Alberi”)
+
+----------------Image
+
+(3)dataplatform repository (e.g., Search = “Openbare Verlichting Dordrecht”)
+
+-------Image
+
+### A new user interface  of discussion room in Cocreation data room
+![Discussion in Cocreation data](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationDiscussion.PNG)
