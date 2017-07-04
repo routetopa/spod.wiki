@@ -41,6 +41,12 @@ Refactor ethersheet server side to improve performance and stability
      * Agora: Not clear how the "Sentiment" feature works (Issy Feedback, GitHub Issue [#251](https://github.com/routetopa/spod/issues/251))
      * User graph in Agora with tooltip (GitHub Issue [#263](https://github.com/routetopa/spod/issues/263))
      * Controllet: coordinates in a single field reduce the amount of balloons available (GitHub Issue [#262](https://github.com/routetopa/spod/issues/262))
+
+## Known Bug
+Cocreation Data: A problem arises when you want to include special characters such as the _double quote mark in the metadata. 
+(GitHub Issue [#281](https://github.com/routetopa/spod/issues/281))
+
+
 ## Attached Release Notes
 The Release Notes are available here: [Release Note](xxxxxx)
 
