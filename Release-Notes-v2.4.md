@@ -18,7 +18,7 @@ It will not have any significant feature but only minor bug fixing and importing
 The data items can take place on a single date, or have a start and end date (a range). You can freely move and zoom in the timeline. 
 This visualization allows picking stories with a chronologic narrative, or an evolution of storytelling with pictures.
       * _Media Slider_: a catalogue of media (e.g. images ) with descriptions is available among the SPOD datalets 
-4. **Cocreation data room**: a lightweight, high performance web server proxy has been introduced to enhance performance, memory management and to resolve firewall problem.
+4. **Cocreation data room**: A lightweight, high performance web server proxy has been introduced to enhance performance, memory management and to resolve firewall problem (co-creation not working behind a company firewall that prevents ports besides 80 to be used).
 Refactor ethersheet server side to improve performance and stability
       * Search of a created data room 
       * Refactoring of a new discussion room
@@ -49,7 +49,7 @@ The Release Notes are available here: [Release Note](xxxxxx)
 
 ### How clear browsing data in the cache:
 
-![Clear cache browser](https://github.com/SPOD-Lab/Deployment/blob/master/Images/ClearCacheBrowser.png)
+![Clear cache browser](https://github.com/SPOD-Lab/Deployment/blob/master/Images/ClearCacheBrowser-v2.4.png)
 
 ## Some screenshots of the main features in “Vega” (v.2.4) follow:
 ### SPOD shares datalets on social media (e.g., Facebook , Twitter, Google +) 
@@ -58,6 +58,17 @@ How share a posting with datalet  on social media, namely Facebook ,Twitter and 
 ![Share datalet on Facebook](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPOD-Facebook-v.2.4.png)
 * Share datalet on  Twitter
 ![Share datalet on Facebook](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPOD-Twitter-v.2.4.png)
+* A datalet shared in Facebook
+![A datalet shared on Facebook](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PostingDataletInFb-v.2.4.png)
+![A SPOD post in facebook](https://github.com/SPOD-Lab/Deployment/blob/master/Images/LinkablePageFB-v.2.4.png)
+* In Facebook, clicking on the SPOD post a new page explains details about the owner of the posting, where the data visualization is in SPOD (e.g., in What’s new, in Agora)
+![SPOD Tour, a first page ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPOD-Tour-Facebook-Page1.png)
+* SPOD Tour visualizes a second page, dragging to the right to discover features of SPOD platform 
+![SPOD Tour,a second page](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODTour-Facebook-Page2.png)
+* On the right side of page, a navigation is available among the pages.  The following page displays interactive datalets. 
+![SPOD Tour,a third page](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODTour-Facebook-ThirdPage.png)
+
+
 ### New datalets in Controllet
   1. **Timeline**
 
