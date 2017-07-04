@@ -64,7 +64,7 @@ How share a posting with datalet  on social media, namely Facebook ,Twitter and 
 * In Facebook, clicking on the SPOD post a new page explains details about the owner of the posting, where the data visualization is in SPOD (e.g., in What’s new, in Agora)
 ![SPOD Tour, a first page ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPOD-Tour-Facebook-Page1.png)
 * SPOD Tour visualizes a second page, dragging to the right to discover features of SPOD platform 
-![SPOD Tour,a second page](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODTour-Facebook-Page2.png)
+![SPOD Tour,a second page](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODTour-Facebook-SecondPage.png)
 * On the right side of page, a navigation is available among the pages.  The following page displays interactive datalets. 
 ![SPOD Tour,a third page](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODTour-Facebook-ThirdPage.png)
 
