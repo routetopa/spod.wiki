@@ -47,9 +47,6 @@ Cocreation Data: A problem arises when you want to include special characters su
 (GitHub Issue [#281](https://github.com/routetopa/spod/issues/281))
 
 
-## Attached Release Notes
-The Release Notes are available here: [Release Note](xxxxxx)
-
 ## **Notes**
  To clear the browser’cache,  more details are available [here](http://www.wikihow.com/Clear-Your-Browser%27s-Cache).  
 
