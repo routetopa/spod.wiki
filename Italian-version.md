@@ -8,7 +8,7 @@ Il progetto **Hetor**, progetto pilota di [Databenc](http://www.databenc.it/) co
 ## Casi d'uso
 
 Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del progetto  con l'account di Facebook
-* [Hetor](http://spod.databenc.it/) 
+* [Hetor](http://spod.databenc.it/)
 * [Prato](http://prato.routetopa.eu/) 
 
 ## Documentazione
