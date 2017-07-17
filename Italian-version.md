@@ -1,4 +1,4 @@
-# Kit multimediale per la piattaforma  sociale per gli Open Data, SPOD (**S**ocial **P**latform of **O**pen **D**ata) 
+# Kit multimediale per SPOD (**S**ocial **P**latform of **O**pen **D**ata) 
 ## Il progetto 
  
 Il sito  del progetto **ROUTE-TO-PA** (**R**aising **O**pen and **U**ser-friendly **T**ransparency-**E**nabling **T**echnologies f**O**r **P**ublic **A**dministrations) è disponibile [qui](http://routetopa.eu/)   
