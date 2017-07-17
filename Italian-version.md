@@ -37,6 +37,12 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
  3. [Il progetto Hetor](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/HETOR-Brochure_en.pdf) (versione Inglese)
 
 
+## <img src="https://avatars1.githubusercontent.com/u/9919?v=4&s=200" height=25px width=25px> Il progetto SPOD è Open-Source
+Il progetto SPOD è disponibile 
+1. <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/repository.png"> I progetti di SPOD:  https://github.com/routetopa/
+2. Team: https://github.com/orgs/routetopa/people
+3. La pagina wiki: https://github.com/routetopa/spod/wiki
+4. Elenco anomalie: https://github.com/routetopa/spod/issues
         
 
 
