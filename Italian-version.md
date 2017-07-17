@@ -1,28 +1,28 @@
 # Kit per i Media sulla **S**ocial **P**latform of **O**pen **D**ata (SPOD)
 ## Il progetto 
  
-Il sito  del progetto **ROUTE-TO-PA** (**R**aising **O**pen and **U**ser-friendly **T**ransparency-**E**nabling **T**echnologies f**O**r **P**ublic **A**dministrations), in versione Inglese, è disponibile [qui](http://routetopa.eu/).  
+Il sito  del progetto **ROUTE-TO-PA** (**R**aising **O**pen and **U**ser-friendly **T**ransparency-**E**nabling **T**echnologies f**O**r **P**ublic **A**dministrations), in versione Inglese, è disponibile [http://www.routetopa.eu](http://routetopa.eu/).  
 
 La piattaforma **SPOD**, **S**ocial **P**latform for **O**pen **D**ata, sviluppata nel progetto **ROUTE-TO-PA**,   consente ai cittadini di interagire sui dataset di open data considerati da fonti differenti. I cittadini possono quindi discutere usando i dataset, possono creare visualizzazioni riutilizzabili (datalet) e possono co-creare open dataset.
 Rispetto ai tradizionali social network, le discussioni sono organizzare in “Stanze Pubbliche”, raggruppate nell' _Agora_.
 Ogni utente ha uno spazio personale, denominato _Spazio privato_, in cui è possibile aggiungere visualizzazioni di datasets di open data, indirizzi web e note da riutilizzare successivamente in una discussione.
 La pagina _Novità_ mostra le attività di tutti gli utenti.
 
-Il progetto **Hetor**, progetto pilota di [Databenc](http://www.databenc.it/) con il progetto ROUTE-TO-PA, coordinato dall'Università di Salerno, che si basa sulla costruzione e l’accessibilità della conoscenza sui beni culturali, è disponibile [qui](http://hetor.databenc.it/site/). 
+Il progetto **Hetor**, progetto pilota di DATABENC [http://www.databenc.it/](http://www.databenc.it/) con il progetto ROUTE-TO-PA, coordinato dall'Università di Salerno, che si basa sulla costruzione e l’accessibilità della conoscenza sui beni culturali, è disponibile a [http://hetor.databenc.it/site/](http://hetor.databenc.it/site/). 
 
 ## Casi d'uso
 
 Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del progetto  con l'account di Facebook
-* [Hetor](http://spod.databenc.it/)
+* Hetor [http://spod.databenc.it/](http://spod.databenc.it/)
 <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Brochure_Hetor2017-06-16-Esterno.png" >
 
-* [Prato](http://prato.routetopa.eu/) 
+* Prato [http://prato.routetopa.eu/](http://prato.routetopa.eu/) 
 <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Prato-platform.PNG">
 
 ## Documentazione
 1. Manualistica
-    1. [Manuale utente](https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/SPODManualCurrentVersion_2.4.pdf) (solo in inglese)
-    2. [Manuale dell' amministratore](https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/AdministratorGuide_20170615_v2.4.pdf) (solo in inglese)
+    1. Manuale utente [https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/SPODManualCurrentVersion_2.4.pdf](https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/SPODManualCurrentVersion_2.4.pdf) (solo in inglese)
+    2. Manuale dell' amministratore [https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/AdministratorGuide_20170615_v2.4.pdf](https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/AdministratorGuide_20170615_v2.4.pdf) (solo in inglese)
 2. Video sono disponibili ai seguenti link: 
    1. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
    2. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Altri videos per SPOD ](https://github.com/routetopa/spod/wiki/Italian-videos-for-SPOD-platform/_edit)
