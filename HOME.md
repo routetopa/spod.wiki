@@ -1,4 +1,5 @@
 * [SPOD](https://github.com/routetopa/spod/wiki/SPOD)
+ * [SPOD Media Kit](https://github.com/routetopa/spod/wiki/SPOD-Media-Kit)
  * [Getting Started](https://github.com/routetopa/spod/wiki/Getting-Started)
    * [SPOD Installation](https://github.com/routetopa/spod/wiki/SPOD-Installation)
     * [All-in-one Virtual Machine](https://github.com/routetopa/spod/wiki/The-All-in-one-Virtual-Machine)
