@@ -26,7 +26,7 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
 ## Brochure 
  1. [La città di Prato che utilizza la piattaforma SPOD](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/Prato_Pilota_brochure.pdf) 
  2. [Una presentazione del progetto ROUTE-TO-PA ](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/ROUTE-TO-PA-BrochureV6.pdf)(versione Inglese)
- 3. [Il progetto Hetor](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/HETOR-Brochure_en.pdf) (versione inglese)
+ 3. [Il progetto Hetor](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/HETOR-Brochure_en.pdf) (versione Inglese)
 
 
         
