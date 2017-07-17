@@ -20,8 +20,10 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
 forma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
    2. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Altri videos per SPOD ](https://github.com/routetopa/spod/wiki/Italian-videos-for-SPOD-platform/_edit)
 
-## Presentazioni 
-1. <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=30px width=30px> [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
+## <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=25px width=25px> Presentazioni 
+1. [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
+2. [Social Platform for Open Data: a guided tour for SPOD 1.5](https://www.slideshare.net/routetopa/6-social-platform-for-open-data-a-guided-tour-for-spod-15)
+
 
 
 
