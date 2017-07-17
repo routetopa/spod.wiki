@@ -16,7 +16,7 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
 <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Brochure_Hetor2017-06-16-Esterno.png" >
 
 * [Prato](http://prato.routetopa.eu/) 
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Prato-platform.PNG" height=400px width=400px>
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Prato-platform.PNG">
 
 ## Documentazione
 1. Manualistica
