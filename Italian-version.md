@@ -1,4 +1,4 @@
-# Kit per i Media su SPOD (**S**ocial **P**latform of **O**pen **D**ata) 
+# Kit per i Media sulla **S**ocial **P**latform of **O**pen **D**ata (SPOD)
 ## Il progetto 
  
 Il sito  del progetto **ROUTE-TO-PA** (**R**aising **O**pen and **U**ser-friendly **T**ransparency-**E**nabling **T**echnologies f**O**r **P**ublic **A**dministrations), in versione Inglese, è disponibile [qui](http://routetopa.eu/).  
@@ -29,7 +29,7 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
 
 ## <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=25px width=25px> Presentazioni 
 1. [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=FrVzGfuTFG0)
-2. [Social Platform for Open Data: a guided tour for SPOD 1.5](https://www.slideshare.net/routetopa/6-social-platform-for-open-data-a-guided-tour-for-spod-15)
+2. [Social Platform for Open Data: a guided tour for SPOD 1.5](https://www.slideshare.net/routetopa/6-social-platform-for-open-data-a-guided-tour-for-spod-15) (la versione 1.5 è un po' datata ma gran parte delle funzionalità sono presenti nella presentazione, con una interfaccia e con prestazioni migliorate. 
 
 ## Brochure 
  1. [La città di Prato che utilizza la piattaforma SPOD](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/Prato_Pilota_brochure.pdf) 
