@@ -1,7 +1,7 @@
 # Kit per i Media sulla **S**ocial **P**latform of **O**pen **D**ata (SPOD)
 ## Il progetto 
  
-Il sito  del progetto **ROUTE-TO-PA** (**R**aising **O**pen and **U**ser-friendly **T**ransparency-**E**nabling **T**echnologies f**O**r **P**ublic **A**dministrations), in versione Inglese, è disponibile [http://www.routetopa.eu](http://routetopa.eu/).  
+Il sito  del progetto **ROUTE-TO-PA** (**R**aising **O**pen and **U**ser-friendly **T**ransparency-**E**nabling **T**echnologies f**O**r **P**ublic **A**dministrations), in versione Inglese, è disponibile a [http://www.routetopa.eu](http://routetopa.eu/).  
 
 La piattaforma **SPOD**, **S**ocial **P**latform for **O**pen **D**ata, sviluppata nel progetto **ROUTE-TO-PA**,   consente ai cittadini di interagire sui dataset di open data considerati da fonti differenti. I cittadini possono quindi discutere usando i dataset, possono creare visualizzazioni riutilizzabili (datalet) e possono co-creare open dataset.
 Rispetto ai tradizionali social network, le discussioni sono organizzare in “Stanze Pubbliche”, raggruppate nell' _Agora_.
