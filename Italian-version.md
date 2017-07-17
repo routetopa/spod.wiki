@@ -3,7 +3,7 @@
  
 Il sito  del progetto **ROUTE-TO-PA** (**R**aising **O**pen and **U**ser-friendly **T**ransparency-**E**nabling **T**echnologies f**O**r **P**ublic **A**dministrations), in versione Inglese, è disponibile [qui](http://routetopa.eu/).  
 
-La piattaforma **SPOD**, Social Platform for Open Data, sviluppata nel progetto **ROUTE-TO-PA**,   consente ai cittadini di interagire sui dataset di open data considerati da fonti differenti. Rispetto ai tradizionali social network, le discussioni sono organizzare in “Stanze Pubbliche”, raggruppate nell' _Agora_.
+La piattaforma **SPOD**, **S**ocial **P**latform for **O**pen **D**ata, sviluppata nel progetto **ROUTE-TO-PA**,   consente ai cittadini di interagire sui dataset di open data considerati da fonti differenti. Rispetto ai tradizionali social network, le discussioni sono organizzare in “Stanze Pubbliche”, raggruppate nell' _Agora_.
 Ogni utente ha uno spazio personale, denominato _Spazio privato_, in cui è possibile aggiungere visualizzazioni di datasets di open data, indirizzi web e note da riutilizzare successivamente in una discussione.
 La pagina _Novità_ mostra le attività di tutti gli utenti.
 
