@@ -23,8 +23,8 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
 1. [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
 2. [Social Platform for Open Data: a guided tour for SPOD 1.5](https://www.slideshare.net/routetopa/6-social-platform-for-open-data-a-guided-tour-for-spod-15)
 
-
-
+## Brochure 
+ 1. [La città di Prato che utilizza la piattaforma SPOD](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/Prato_Pilota_brochure.pdf)
 
         
 
