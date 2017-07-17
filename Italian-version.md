@@ -16,11 +16,14 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
     1. [Manuale utente](https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/SPODManualCurrentVersion_2.4.pdf) (solo in inglese)
     2. [Manuale dell' amministratore](https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/AdministratorGuide_20170615_v2.4.pdf) (solo in inglese)
 2. Video sono disponibili ai seguenti link: 
-   1. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Una rapida introduzione per la piattafroma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
+   1. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Una rapida introduzione per la piattaf
+forma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
    2. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Altri videos per SPOD ](https://github.com/routetopa/spod/wiki/Italian-videos-for-SPOD-platform/_edit)
 
 ## Presentazioni 
-1. <img src="https://public.slidesharecdn.com/images/logo/linkedin-ss/SS_Logo_White_Large.png?6d1f7a78a6" height=60px width=60px> [Una rapida introduzione per la piattafroma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
+1. <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=30px width=30px> [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
+
+
 
         
 
