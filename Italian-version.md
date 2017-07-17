@@ -5,7 +5,7 @@ Il sito  del progetto **ROUTE-TO-PA** (**R**aising **O**pen and **U**ser-friendl
 
 La piattaforma **SPOD**, Social Platform for Open Data, sviluppata nel progetto **ROUTE-TO-PA**,   consente ai cittadini di interagire sui dataset di open data considerati da fonti differenti. Rispetto ai tradizionali social network, le discussioni sono organizzare in “Stanze Pubbliche”, raggruppate nell' _Agora_.
 Ogni utente ha uno spazio personale, denominato _Spazio privato_, in cui è possibile aggiungere visualizzazioni di datasets di open data, indirizzi web e note da riutilizzare successivamente in una discussione.
-La pagina _Novità _ mostra le attività di tutti gli utenti.
+La pagina _Novità_ mostra le attività di tutti gli utenti.
 
 Il progetto **Hetor**, progetto pilota di [Databenc](http://www.databenc.it/) con il progetto ROUTE-TO-PA, coordinato dall'Università di Salerno, che si basa sulla costruzione e l’accessibilità della conoscenza sui beni culturali, è disponibile [qui](http://hetor.databenc.it/site/). 
 
