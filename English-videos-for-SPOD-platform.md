@@ -1,6 +1,4 @@
 List of English videos in SPOD platform
-* <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [A quick introduction v.1.7](https://youtu.be/0NzpkgAhHOg)
-
 * <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" alt="SPOD video" width = 24px; height=24px;> <img src="http://prato.routetopa.eu/ethersheet/images/8846c789-e105-45a5-bd61-2bb148839cfc/news-1028793_960_720.jpg" alt="News" width = 70px; height=70px;> <a href="https://youtu.be/FrVzGfuTFG0" target="_blank"> A quick introduction v.2.3 </a>
 
 * <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" alt="SPOD video" width= 24px; height=24px;> <a href="https://youtu.be/38kVeZ9zOW8" target="_blank" >Create visualization with Open Data (Controllet) v.1.7</a>
