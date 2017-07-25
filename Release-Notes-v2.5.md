@@ -27,8 +27,20 @@ To install APK files on Android access to the URL from the phone and follow inst
 (Thanks to Martha Avila-Maravilla, University at Albany, The State University of New York, GitHub Issue [#273](https://github.com/routetopa/spod/issues/273))
 
 ### Fixed Issues
-* My space allows to modify a decision tree
-  - Blogs: draft,  posts will be displayed (Prato feedback, GitHub Issue #107) 
-* Cocreation Data: A problem arises when you want to include special characters such as the double quote marks (“) in the metadata. (GitHub Issue [#281](https://github.com/routetopa/spod/issues/128)) 
+List of all closed issues is available [here](https://github.com/routetopa/spod/issues?q=is%3Aissue+is%3Aclosed+milestone%3A%22SPOD+v.2.5+%28Wasat%29%22)
 
+
+## **Notes**
+ To clear the browser’cache,  more details are available [here](http://www.wikihow.com/Clear-Your-Browser%27s-Cache).  
+
+### How clear browsing data in the cache:
+
+![Clear cache browser](https://github.com/SPOD-Lab/Deployment/blob/master/Images/ClearCacheBrowser-v2.4.png)
+
+## Some screenshots of the main features in “VWasat” (v. 2.5) follow:
+### SPOD shares datalets on social media (e.g., Facebook , Twitter, Google +) 
+
+### SPOD app mobile
+Create a synchronized dataset in SPOD platform with photo with geolocalization 
+ * Mobile SPOD app: on the left side the icon of SPOD Mobile, indeed on the right side the mobile credential 
 
