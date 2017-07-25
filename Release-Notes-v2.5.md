@@ -70,3 +70,8 @@ The Co-creation provides an improved wizard to inform the user about the CSV fil
 **An example of imported correctly dataset ** 
 
 An example of a csv file error, e.g., the file shows an empty header.
+### Agora and upload PDF file
+![Agora and PDf file](https://github.com/SPOD-Lab/Deployment/blob/master/Images/UploadPdfAgora.png)
+
+### SPOD plaform in Spanish 
+![SPOD in Spanish](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SpanishSPOD.png)
