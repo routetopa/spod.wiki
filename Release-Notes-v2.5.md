@@ -49,7 +49,7 @@ Create a synchronized dataset in SPOD platform with photo with geolocalization
  * Take a picture typing Title, description and an initial dataset will be create in the created room in SPOD desktop platform with other data (geolocalization data,  photos)
 https://github.com/SPOD-Lab/Deployment/blob/master/Images/Screenshot_2017-07-22-06-47-38.png
  * Synchronized dataset in SPOD desktop version  with initial data, such as Title, Description, Location, Date, Image, will be created
-![SPOD mobile: synchronized media room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODMobile_SynchronizeMediaRoom.png)
+![SPOD Mobile)[SPOD mobile: synchronized media room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODMobile_SynchronizeMediaRoom.png)
 
 ### SPOD Tour with internationalization.
 Each web page of SPOD Tour can be customized, introducing  for example  link or other content . 
@@ -58,6 +58,9 @@ Each web page of SPOD Tour can be customized, introducing  for example  link or 
 ### OData protocol (for CBS data portal)
 Controller works fine a visualizing statistic datasets; e.g.  selecting datasets of  the CBS data portal.
 * _External url =_ “https://opendata.cbs.nl/ODataApi/odata/37296ned/TypedDataSet”
+!(OData protocol )[https://github.com/SPOD-Lab/Deployment/blob/master/Images/ODATAProtoco-1_v2.5.png]
+!(Odata protocol: a datalet)[https://github.com/SPOD-Lab/Deployment/blob/master/Images/ODATAProtoco-1_v2.5.png]
+***
 
 ### My space with a new interface
 ![My space: a new interface](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MySpace-v.2.5.png)
