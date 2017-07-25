@@ -47,7 +47,7 @@ Create a synchronized dataset in SPOD platform with photo with geolocalization
  * Create a media room that it will be synchronized in SPOD desktop version
 ![SPOD mobile: create a media room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODMobile-App-CreateMediaRoom.jpg.png)
  * Take a picture typing Title, description and an initial dataset will be create in the created room in SPOD desktop platform with other data (geolocalization data,  photos)
-https://github.com/SPOD-Lab/Deployment/blob/master/Images/Screenshot_2017-07-22-06-47-38.png
+!(SPOD Mobile)[https://github.com/SPOD-Lab/Deployment/blob/master/Images/Screenshot_2017-07-22-06-47-38.png]
  * Synchronized dataset in SPOD desktop version  with initial data, such as Title, Description, Location, Date, Image, will be created
 ![SPOD Mobile)[SPOD mobile: synchronized media room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODMobile_SynchronizeMediaRoom.png)
 
