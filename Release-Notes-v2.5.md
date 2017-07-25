@@ -42,17 +42,26 @@ List of all closed issues is available [here](https://github.com/routetopa/spod/
 
 ### SPOD app mobile
 Create a synchronized dataset in SPOD platform with photo with geolocalization 
- * Mobile SPOD app: on the left side the icon of SPOD Mobile, indeed on the right side the mobile credential 
+ * Mobile SPOD app: on the left side the icon of SPOD Mobile, indeed on the right side the mobile credential
+![SPOD mobile: authentication](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SpodMobile-1.png) 
  * Create a media room that it will be synchronized in SPOD desktop version
- * Catch a photo typing Title, description and an initial dataset will be create in the created room in SPOD desktop platform with other data (geolocalization data,  photos)
+![SPOD mobile: create a media room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODMobile-App-CreateMediaRoom.jpg.png)
+ * Take a picture typing Title, description and an initial dataset will be create in the created room in SPOD desktop platform with other data (geolocalization data,  photos)
+https://github.com/SPOD-Lab/Deployment/blob/master/Images/Screenshot_2017-07-22-06-47-38.png
  * Synchronized dataset in SPOD desktop version  with initial data, such as Title, Description, Location, Date, Image, will be created
+![SPOD mobile: synchronized media room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODMobile_SynchronizeMediaRoom.png)
+
 ### SPOD Tour with internationalization.
 Each web page of SPOD Tour can be customized, introducing  for example  link or other content . 
  * In Facebook, clicking on the SPOD post a new page explains details about the  owner of the  posting,  where the data visualization is in SPOD (e.g., in What’s new, in Agora).   
+
 ### OData protocol (for CBS data portal)
 Controller works fine a visualizing statistic datasets; e.g.  selecting datasets of  the CBS data portal.
 * _External url =_ “https://opendata.cbs.nl/ODataApi/odata/37296ned/TypedDataSet”
 ### My space with a new interface
+![My space: a new interface](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MySpace-v.2.5.png)
+***
+
 ### Cocreation data room and “Import CSV wizard”: 
 Cocreation data room provides a new architecture allowing to import a csv data file using an import wizard with suggestions for unsure data in *.csv is correctly imported.
 The Co-creation provides an improved wizard to inform the user about the CSV file quality. When the file has an error, the wizard shows the issue in red and does not allow the file import. In this version two checks have been added:
