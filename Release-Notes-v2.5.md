@@ -58,7 +58,6 @@ Cocreation data room provides a new architecture allowing to import a csv data f
 The Co-creation provides an improved wizard to inform the user about the CSV file quality. When the file has an error, the wizard shows the issue in red and does not allow the file import. In this version two checks have been added:
 * CSV files with an empty header
 * CSV files that have a different number of fields in its rows.
-
 **An example of imported correctly dataset ** 
 
 An example of a csv file error, e.g., the file shows an empty header.
