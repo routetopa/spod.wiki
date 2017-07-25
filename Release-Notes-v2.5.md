@@ -58,6 +58,7 @@ Each web page of SPOD Tour can be customized, introducing  for example  link or 
 ### OData protocol (for CBS data portal)
 Controller works fine a visualizing statistic datasets; e.g.  selecting datasets of  the CBS data portal.
 * _External url =_ “https://opendata.cbs.nl/ODataApi/odata/37296ned/TypedDataSet”
+
 ### My space with a new interface
 ![My space: a new interface](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MySpace-v.2.5.png)
 ***
@@ -67,9 +68,10 @@ Cocreation data room provides a new architecture allowing to import a csv data f
 The Co-creation provides an improved wizard to inform the user about the CSV file quality. When the file has an error, the wizard shows the issue in red and does not allow the file import. In this version two checks have been added:
 * CSV files with an empty header
 * CSV files that have a different number of fields in its rows.
-**An example of imported correctly dataset ** 
-
-An example of a csv file error, e.g., the file shows an empty header.
+**An example of imported correctly dataset** 
+![SPOD v2.5: CSV import wizard ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CSVImport_Wizards_2.5.jpg)
+**An example of a csv file error, e.g., the file shows an empty header.**
+![SPOD 2.5: CSV Import wizard](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CVSImportWizard_2.5.jpg)
 ### Agora and upload PDF file
 ![Agora and PDf file](https://github.com/SPOD-Lab/Deployment/blob/master/Images/UploadPdfAgora.png)
 
