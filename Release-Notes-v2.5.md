@@ -6,10 +6,7 @@ It will not have any significant feature but only minor bug fixing and importing
 
 ***
 ## Major features
-1. **Sharing SPOD  on social media , i.e. Facebook, Twitter and Google+**:  SPOD allows to users to share  any data visualization of the daily life activities (i.e., datalets) on Twitter,  Facebook  and Google+. A “Share” button in each datalet will pop up a new window to pre-fill a tweet with a link of a SPOD datalet ,  a post on Facebook  or google plus  with a content embedded  a preview of the datalet.
-      * Share on Facebook
 
-----
 1. **SPOD for Mobile**: a first prototype of the mobile SPOD app allows to create a gallery of photo in an own room, with additional data, such as Description, Title, Date and photos and to see exactly where the photo was taken with geolocalization details (GPS coordinates). This room with media datasets will be synchronized on the SPOD platform to enrich with other data cultural information  and afterwards  to publish in SPOD platform.
 The cocreated room will have a new type named “Media rooms” on the SPOD and will be also accessible on SPOD (if needed, actually, you should use the F5 button refreshing the web page).
 By using SPODMobile users will not only share content (e.g., photos) but photos will also include automatically geolocation for each photo in the mobile app. 
@@ -28,3 +25,10 @@ To install APK files on Android access to the URL from the phone and follow inst
 6. **CSV import wizard**: when importing a CSV in a cocreation room, now a wizard guides the users, proposing a preview of the file and performing some sanity checks on the proper formatting (actually, number of columns common to all the rows and wrong or missing header)
 7. **SPOD platform in Spanish** is available on the research SPOD platform (http://spod.routetopa.eu/)
 (Thanks to Martha Avila-Maravilla, University at Albany, The State University of New York, GitHub Issue [#273](https://github.com/routetopa/spod/issues/273))
+
+### Fixed Issues
+* My space allows to modify a decision tree
+  - Blogs: draft,  posts will be displayed (Prato feedback, GitHub Issue #107) 
+* Cocreation Data: A problem arises when you want to include special characters such as the double quote marks (“) in the metadata. (GitHub Issue [#281](https://github.com/routetopa/spod/issues/128)) 
+
+
