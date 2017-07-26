@@ -54,18 +54,6 @@ Log into following SPOD platform using Facebook Login
 
 Papers are available [here](http://service.routetopa.eu:8000/d/ee4617f9d7/)
         
-##
-* <a target="_parent" href="https://twitter.com/RouteToPA" class="twitter-follow-button" data-show-count="false">Follow @RouteToPA</a> <img src = "https://github.com/SPOD-Lab/Deployment/blob/master/Images/twitter_hover.png" alt="share on Tweet" width= "15px"; height="15px"/>
+## Follow on social media  <a  href="https://twitter.com/intent/follow?original_referer=http%3A%2F%2Fspod.databenc.it%2F&ref_src=twsrc%5Etfw&screen_name=RouteToPA&tw_p=followbutton" target="_blank"><img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/twitter_hover.png" alt="Twitter" width=30px height=30px/></a>, <a  href="https://www.facebook.com/search/top/?q=routetopa" target="_blank"><img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/facebook_hover.png" alt="Twitter" width=30px height=30px/></a> 
 
 
-* <a  href="http://www.routetopa.eu/" target="_blank"><img src="http://routetopa.eu/wp-content/uploads/2015/06/xLogoRtPA-150.png.pagespeed.ic.bMneOQbsEZ.png" alt="ROUTE TO PA project" style="width:15px;height:15px"/></a> 
-
-* <a href=https%3A%2F%2Fwww.facebook.com%2Froutetopa%2F&layout=button_count&size=small&mobile_iframe=true&width=80&height=20&appId" width="80" height="20" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true"></a>
-
-https://www.facebook.com/search/top/?q=routetopa
-
-<a class="social-callout-twitter btn btn-outline" href="https://www.facebook.com/search/top/?q=routetopa" data-ga-click="About, follow us on Twitter, style:button; location:centered">
-<span class="social-callout-twitter-logo"></span> Follow us on Facebook</a>
-
-<a class="social-callout-twitter btn btn-outline" href="https://twitter.com/RouteToPA" data-ga-click="About, follow us on Twitter, style:button; location:centered">
-<span class="social-callout-twitter-logo"></span> Follow us on Twitter</a>
