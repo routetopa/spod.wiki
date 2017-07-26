@@ -8,7 +8,7 @@ interactions among open data users and between open data users and government da
 Enhancing Toolset (TET) as extensions for existing major Open Data Platforms; and (c) develop a set of
 recommendations (GUIDE) as good practice guide for open data publishers for achieving higher quality.
 
-The  SPOD platform (**S**ocial **P**latform for **O**pen **D**ata) is a free and open source social platform for Open data
+The ** SPOD** platform (**S**ocial **P**latform for **O**pen **D**ata) is a free and open source social platform for Open data
 SPOD shows the following pages:
  
 * **What's new** displays likes, comment of users; 
