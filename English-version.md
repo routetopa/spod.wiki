@@ -20,6 +20,7 @@ Log into following SPOD platform using Facebook Login
   
 * SPOD, research platform [http://spod.routetopa.eu/](http://spod.routetopa.eu/)
 <img src= https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPOD-v2-5.PNG>
+
 * Hetor [http://spod.databenc.it/](http://spod.databenc.it/)
 <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Brochure_Hetor2017-06-16-Esterno.png" >
 
@@ -43,11 +44,15 @@ Log into following SPOD platform using Facebook Login
  3. [Hetor project](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/HETOR-Brochure_en.pdf) 
 
 
-## <img src="https://avatars1.githubusercontent.com/u/9919?v=4&s=200" height=25px width=25px> SPOD project  is  Open-Source and availableon here: 
+## <img src="https://avatars1.githubusercontent.com/u/9919?v=4&s=200" height=25px width=25px> SPOD project  is  Open-Source available on here: 
 1. <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/repository.png"> SPOD project:  https://github.com/routetopa/
 2. Team: https://github.com/orgs/routetopa/people
 3. Wiki pages: https://github.com/routetopa/spod/wiki
 4. Issues: https://github.com/routetopa/spod/issues
+
+## Pubblications
+
+Papers are available [here](http://service.routetopa.eu:8000/d/ee4617f9d7/)
         
 
 
