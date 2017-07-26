@@ -8,17 +8,12 @@ interactions among open data users and between open data users and government da
 Enhancing Toolset (TET) as extensions for existing major Open Data Platforms; and (c) develop a set of
 recommendations (GUIDE) as good practice guide for open data publishers for achieving higher quality.
 
-The  SPOD platform (**S**ocial **P**latform for **O**pen **D**ata) is a free and open source Social platform for Open data
-
+The  SPOD platform (**S**ocial **P**latform for **O**pen **D**ata) is a free and open source social platform for Open data
 SPOD shows the following pages:
  
-* **What's new** is place by by which users are sìshown updates about their friends' a You can practice writing your status in "What's new" where all the activities of all the users are shown
-* **Agora** is a public place where citizens can meet and discuss by creating and sharing Open Data visualisations, named datalets  
-* **My space** is a place where each user has also a personal space, called  where it is possible to place visualization of open datasets, URLs and notes so that they can be re-used later in discussions. 
-
-
-
-Il progetto **Hetor**, progetto pilota di DATABENC [http://www.databenc.it/](http://www.databenc.it/) con il progetto ROUTE-TO-PA, coordinato dall'Università di Salerno, che si basa sulla costruzione e l’accessibilità della conoscenza sui beni culturali, è disponibile a [http://hetor.databenc.it/site/](http://hetor.databenc.it/site/). 
+* **What's new** displays likes, comment of users; 
+* **Agora** is a public place where citizens can meet and discuss by creating and sharing Open Data visualisations, named datalets;  
+* **My space** is a place where each user has also a personal space, where it is possible to place visualization of open datasets, URLs and notes so that they can be re-used later in discussions. 
 
 Hetor is a pilot project of **ROUTE-TO-PA** conducted in cooperation with the DATABENC Technological district (Distretto ad Alta TecnologiA per i BENi Culturali - High technology Consortium for Cultural Heritage).
 The project is devoted to stimulate local communities to co-create Open data about Cultural Heritage, to imrove the quality and quantity of the Open Data available about the protection and preservation of Cultural Heritage and enhancement of local cultural and environment resources. The project has a target the Campania Region in Italy 
