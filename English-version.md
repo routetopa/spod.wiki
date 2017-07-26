@@ -44,20 +44,19 @@ Log into following SPOD platform using Facebook Login
    2. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Other videos](https://github.com/routetopa/spod/wiki/Italian-videos-for-SPOD-platform/_edit)
 
 ## <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=25px width=25px> LinkedIn slideShare 
-1. [Social Platform for Open Data: a guided tour for SPOD 1.5](https://www.slideshare.net/routetopa/6-social-platform-for-open-data-a-guided-tour-for-spod-15) (la versione 1.5 è un po' datata ma gran parte delle funzionalità sono presenti nella presentazione, con una interfaccia e con prestazioni migliorate. 
+1. [Social Platform for Open Data: a guided tour for SPOD 1.5](https://www.slideshare.net/routetopa/6-social-platform-for-open-data-a-guided-tour-for-spod-15) (1.5 Version is a bit dated but most of the features are present in the presentation, with an interface and improved performance).
 
-## Brochure 
- 1. [La città di Prato che utilizza la piattaforma SPOD](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/Prato_Pilota_brochure.pdf) 
- 2. [Una presentazione del progetto ROUTE-TO-PA ](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/ROUTE-TO-PA-BrochureV6.pdf)(versione Inglese)
- 3. [Il progetto Hetor](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/HETOR-Brochure_en.pdf) (versione Inglese)
+## Brochures 
+ 1. [Prato city uses SPOD platfrom ](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/Prato_Pilota_brochure.pdf) (Italian version)
+ 2. [ROUTE-TO-PA project presentation](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/ROUTE-TO-PA-BrochureV6.pdf)
+ 3. [Hetor project](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/HETOR-Brochure_en.pdf) (versione Inglese)
 
 
-## <img src="https://avatars1.githubusercontent.com/u/9919?v=4&s=200" height=25px width=25px> Il progetto SPOD è Open-Source
-Il progetto SPOD è disponibile 
-1. <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/repository.png"> I progetti di SPOD:  https://github.com/routetopa/
+## <img src="https://avatars1.githubusercontent.com/u/9919?v=4&s=200" height=25px width=25px> SPOD project  is  Open-Source and availableon here: 
+1. <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/repository.png"> SPOD project:  https://github.com/routetopa/
 2. Team: https://github.com/orgs/routetopa/people
-3. La pagina wiki: https://github.com/routetopa/spod/wiki
-4. Elenco anomalie: https://github.com/routetopa/spod/issues
+3. Wiki pages: https://github.com/routetopa/spod/wiki
+4. Issues: https://github.com/routetopa/spod/issues
         
 
 
