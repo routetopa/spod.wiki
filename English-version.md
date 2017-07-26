@@ -3,10 +3,6 @@
 
 **R**aising **O**pen and **U**ser-friendly **T**ransparency-**E**nabling **T**echnologies f**O**r **P**ublic **A**dministrations (ROUTE-TO-PA) [http://routetopa.eu/](http://routetopa.eu/) is a Horizon 2020 European funded innovation project that combines expertise in the fields of e-government, computer science, learning science and economy, to improve the impact of ICT-based technology platforms for transparency. 
  
-The project is aiming to (a) develop a Social Platform for Open Data (SPOD) enabling social
-interactions among open data users and between open data users and government data; (b) build Transparency-
-Enhancing Toolset (TET) as extensions for existing major Open Data Platforms; and (c) develop a set of
-recommendations (GUIDE) as good practice guide for open data publishers for achieving higher quality.
 
 The **SPOD** platform (**S**ocial **P**latform for **O**pen **D**ata)  enables social interactions among citizens around open datasets coming from different sources (dataset providers).
 Beside a traditional social network, the discussions are organized in "Public Rooms", grouped in the **Agora**. 
