@@ -19,7 +19,7 @@ The project is devoted to stimulate local communities to co-create Open data abo
 Log into following SPOD platform using Facebook Login
   
 * SPOD, research platform [http://spod.routetopa.eu/](http://spod.routetopa.eu/)
-
+<img src= https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPOD-v2-5.PNG>
 * Hetor [http://spod.databenc.it/](http://spod.databenc.it/)
 <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Brochure_Hetor2017-06-16-Esterno.png" >
 
