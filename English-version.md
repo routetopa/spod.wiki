@@ -1,7 +1,7 @@
 # Kit per i Media sulla **S**ocial **P**latform of **O**pen **D**ata (SPOD)
 ## About project 
 
-The project “(**R**aising **O**pen and **U**ser-friendly **T**ransparency-**E**nabling **T**echnologies f**O**r **P**ublic **A**dministrations)” (ROUTE-TO-PA, [http://routetopa.eu/](http://routetopa.eu/), a Horizon 2020 European funded innovation project that combines expertise in the fields of e-government, computer science, learning science and economy, to improve the impact of ICT-based technology platforms for transparency. 
+**R**aising **O**pen and **U**ser-friendly **T**ransparency-**E**nabling **T**echnologies f**O**r **P**ublic **A**dministrations (ROUTE-TO-PA) [http://routetopa.eu/](http://routetopa.eu/) is a Horizon 2020 European funded innovation project that combines expertise in the fields of e-government, computer science, learning science and economy, to improve the impact of ICT-based technology platforms for transparency. 
  
 The project is aiming to (a) develop a Social Platform for Open Data (SPOD) enabling social
 interactions among open data users and between open data users and government data; (b) build Transparency-
