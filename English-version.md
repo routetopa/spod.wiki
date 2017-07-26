@@ -62,3 +62,6 @@ Papers are available [here](http://service.routetopa.eu:8000/d/ee4617f9d7/)
 
 * frame src="https://www.facebook.com/plugins/share_button.php?href=https%3A%2F%2Fwww.facebook.com%2Froutetopa%2F&layout=button_count&size=small&mobile_iframe=true&width=80&height=20&appId" width="80" height="20" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true"></iframe>
 
+<a class="social-callout-twitter btn btn-outline" href="https://www.twitter.com/github" data-ga-click="About, follow us on Twitter, style:button; location:centered">
+        <span class="social-callout-twitter-logo"></span> Follow us on Twitter
+      </a>
