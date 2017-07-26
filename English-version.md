@@ -11,8 +11,8 @@ You can practice writing your status in "**What's new**" where all the activitie
 SPOD shows the following pages:
  
 
-Hetor is a pilot project of **ROUTE-TO-PA** conducted in cooperation with the **DATABENC** Technological district (Distretto ad Alta TecnologiA per i BENi Culturali - High technology Consortium for Cultural Heritage).
-The project is devoted to stimulate local communities to co-create Open data about Cultural Heritage, to imrove the quality and quantity of the Open Data available about the protection and preservation of Cultural Heritage and enhancement of local cultural and environment resources. The project has a target the Campania Region in Italy 
+Hetor is a pilot project of **ROUTE-TO-PA** conducted in cooperation with the **DATABENC**, Technological district (Distretto ad Alta TecnologiA per i BENi Culturali - High technology Consortium for Cultural Heritage).
+The project is devoted to stimulate local communities to co-create Open data about Cultural Heritage, to improve the quality and quantity of the Open Data available about the protection and preservation of Cultural Heritage and enhancement of local cultural and environment resources. The project has a target the Campania Region in Italy 
 
 ## Use cases
 
