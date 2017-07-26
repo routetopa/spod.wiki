@@ -50,7 +50,7 @@ Log into following SPOD platform using Facebook Login
 3. Wiki pages: https://github.com/routetopa/spod/wiki
 4. Issues: https://github.com/routetopa/spod/issues
 
-## Pubblications
+## Publications
 
 Papers are available [here](http://service.routetopa.eu:8000/d/ee4617f9d7/)
         
