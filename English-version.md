@@ -54,6 +54,6 @@ Log into following SPOD platform using Facebook Login
 
 Papers are available [here](http://service.routetopa.eu:8000/d/ee4617f9d7/)
         
-## Follow on social media  <a  href="https://twitter.com/intent/follow?original_referer=http%3A%2F%2Fspod.databenc.it%2F&ref_src=twsrc%5Etfw&screen_name=RouteToPA&tw_p=followbutton" target="_blank"><img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/twitter_hover.png" alt="Twitter" width=30px height=30px/></a>, <a  href="https://www.facebook.com/search/top/?q=routetopa" target="_blank"><img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/facebook_hover.png" alt="Twitter" width=30px height=30px/></a> 
+## Social media  <a  href="https://twitter.com/intent/follow?original_referer=http%3A%2F%2Fspod.databenc.it%2F&ref_src=twsrc%5Etfw&screen_name=RouteToPA&tw_p=followbutton" target="_blank"><img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/twitter_hover.png" alt="Twitter" width=25px height=25px/></a>, <a  href="https://www.facebook.com/search/top/?q=routetopa" target="_blank"><img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/facebook_hover.png" alt="Twitter" width=25px height=25px/></a> 
 
 
