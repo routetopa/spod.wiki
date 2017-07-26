@@ -38,7 +38,7 @@
 
 
  * [Manuals](https://github.com/routetopa/spod/wiki/Manuals) 
-    * [2.4/Administrator Guide](https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/AdministratorGuide_20170615_v2.4.pdfJ)
+    * [Administrator Guide](http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf)
     * [User Guide](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf)
 
  * [Video]
