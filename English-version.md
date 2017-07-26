@@ -13,15 +13,15 @@ The  SPOD platform (**S**ocial **P**latform for **O**pen **D**ata) is a free and
 SPOD shows the following pages:
  
 * **What's new** is place by by which users are sìshown updates about their friends' a You can practice writing your status in "What's new" where all the activities of all the users are shown
-* **Agora ** is a public place where citizens can meet and discuss by creating and sharing Open Data visualisations, named datalets  
+* **Agora** is a public place where citizens can meet and discuss by creating and sharing Open Data visualisations, named datalets  
 * **My space** is a place where each user has also a personal space, called  where it is possible to place visualization of open datasets, URLs and notes so that they can be re-used later in discussions. 
 
 
 
 Il progetto **Hetor**, progetto pilota di DATABENC [http://www.databenc.it/](http://www.databenc.it/) con il progetto ROUTE-TO-PA, coordinato dall'Università di Salerno, che si basa sulla costruzione e l’accessibilità della conoscenza sui beni culturali, è disponibile a [http://hetor.databenc.it/site/](http://hetor.databenc.it/site/). 
 
-Hetor is a pilot project of **ROUTE-TO-PA** conducted in cooperation with the DATABENC Technological district (Distretto ad Alta TecnologiA per i BENi Culturali - High technology Consortium fro Cultural Heritage).
-The project is deveoted to stimulate local communities to co-create Open data about Cultural Heritage, to imrove the quality and quantity of the Open Data available about the protection and preservation of Cultural Heritage and enhancement of local cultural and environment resources. The project has a target the Campania Region in Italy 
+Hetor is a pilot project of **ROUTE-TO-PA** conducted in cooperation with the DATABENC Technological district (Distretto ad Alta TecnologiA per i BENi Culturali - High technology Consortium for Cultural Heritage).
+The project is devoted to stimulate local communities to co-create Open data about Cultural Heritage, to imrove the quality and quantity of the Open Data available about the protection and preservation of Cultural Heritage and enhancement of local cultural and environment resources. The project has a target the Campania Region in Italy 
 
 ## Use cases
 
@@ -43,9 +43,8 @@ Log into following SPOD platform using Facebook Login
    1. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [A quick guide for SPOD platfrom](https://www.youtube.com/watch?v=h80nwnjQ040)
    2. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Other videos](https://github.com/routetopa/spod/wiki/Italian-videos-for-SPOD-platform/_edit)
 
-## <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=25px width=25px> Presentazioni 
-1. [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=FrVzGfuTFG0)
-2. [Social Platform for Open Data: a guided tour for SPOD 1.5](https://www.slideshare.net/routetopa/6-social-platform-for-open-data-a-guided-tour-for-spod-15) (la versione 1.5 è un po' datata ma gran parte delle funzionalità sono presenti nella presentazione, con una interfaccia e con prestazioni migliorate. 
+## <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=25px width=25px> LinkedIn slideShare 
+1. [Social Platform for Open Data: a guided tour for SPOD 1.5](https://www.slideshare.net/routetopa/6-social-platform-for-open-data-a-guided-tour-for-spod-15) (la versione 1.5 è un po' datata ma gran parte delle funzionalità sono presenti nella presentazione, con una interfaccia e con prestazioni migliorate. 
 
 ## Brochure 
  1. [La città di Prato che utilizza la piattaforma SPOD](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/Prato_Pilota_brochure.pdf) 
