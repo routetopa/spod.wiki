@@ -38,9 +38,9 @@ Log into following SPOD platform using Facebook Login
 1. [Social Platform for Open Data: a guided tour for SPOD 1.5](https://www.slideshare.net/routetopa/6-social-platform-for-open-data-a-guided-tour-for-spod-15) (1.5 Version is a bit dated but most of the features are present in the presentation, with an interface and improved performance).
 
 ## Brochures 
- 1. [Prato city uses SPOD platfrom ](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/Prato_Pilota_brochure.pdf) (Italian version)
+ 1. [Prato city uses SPOD platform ](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/Prato_Pilota_brochure.pdf) (Italian version)
  2. [ROUTE-TO-PA project presentation](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/ROUTE-TO-PA-BrochureV6.pdf)
- 3. [Hetor project](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/HETOR-Brochure_en.pdf) (versione Inglese)
+ 3. [Hetor project](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/HETOR-Brochure_en.pdf) 
 
 
 ## <img src="https://avatars1.githubusercontent.com/u/9919?v=4&s=200" height=25px width=25px> SPOD project  is  Open-Source and availableon here: 
