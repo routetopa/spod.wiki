@@ -54,4 +54,6 @@ Log into following SPOD platform using Facebook Login
 
 Papers are available [here](http://service.routetopa.eu:8000/d/ee4617f9d7/)
         
-
+##
+<li><a target="_parent" href="https://twitter.com/RouteToPA" class="twitter-follow-button" data-show-count="false">Follow @RouteToPA</a>
+<script src="https://gist.github.com/nisrulz/11c0d63428b108f10c83.js"></script>
