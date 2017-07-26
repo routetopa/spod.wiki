@@ -55,13 +55,17 @@ Log into following SPOD platform using Facebook Login
 Papers are available [here](http://service.routetopa.eu:8000/d/ee4617f9d7/)
         
 ##
-* <a target="_parent" href="https://twitter.com/RouteToPA" class="twitter-follow-button" data-show-count="false">Follow @RouteToPA</a>
-<script src="https://gist.github.com/nisrulz/11c0d63428b108f10c83.js"></script>
+* <a target="_parent" href="https://twitter.com/RouteToPA" class="twitter-follow-button" data-show-count="false">Follow @RouteToPA</a> <img src = "https://github.com/SPOD-Lab/Deployment/blob/master/Images/twitter_hover.png" alt="share on Tweet" width= "15px"; height="15px"/>
+
 
 * <a  href="http://www.routetopa.eu/" target="_blank"><img src="http://routetopa.eu/wp-content/uploads/2015/06/xLogoRtPA-150.png.pagespeed.ic.bMneOQbsEZ.png" alt="ROUTE TO PA project" style="width:15px;height:15px"/></a> 
 
-* frame src="https://www.facebook.com/plugins/share_button.php?href=https%3A%2F%2Fwww.facebook.com%2Froutetopa%2F&layout=button_count&size=small&mobile_iframe=true&width=80&height=20&appId" width="80" height="20" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true"></iframe>
+* <a href=https%3A%2F%2Fwww.facebook.com%2Froutetopa%2F&layout=button_count&size=small&mobile_iframe=true&width=80&height=20&appId" width="80" height="20" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowTransparency="true"></a>
+
+https://www.facebook.com/search/top/?q=routetopa
+
+<a class="social-callout-twitter btn btn-outline" href="https://www.facebook.com/search/top/?q=routetopa" data-ga-click="About, follow us on Twitter, style:button; location:centered">
+<span class="social-callout-twitter-logo"></span> Follow us on Facebook</a>
 
 <a class="social-callout-twitter btn btn-outline" href="https://twitter.com/RouteToPA" data-ga-click="About, follow us on Twitter, style:button; location:centered">
-        <span class="social-callout-twitter-logo"></span> Follow us on Twitter
-      </a>
+<span class="social-callout-twitter-logo"></span> Follow us on Twitter</a>
