@@ -35,6 +35,7 @@
     * [2.3/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v2.3)
     * [2.4/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v2.4)
     * [2.5/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v2.5)
+    * [2.6/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v2.6)
  * [Manuals](https://github.com/routetopa/spod/wiki/Manuals)
     * [Administrator Guide](http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf)
     * [User Guide](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf)
