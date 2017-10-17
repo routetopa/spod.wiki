@@ -44,20 +44,28 @@ SPOD  app mobile for SPOD v.2.6 requires to clear cache and data on  your Androi
 
  ### SPOD app mobile: news and updates
    * Google Play Store: Discover and download SPOD  app for your Android phone through the Google Store app. Search for keyword "SPOD Mobile" on the Google Play Store.
- --- Image
+
+![Google Play Store : Search](https://github.com/SPOD-Lab/Deployment/blob/master/Images/GooglePlayStore.png)
  ### SPOD app and authentication
-   * Standard authentication: on the left side the icon of SPOD Mobile, indeed on the right side the SPOD credential to access SPOD platform
+   * Standard authentication: on the left side the icon of SPOD Mobile, indeed on the right side the SPOD credentials to access SPOD platform
+![Spod app authentication](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODMobileStandardAuthentication.png)
    * Log In with Facebook  account allows users to log into SPOD platform using Facebook account and the Facebook log in page will be displayed
+
+![Connect with Facebook account](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODMobile-ConnectFacebook-en.png)
  ### SPOD app: news at glance
    * Create a media room that it will be synchronized in SPOD desktop version
-    * You can access several SPOD Mobile App functions on the menu page. Tap the menu icon (three horizontal line ) to view these options:
+    * You can access several SPOD Mobile App functions on the menu page. Tap the menu icon (three horizontal line ) to view these options
+![SPOD app: menu](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODAppMenu.png)
    * Populate your dataset starting to add new item in the media room that it will be synchronized in SPOD desktop version:
      * Each added photo is a geo-referenced GPS coordinate and additional data (such as Title, description) 
-
+![SPOD app: cocreation (UI)](https://github.com/SPOD-Lab/Deployment/blob/7b53c894a1e8513dfa15d09a9d8c53b09d842494/Images/SPODAppMobilenewUICocreation.png)
       * Synchronized dataset in SPOD desktop version  with initial data, such as Title, Description, Location, Date, Image, will be created
+![SPOD app v.2.6: media room in desktop version](https://github.com/SPOD-Lab/Deployment/blob/9e487c7612e74883d1b21563a11a0757d9d15ef1/Images/Mobile-MediaRoom.png)
  ### Agora and discussin room   
    * Show all rooms in Agora
-     * Details about a post with datalet 
+![Spod app v. 2.6: Agora](https://github.com/SPOD-Lab/Deployment/blob/6c82ca2b6c6e9d372406837860569e7309e2684f/Images/SPODAPP-Agora-1.png)
+   * Details about a post with datalet 
+![SPOD app v. 2.6: details in discussion room](https://github.com/SPOD-Lab/Deployment/blob/af82df7c347f40824e6ccd486ff3f73c7fa493cd/Images/SPODAPP-Agora-datalet%20-2.png)
  ### Agora and Comments Graph
    * A new graph, named Comments Graph, has been introduced to highlight the interaction among the users 
      * Features of the Comments Graph: 
