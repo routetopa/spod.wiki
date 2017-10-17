@@ -55,11 +55,11 @@ SPOD  app mobile for SPOD v.2.6 requires to clear cache and data on  your Androi
      * Each added photo is a geo-referenced GPS coordinate and additional data (such as Title, description) 
 
       * Synchronized dataset in SPOD desktop version  with initial data, such as Title, Description, Location, Date, Image, will be created
- ### Agora and discussin room 
-     * Show all rooms in Agora
+ ### Agora and discussin room   
+   * Show all rooms in Agora
      * Details about a post with datalet 
  ### Agora and Comments Graph
-     * A new graph, named Comments Graph, has been introduced to highlight the interaction among the users 
+   * A new graph, named Comments Graph, has been introduced to highlight the interaction among the users 
      * Features of the Comments Graph: 
        * The thickness of each edge  shows the number of received replies of an user
        * White highlighted incoming and outgoing edges upon mouse-over of an user show interaction among users  
