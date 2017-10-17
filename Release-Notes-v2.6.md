@@ -61,13 +61,16 @@ SPOD  app mobile for SPOD v.2.6 requires to clear cache and data on  your Androi
 ![SPOD app: cocreation (UI)](https://github.com/SPOD-Lab/Deployment/blob/7b53c894a1e8513dfa15d09a9d8c53b09d842494/Images/SPODAppMobilenewUICocreation.png)
       * Synchronized dataset in SPOD desktop version  with initial data, such as Title, Description, Location, Date, Image, will be created
 ![SPOD app v.2.6: media room in desktop version](https://github.com/SPOD-Lab/Deployment/blob/9e487c7612e74883d1b21563a11a0757d9d15ef1/Images/Mobile-MediaRoom.png)
- ### Agora and discussin room   
+ ### Agora and discussion room   
    * Show all rooms in Agora
 ![Spod app v. 2.6: Agora](https://github.com/SPOD-Lab/Deployment/blob/6c82ca2b6c6e9d372406837860569e7309e2684f/Images/SPODAPP-Agora-1.png)
    * Details about a post with datalet 
 ![SPOD app v. 2.6: details in discussion room](https://github.com/SPOD-Lab/Deployment/blob/af82df7c347f40824e6ccd486ff3f73c7fa493cd/Images/SPODAPP-Agora-datalet%20-2.png)
  ### Agora and Comments Graph
    * A new graph, named Comments Graph, has been introduced to highlight the interaction among the users 
+![Agora v. .2.6: Comments graph](https://github.com/SPOD-Lab/Deployment/blob/3ab2e58264c8a68c666b747692c25793c6baccbe/Images/CommentsGraph-Menu-Final.PNG)
      * Features of the Comments Graph: 
        * The thickness of each edge  shows the number of received replies of an user
-       * White highlighted incoming and outgoing edges upon mouse-over of an user show interaction among users  
+![Agora v.2.6: comments graph](https://github.com/SPOD-Lab/Deployment/blob/b429a7c7602b00610435983b9a4170c9ada818da/Images/CommentsGraph%20(2).png)
+       * White highlighted incoming and outgoing edges upon mouse-over of an user show interaction among users
+  ![Agora v.2.6: white edge ](https://github.com/SPOD-Lab/Deployment/blob/1b38511d894eed38cb359ffba19de6a1a6a139c3/Images/CommentsGraph-replies.PNG)
