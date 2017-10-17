@@ -1,5 +1,5 @@
 # SPOD "[Yildun](https://it.wikipedia.org/wiki/Yildun)" (v. 2.6) 
-### (October 13th 2017)
+### (October 17th 2017)
 
 The Social Platform for Open Data (SPOD) allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
 It will not have any significant feature but only minor bug fixing and importing SPOD source code to GitHub.
@@ -30,3 +30,36 @@ The Comments Graph highlights the interactions among users in a discussion room.
     * The thickness of each edge  shows the number of received replies of an user
     (GitHub issue #254 )
 
+### Fixed Issues
+All fixed  issues are available at following [link](https://github.com/routetopa/spod/issues?q=is%3Aissue+is%3Aclosed+milestone%3A%22SPOD+v.2.6+%28Yildun%29%22)
+
+#### Note
+SPOD  app mobile for SPOD v.2.6 requires to clear cache and data on  your Android phone (only  for previous installation of SPOD app):
+    * Uninstall SPOD app
+    * Clear browsing app of your Chrome app    (more details are available at https://support.google.com/chrome/answer/2392709?co=GENIE.Platform%3DAndroid&hl=en )
+    * Clear cache and  data of SPOD app
+
+
+ ## Some screenshots of the main features in “Yildun” (v.2.6) follow:
+
+ ### SPOD app mobile: news and updates
+   * Google Play Store: Discover and download SPOD  app for your Android phone through the Google Store app. Search for keyword "SPOD Mobile" on the Google Play Store.
+ --- Image
+ ### SPOD app and authentication
+   * Standard authentication: on the left side the icon of SPOD Mobile, indeed on the right side the SPOD credential to access SPOD platform
+   * Log In with Facebook  account allows users to log into SPOD platform using Facebook account and the Facebook log in page will be displayed
+ ### SPOD app: news at glance
+   * Create a media room that it will be synchronized in SPOD desktop version
+    * You can access several SPOD Mobile App functions on the menu page. Tap the menu icon (three horizontal line ) to view these options:
+   * Populate your dataset starting to add new item in the media room that it will be synchronized in SPOD desktop version:
+     * Each added photo is a geo-referenced GPS coordinate and additional data (such as Title, description) 
+
+      * Synchronized dataset in SPOD desktop version  with initial data, such as Title, Description, Location, Date, Image, will be created
+ ### Agora and discussin room 
+     * Show all rooms in Agora
+     * Details about a post with datalet 
+ ### Agora and Comments Graph
+     * A new graph, named Comments Graph, has been introduced to highlight the interaction among the users 
+     * Features of the Comments Graph: 
+       * The thickness of each edge  shows the number of received replies of an user
+       * White highlighted incoming and outgoing edges upon mouse-over of an user show interaction among users  
