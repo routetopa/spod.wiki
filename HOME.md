@@ -35,6 +35,7 @@
     * [2.3/Unukalhai](https://github.com/routetopa/spod/wiki/Release-Notes-v2.3)
     * [2.4/Vega](https://github.com/routetopa/spod/wiki/Release-Notes-v2.4)
     * [2.5/Wasat](https://github.com/routetopa/spod/wiki/Release-Notes-v2.5)
+    * [2.6/Yildun](https://github.com/routetopa/spod/wiki/Release-Notes-v2.6)
 
 
  * [Manuals](https://github.com/routetopa/spod/wiki/Manuals) 
