@@ -33,7 +33,7 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
     2. Manuale dell' amministratore [https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/AdministratorGuide_20170615_v2.4.pdf](https://github.com/SPOD-Lab/Deployment/blob/master/Manuals/AdministratorGuide_20170615_v2.4.pdf) (versione Inglese)
 2. Video sono disponibili ai seguenti link: 
    1. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
-   2. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Altri video per SPOD ](https://github.com/routetopa/spod/wiki/Italian-videos-for-SPOD-platform/_edit)
+   2. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Altri video per SPOD ](https://www.youtube.com/channel/UCAWoMmBHZoGgheViWek7-Ig/videos)
 
 ## <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=25px width=25px> Presentazioni 
 1. [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=FrVzGfuTFG0)
