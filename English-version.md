@@ -36,7 +36,7 @@ Log into following SPOD platform using Facebook Login
     1. User Guide [http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf) 
     2. Administrator Guide  [http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf)
 2. Available videos:
-   1. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [A quick guide for SPOD platfrom](https://www.youtube.com/watch?v=h80nwnjQ040)
+   1. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [A quick guide for SPOD platfrom](https://youtu.be/FrVzGfuTFG0)
    2. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Other videos](https://github.com/routetopa/spod/wiki/Italian-videos-for-SPOD-platform/_edit)
 
 ## <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=25px width=25px> LinkedIn slideShare 
