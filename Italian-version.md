@@ -28,12 +28,13 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
 <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Prato-platform.PNG">
 
 ## Manualistica
-Manuale utente [http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf) (versione Inglese)
+* Manuale utente [http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf) (versione Inglese)
 * Manuale dell' amministratore [http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf](
 http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf) (versione Inglese)
-2. Video sono disponibili ai seguenti link: 
-   1. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
-   2. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Altri video per SPOD ](https://www.youtube.com/channel/UCAWoMmBHZoGgheViWek7-Ig/videos)
+## <img src="http://1.bp.blogspot.com/-BpYbqwp4H10/WabUJa_rWmI/AAAAAAAATeM/2kQyFI6wecw38-m8kfopjne45RZ37n19wCK4BGAYYCw/s1600/youtubelogo.png" height=15% width=15%>
+ Video sono disponibili ai seguenti link: 
+* <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
+* <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Altri video per SPOD ](https://www.youtube.com/channel/UCAWoMmBHZoGgheViWek7-Ig/videos)
 
 ## <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=25px width=25px> Presentazioni 
 1. [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=FrVzGfuTFG0)
