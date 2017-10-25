@@ -47,8 +47,6 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
 ## <img src="https://www.gstatic.com/android/market_images/web/play_prism_hlock_2x.png" height=15% width=15%> 
 
 L'applicazione mobile, "SPOD Mobile",  offre l'accesso alla discussione e alle stanze di co-creazione (permettendo di spedire facilmente dati, ad esempio, catturando immagini, data e posizione in un set di dati).
-L’ app Android di SPOD (Social Platform for Open Data) permette creazioni di dataset di foto geolocalizzate 
-Discussioni nell' Agora e visualizzare grafici di Open Data precedentemente pubblicati sulla versione desktop della piattaforma di  SPOD. 
 
 Attualmente, le uniche piattaforme di SPOD disponibili con  l’app sono http//spod.routetopa.eu, http://prato.routetopa.eu, http://dublin-spod.routetopa.eu, http://spod.databenc.it (for Hetor).
 
