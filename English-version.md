@@ -66,6 +66,7 @@ Papers are available [here](http://service.routetopa.eu:8000/d/ee4617f9d7/)
 
 Mobile app of SPOD (Social Platform for Open Data)  allows you to join your own SPOD platform. You can join discussion on Agoras and upload geolocalized photos to CoCreation Rooms.
 Currently, the only platforms that are enabled to work with the mobile app are http://spod.routetopa.eu, http://prato.routetopa.eu, http://dublin-spod.routetopa.eu, http://spod.databenc.it (for Hetor).
+
 You can download the app from the Play Store for Android "SPOD” 
 - https://play.google.com/store/apps/details?id=eu.spod.isislab.spodapp&hl=en
 
