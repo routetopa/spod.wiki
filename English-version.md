@@ -37,7 +37,7 @@ Log into following SPOD platform using Facebook Login
     2. Administrator Guide  [http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf)
 2. Available videos:
    1. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [A quick guide for SPOD platfrom](https://youtu.be/FrVzGfuTFG0)
-   2. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Other videos](https://github.com/routetopa/spod/wiki/Italian-videos-for-SPOD-platform/_edit)
+   2. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Other videos](https://www.youtube.com/channel/UCAWoMmBHZoGgheViWek7-Ig/videos)
 
 ## <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=25px width=25px> LinkedIn slideShare 
 1. [Social Platform for Open Data: a guided tour for SPOD 1.5](https://www.slideshare.net/routetopa/6-social-platform-for-open-data-a-guided-tour-for-spod-15) (1.5 Version is a bit dated but most of the features are present in the presentation, with an interface and improved performance).
