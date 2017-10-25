@@ -35,9 +35,12 @@ Log into following SPOD platform using Facebook Login
 1. Manuals
     1. User Guide [http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf)
     2. Administrator Guide  [http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf](http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf)
-2. Available video:
-   1. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [A quick guide for SPOD platfrom](https://youtu.be/FrVzGfuTFG0)
-   2. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Other video](https://www.youtube.com/channel/UCAWoMmBHZoGgheViWek7-Ig/videos)
+
+
+## <img src="http://1.bp.blogspot.com/-BpYbqwp4H10/WabUJa_rWmI/AAAAAAAATeM/2kQyFI6wecw38-m8kfopjne45RZ37n19wCK4BGAYYCw/s1600/youtubelogo.png" height=20% width=20%> 
+
+  * <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [A quick guide for SPOD platfrom](https://youtu.be/FrVzGfuTFG0)
+  * <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Other video](https://www.youtube.com/channel/UCAWoMmBHZoGgheViWek7-Ig/videos)
 
 ## <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=25px width=25px> LinkedIn slideShare 
 1. [Social Platform for Open Data: a guided tour for SPOD 1.5](https://www.slideshare.net/routetopa/6-social-platform-for-open-data-a-guided-tour-for-spod-15) (1.5 Version is a bit dated but most of the features are present in the presentation, with an interface and improved performance).
@@ -60,7 +63,7 @@ Papers are available [here](http://service.routetopa.eu:8000/d/ee4617f9d7/)
         
 ## Social media  
 <a  href= "https://twitter.com/hashtag/routetopa" target="_blank">
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/twitter_hover.png" alt="Twitter" width=25px height=25px/></a>, <a  href="https://www.facebook.com/search/top/?q=routetopa" target="_blank"><img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/facebook_hover.png" alt="Twitter" width=25px height=25px/></a> 
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/twitter_hover.png" alt="Twitter" width=5% height=5%/></a>, <a  href="https://www.facebook.com/search/top/?q=routetopa" target="_blank"><img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/facebook_hover.png" alt="Twitter" width=2% height=2%/></a> 
 
 ## <img src="https://www.gstatic.com/android/market_images/web/play_prism_hlock_2x.png" height=15% width=15%> 
 
