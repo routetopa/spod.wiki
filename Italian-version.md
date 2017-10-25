@@ -67,4 +67,4 @@ Papers are available [here](http://service.routetopa.eu:8000/d/ee4617f9d7/)
         
 ## Social media
 <a  href= "https://twitter.com/hashtag/routetopa" target="_blank">
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/twitter_hover.png" alt="Twitter" width=5% height=5%/></a>, <a  href="https://www.facebook.com/search/top/?q=routetopa" target="_blank"><img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/facebook_hover.png" alt="Twitter" width=5% height=2%/></a> 
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/twitter_hover.png" alt="Twitter" width=5% height=5%/></a>, <a  href="https://www.facebook.com/search/top/?q=routetopa" target="_blank"><img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/facebook_hover.png" alt="Twitter" width=2% height=2%/></a> 
