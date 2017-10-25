@@ -27,10 +27,9 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
 * Prato: [http://prato.routetopa.eu/](http://prato.routetopa.eu/) 
 <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Prato-platform.PNG">
 
-## Documentazione
-1. Manualistica
-    1. Manuale utente [http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf) (versione Inglese)
-    2. Manuale dell' amministratore [http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf](
+## Manualistica
+Manuale utente [http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf) (versione Inglese)
+* Manuale dell' amministratore [http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf](
 http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf) (versione Inglese)
 2. Video sono disponibili ai seguenti link: 
    1. <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
