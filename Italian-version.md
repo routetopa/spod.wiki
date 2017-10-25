@@ -44,6 +44,17 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
  2. [Una presentazione del progetto ROUTE-TO-PA ](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/ROUTE-TO-PA-BrochureV6.pdf)(versione Inglese)
  3. [Il progetto Hetor](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/HETOR-Brochure_en.pdf) (versione Inglese)
 
+## <img src="https://www.gstatic.com/android/market_images/web/play_prism_hlock_2x.png" height=15% width=15%> 
+
+L'applicazione mobile, "SPOD Mobile",  offre l'accesso alla discussione e alle stanze di co-creazione (permettendo di spedire facilmente dati, ad esempio, catturando immagini, data e posizione in un set di dati).
+L’ app Android di SPOD (Social Platform for Open Data)   permette 
+Creazioni di dataset di foto geolocalizzate 
+Discussioni nell ‘ Agora e visualizzare grafici di Open Data precedentemente pubblicati sulla versione desktop della piattaforma di  SPOD. 
+
+Attualmente, le uniche piattaforme di SPOD disponibili con  l’app sono http//spod.routetopa.eu, http://prato.routetopa.eu, http://dublin-spod.routetopa.eu, http://spod.databenc.it (for Hetor).
+
+SPOD Mobile è disponibile su Google Play:   
+https://play.google.com/store/apps/details?id=eu.spod.isislab.spodapp&hl=it
 
 ## <img src="https://avatars1.githubusercontent.com/u/9919?v=4&s=200" height=25px width=25px> Il progetto SPOD è Open-Source
 Il progetto SPOD è disponibile 
