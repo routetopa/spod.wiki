@@ -32,7 +32,7 @@ Si può effettuare l'accesso alle seguenti piattaforme SPOD dei pilots del proge
 * Manuale dell' amministratore [http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf](
 http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf) (versione Inglese)
 
-## <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/YoutubeLogoLink.png" height=3% width=3%>Video
+## <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/YoutubeLogoLink.png" height=4% width=4%>Video
 * <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Una rapida introduzione per la piattaforma SPOD](https://www.youtube.com/watch?v=h80nwnjQ040)
 * <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Altri video per SPOD ](https://www.youtube.com/channel/UCAWoMmBHZoGgheViWek7-Ig/videos)
 
