@@ -37,7 +37,7 @@ Log into following SPOD platform using Facebook Login
     2. Administrator Guide  [http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf](http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf)
 
 
-### <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/YoutubeLogoLink.png" height=3% width=3%>Video
+### <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/YoutubeLogoLink.png" height=4% width=4%>Video
 
   * <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [A quick guide for SPOD platfrom](https://youtu.be/FrVzGfuTFG0)
   * <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Other video](https://www.youtube.com/channel/UCAWoMmBHZoGgheViWek7-Ig/videos)
