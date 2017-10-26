@@ -37,12 +37,12 @@ Log into following SPOD platform using Facebook Login
     2. Administrator Guide  [http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf](http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf)
 
 
-## <img src="http://1.bp.blogspot.com/-BpYbqwp4H10/WabUJa_rWmI/AAAAAAAATeM/2kQyFI6wecw38-m8kfopjne45RZ37n19wCK4BGAYYCw/s1600/youtubelogo.png" height=20% width=20%> 
+### <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/YoutubeLogoLink.png" height=3% width=3%>Video
 
   * <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [A quick guide for SPOD platfrom](https://youtu.be/FrVzGfuTFG0)
   * <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" height=24px width=24px> [Other video](https://www.youtube.com/channel/UCAWoMmBHZoGgheViWek7-Ig/videos)
 
-## <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=25px width=25px> LinkedIn slideShare 
+## <img src="https://public.slidesharecdn.com/favicon.ico?d8e2a4ed15" height=25px width=25px> SlideShare 
 1. [Social Platform for Open Data: a guided tour for SPOD 1.5](https://www.slideshare.net/routetopa/6-social-platform-for-open-data-a-guided-tour-for-spod-15) (1.5 Version is a bit dated but most of the features are present in the presentation, with an interface and improved performance).
 
 ## Brochures 
