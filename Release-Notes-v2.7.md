@@ -67,8 +67,6 @@ Enable the push notifications in each discussion room in Agora or Cocreation dat
   * How to enable push notifications in discussion rooms
 ![Push Notifications in discussion room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Mobile-PushNotificationDiscussionRoom.png)
 
-  * E-mail and push notifications on mobile device
-![E-mail and push notifications on mobile device](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PushNotificationDiscussionRoom.png)
 * **Activity Notifications in Agora and Cocreation rooms** (SPOD desktop version)
   * User can enable e-mail notifications (e.g. new comment, mention etc.) in the discussion room
 (1) On the upper right-hand corner, click on the “SPOD email notification”  from the drop down menu and choosing the type notification 
