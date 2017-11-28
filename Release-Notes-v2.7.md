@@ -53,12 +53,17 @@ _**Some screenshots of the main features in “Zaniah” (v.2.7) follow:**_
 * SPOD app and Cocreation: Data room
   * All features in Data room: dataset, metadata, notes, discussion and datalets
 ![SPOD app and Cocreation: Data room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Mobile-Dataroom-2.png)
+
+***
+
+![SPOD app and Cocreation: Data room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Mobile-Cocreation-0-Menu.png)
 * Cocreation:knowledge room
   * All features in Knowledge room: Explore, Ideas, Outcomes and Datalets
---- image
+![SPOD app and Cocreation: Data room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Mobile-Cocreation-knowledge-Menu.png)
 * Push notifications on Mobile SPOD app
 Enable the push notifications in each discussion room in Agora or Cocreation data or media rooms
   * How to enable Push Notifications
+
   * How to enable push notifications in discussion rooms
   * E-mail and push notifications on mobile device
 
