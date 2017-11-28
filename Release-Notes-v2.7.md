@@ -7,12 +7,12 @@ It will not have any significant feature but only minor bug fixing and importing
 ***
 ## Major features
 
-* SPOD app for Android Mobile 
+* **SPOD app for Android Mobile** 
 A SPOD Mobile application highlights the main features of desktop version of SPOD platform: the Agora and the Cocreation with email and push notifications.   
 The Cocreation media room of the  mobile SPOD app allows to create a gallery of photo in an own room, with additional data, such as Description, Title, Date and photos and to see exactly where the photo was taken with geolocalization details (GPS coordinates). This room with media datasets will be synchronized on the SPOD platform to enrich with other data cultural information and afterwards to publish in SPOD platform.
 By using SPOD Mobile users will not only share content (e.g., photos) but photos will also include automatically geolocation for each photo in the mobile app. 
 
-What’s new in SPOD app:
+**What’s new in SPOD app**:
 * Cocreation data room and knowledge rooms 
   * Discussion
   * Metadata
@@ -43,24 +43,23 @@ SPOD  app mobile 1.2.1 for SPOD v.2.7 requires to clear cache and data on  your 
 
 _**Some screenshots of the main features in “Zaniah” (v.2.7) follow:**_
 
-* SPOD app mobile and authentication
+* **SPOD app mobile and authentication**
   * spod.routetopa.eu, prato.routetopa.eu, Dublin-spod.routetopa.eu, spod.databenc.it , http://nl-spod.routetopa.eu/  are enabled platforms.
 ![Login](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODMobileStandardAuthentication.png)
 
-* SPOD app mobile: news at glance
+* **SPOD app mobile: news at glance**
   * Cocreation: Knowledge, media and data rooms
 ![Knowledge, media and data rooms](https://github.com/SPOD-Lab/Deployment/blob/master/Images/KnowledgeDatamediaRoom-SPODMobile-1.png)
-* SPOD app and Cocreation: Data room
+* **SPOD app and Cocreation: Data room**
   * All features in Data room: dataset, metadata, notes, discussion and datalets
 ![SPOD app and Cocreation: Data room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Mobile-Dataroom-2.png)
 
 ***
-
 ![SPOD app and Cocreation: Data room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Mobile-Cocreation-0-Menu.png)
-* Cocreation:knowledge room
+* **Cocreation:knowledge room**
   * All features in Knowledge room: Explore, Ideas, Outcomes and Datalets
 ![SPOD app and Cocreation: Data room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Mobile-Cocreation-knowledge-Menu.png)
-* Push notifications on Mobile SPOD app
+* **Push notifications on Mobile SPOD app**
 Enable the push notifications in each discussion room in Agora or Cocreation data or media rooms
   * How to enable Push Notifications
 ![Push Notifications](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Mobile-PushNotificationSettings.png)
