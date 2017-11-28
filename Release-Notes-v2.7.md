@@ -63,22 +63,21 @@ _**Some screenshots of the main features in “Zaniah” (v.2.7) follow:**_
 * Push notifications on Mobile SPOD app
 Enable the push notifications in each discussion room in Agora or Cocreation data or media rooms
   * How to enable Push Notifications
+![Push Notifications](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Mobile-PushNotificationSettings.png)
 
   * How to enable push notifications in discussion rooms
-  * E-mail and push notifications on mobile device
+![Push Notifications in discussion room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Mobile-PushNotificationDiscussionRoom.png)
 
+  * E-mail and push notifications on mobile device
+![E-mail and push notifications on mobile device](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PushNotificationDiscussionRoom.png)
 * Activity Notifications in Agora and Cocreation room (SPOD desktop version)
   * User can enable e-mail notifications (e.g. new comment, mention etc.) in the discussion room
 (1) On the upper right-hand corner, click on the “SPOD email notification”  from the drop down menu and choosing the type notification 
-
+![SPOD email notification](https://github.com/SPOD-Lab/Deployment/blob/master/Images/ActivityNotification-SPODDesktopVersion-1.png)
 ***
 **IMPORTANT**: notifications set on the desktop version are for E-MAIL NOTIFICATIONS, when set on the mobile phone, are for the Android notification (on the status bar on the top). 
-***
-image ---
-(2) Notification email policy  (Immediately, Every day, Every month, Enable/disable notifications)
--- image
-(3) Enable email notifications, on the left side, in a discussion room of the Agora
--- image
+
 * **Map with categories for markers**
 Maps shows grouping markers by category (the legend with categories on the right bottom side).
 The screenshot below shows types of trees in Prato, Italy.
+![Map with categories for markers](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MapMarkersCategories.png)
