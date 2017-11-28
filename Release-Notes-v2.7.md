@@ -24,10 +24,10 @@ SPOD Mobile app: SPOD app for Android is currently published and available on th
 (https://play.google.com/store/apps/details?id=eu.spod.isislab.spodapp&hl=en)
 
 ***
+* **Activity Notification of the Agora  and Cocreation rooms**
 
-o	Activity Notification of the Agora  and Cocreation rooms
 To alert users to new activity in SPOD (desktop or app version), notifications will be sent either by email or for users with mobile devices through push notification.
 Any user can receive push notifications directly to the mobile device and these notifications can be customized. 
-o	Maps in the Controllet: the map can specify a category for the markers.
+* **Maps in the Controllet**: the map can specify a category for the markers.
 
 
