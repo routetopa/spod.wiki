@@ -45,16 +45,14 @@ _**Some screenshots of the main features in “Zaniah” (v.2.7) follow:**_
 
 * SPOD app mobile and authentication
   * spod.routetopa.eu, prato.routetopa.eu, Dublin-spod.routetopa.eu, spod.databenc.it , http://nl-spod.routetopa.eu/  are enabled platforms.
+![Login](https://github.com/SPOD-Lab/Deployment/blob/master/Images/SPODMobileStandardAuthentication.png)
 
----- image
 * SPOD app mobile: news at glance
   * Cocreation: Knowledge, media and data rooms
-
---- image
+![Knowledge, media and data rooms](https://github.com/SPOD-Lab/Deployment/blob/master/Images/KnowledgeDatamediaRoom-SPODMobile-1.png)
 * SPOD app and Cocreation: Data room
   * All features in Data room: dataset, metadata, notes, discussion and datalets
-
----image 2
+![SPOD app and Cocreation: Data room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Mobile-Dataroom-2.png)
 * Cocreation:knowledge room
   * All features in Knowledge room: Explore, Ideas, Outcomes and Datalets
 --- image
