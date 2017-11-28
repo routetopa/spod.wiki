@@ -31,3 +31,51 @@ Any user can receive push notifications directly to the mobile device and these 
 * **Maps in the Controllet**: the map can specify a category for the markers.
 
 
+### Fixed Issues
+All fixed issues are available at following [link](https://github.com/routetopa/spod/issues?q=is%3Aissue+is%3Aclosed+milestone%3A%22SPOD+v.2.6+%28Yildun%29%22)
+
+### Note
+SPOD  app mobile 1.2.1 for SPOD v.2.7 requires to clear cache and data on  your Android phone (only  for previous installation of SPOD app):
+* Updating SPOD app through Google Play
+* Clear browsing app of your Chrome app    (more details are available at https://support.google.com/chrome/answer/2392709?co=GENIE.Platform%3DAndroid&hl=en )
+* Clear cache and  data of SPOD app
+
+
+_**Some screenshots of the main features in “Zaniah” (v.2.7) follow:**_
+
+* SPOD app mobile and authentication
+  * spod.routetopa.eu, prato.routetopa.eu, Dublin-spod.routetopa.eu, spod.databenc.it , http://nl-spod.routetopa.eu/  are enabled platforms.
+
+---- image
+* SPOD app mobile: news at glance
+  * Cocreation: Knowledge, media and data rooms
+
+--- image
+* SPOD app and Cocreation: Data room
+  * All features in Data room: dataset, metadata, notes, discussion and datalets
+
+---image 2
+* Cocreation:knowledge room
+  * All features in Knowledge room: Explore, Ideas, Outcomes and Datalets
+--- image
+* Push notifications on Mobile SPOD app
+Enable the push notifications in each discussion room in Agora or Cocreation data or media rooms
+  * How to enable Push Notifications
+  * How to enable push notifications in discussion rooms
+  * E-mail and push notifications on mobile device
+
+* Activity Notifications in Agora and Cocreation room (SPOD desktop version)
+  * User can enable e-mail notifications (e.g. new comment, mention etc.) in the discussion room
+(1) On the upper right-hand corner, click on the “SPOD email notification”  from the drop down menu and choosing the type notification 
+
+***
+**IMPORTANT**: notifications set on the desktop version are for E-MAIL NOTIFICATIONS, when set on the mobile phone, are for the Android notification (on the status bar on the top). 
+***
+image ---
+(2) Notification email policy  (Immediately, Every day, Every month, Enable/disable notifications)
+-- image
+(3) Enable email notifications, on the left side, in a discussion room of the Agora
+-- image
+* **Map with categories for markers**
+Maps shows grouping markers by category (the legend with categories on the right bottom side).
+The screenshot below shows types of trees in Prato, Italy.
