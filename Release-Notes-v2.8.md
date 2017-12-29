@@ -35,3 +35,7 @@ All the other platforms will be updated at the beginning of the next month.
 * **SPOD Mobile app** 
 The “What’s new” page has been introduced in the app mobile to show all activities in SPOD platform, it allows adding posts with image  of the own gallery or take a photo.
 ![What's new in SPOD app](https://raw.githubusercontent.com/SPOD-Lab/Deployment/51615844016b92257f52808fb51847684a08bc29/Images/AppWhatsNew.png)
+
+* **Agora and maps**: a wizard helps to create a user-generate street maps adding all kinds of useful details.
+
+![Agora and map](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Agora+Maps.png)
