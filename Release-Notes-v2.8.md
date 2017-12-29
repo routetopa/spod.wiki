@@ -18,3 +18,10 @@ comments with likes, photos (taken from gallery or take a picture)
 ## Minor features
 * **Cocreation media room**: Delete the photos in the gallery of the photos of the Cocreation data or media rooms 
 (Dublin Feedback, November 15 2017, issue of the GitHub #319 )
+
+## Fixed Issues
+All fixed bugs are available at address on the GitHub at link (https://github.com/routetopa/spod/milestone/14?closed=1);
+
+**Notes**
+Upgrading to the new release (v.2.8) of the following platforms: spod.routetopa.eu, spod.databenc.it, prato.routetopa.eu.
+All the other platforms will be updated at the beginning of the next month.
