@@ -25,3 +25,8 @@ All fixed bugs are available at address on the GitHub at link (https://github.co
 **Notes**
 Upgrading to the new release (v.2.8) of the following platforms: spod.routetopa.eu, spod.databenc.it, prato.routetopa.eu.
 All the other platforms will be updated at the beginning of the next month.
+
+**Some screenshots of the main features in “Zaurak” (v.2.8) follow:**
+* Cocreation data room: import from SPOD platform
+  * **_IMPORT FROM SPOD_** button  (as depicted in screenshot (1), (2), (3) ) of the Cocreation data room  opens a wizard that allows to choose datasets  of the open data providers (e.g., “FROM PROVIDER” tab) or    published cocreated datasets  stored in the  SPOD platform; finally the “IMPORT DATASET” button allows to import the chosen datasets in the sheet of the Cocreation data room.
+
