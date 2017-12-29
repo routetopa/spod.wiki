@@ -1,4 +1,4 @@
-# SPOD "[Zaurak](https://en.wikipedia.org/wiki/Eta_Virginis)" (v. 2.8) 
+# SPOD "[Zaurak](https://en.wikipedia.org/wiki/Gamma_Eridani)" (v. 2.8) 
 ### (December 20th 2017)
 
 The Social Platform for Open Data (SPOD) allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
@@ -7,4 +7,14 @@ It will not have any significant feature but only minor bug fixing and importing
 ***
 ## Major features
 
-* **SPOD app for Android Mobile** 
+* **Introducing maplets  in My space and Agora**:  the map datalet, implemented in collaboration with Ancitel team, has been  introduced also in  Agora and My space of SPOD platform. A wizard helps to create a user-generate street maps adding all kinds of useful details.
+ 	(Prato Feedback, December 20, 2016, #175)
+* **Cocreation**
+  * A new feature, a new “IMPORT FROM SPOD” button in the Cocreation data  rooms, allows to import  datasets from SPOD platform , i.e. selecting datasets stored on the SPOD platform (among the Open data providers ) or published in the Cocreation rooms.
+
+* **Mobile SPOD app**:  the new version (v. 1.3.0) introduces  the social  activities of the  What’s new page  allowing 
+comments with likes, photos (taken from gallery or take a picture)
+
+## Minor features
+* **Cocreation media room**: Delete the photos in the gallery of the photos of the Cocreation data or media rooms 
+(Dublin Feedback, November 15 2017, issue of the GitHub #319 )
