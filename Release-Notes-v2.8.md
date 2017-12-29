@@ -30,3 +30,4 @@ All the other platforms will be updated at the beginning of the next month.
 * Cocreation data room: import from SPOD platform
   * **_IMPORT FROM SPOD_** button  (as depicted in screenshot (1), (2), (3) ) of the Cocreation data room  opens a wizard that allows to choose datasets  of the open data providers (e.g., “FROM PROVIDER” tab) or    published cocreated datasets  stored in the  SPOD platform; finally the “IMPORT DATASET” button allows to import the chosen datasets in the sheet of the Cocreation data room.
 
+![Import from SPOD](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationImportFromSPOD.png)
