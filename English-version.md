@@ -47,7 +47,7 @@ Log into following SPOD platform using Facebook Login
 
 ## Brochures 
  1. [Prato city uses SPOD platform ](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/Prato_Pilota_brochure.pdf) (Italian version)
- 2. [ROUTE-TO-PA project presentation](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/ROUTE-TO-PA-BrochureV6.pdf)
+ 2. [ROUTE-TO-PA project presentation](http://service.routetopa.eu:8000/f/d91f8ba6fb/)
  3. [Hetor project](https://github.com/SPOD-Lab/Deployment/blob/master/Documents/HETOR-Brochure_en.pdf) 
 
 
