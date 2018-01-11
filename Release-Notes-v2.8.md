@@ -15,6 +15,8 @@ It will not have any significant feature but only minor bug fixing and importing
 * **Mobile SPOD app**:  the new version (v. 1.3.0) introduces  the social  activities of the  What’s new page  allowing 
 comments with likes, photos (taken from gallery or take a picture)
 
+* ** Silverdecisions 1.0: it is now possible into MySpace to use the updated version of SilverDecisions 1.0. For specific documentation, you can access https://github.com/SilverDecisions/SilverDecisions/wiki/Documentation 
+
 ## Minor features
 * **Cocreation media room**: Delete the photos in the gallery of the photos of the Cocreation data or media rooms 
 (Dublin Feedback, November 15 2017, issue of the GitHub #319 )
