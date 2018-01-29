@@ -38,6 +38,8 @@
     * [2.6/Yildun](https://github.com/routetopa/spod/wiki/Release-Notes-v2.6)
     * [2.7/Zaniath](https://github.com/routetopa/spod/wiki/Release-Notes-v2.7)
     * [2.8/Zaurak](https://github.com/routetopa/spod/wiki/Release-Notes-v2.8)
+    * [2.9/RC](https://github.com/routetopa/spod/wiki/Release-Notes-v2.9)
+    * [3.0/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v3.0)
 
  * [Manuals](https://github.com/routetopa/spod/wiki/Manuals) 
     * [Administrator Guide](http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf)
