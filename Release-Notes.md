@@ -12,4 +12,4 @@
  * [2.7/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v2.7) - November 27th 2017
  * [2.8/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v2.8) - December 20th 2017
  * [2.9/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v2.9) - January 26th 2018
- * [2.8/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v3.0) - january 31th 2018
+ * [3.0/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v3.0) - january 31th 2018
