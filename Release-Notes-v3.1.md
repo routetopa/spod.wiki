@@ -44,16 +44,16 @@ The Prato platform will be updated at the beginning of the next month (April 201
  * Clear cache and  data of SPOD app
 
 
-**Some screenshots of the main features in “Zaurak” (v.2.8) follow:**
-* Cocreation data room: import from SPOD platform
-  * **_IMPORT FROM SPOD_** button  (as depicted in screenshot (1), (2), (3) ) of the Cocreation data room  opens a wizard that allows to choose datasets  of the open data providers (e.g., “FROM PROVIDER” tab) or    published cocreated datasets  stored in the  SPOD platform; finally the “IMPORT DATASET” button allows to import the chosen datasets in the sheet of the Cocreation data room.
+**Some screenshots of the main features in “Zavijah” (v.3.1) follow:**
+* Publish into CKAN open data portal
+  * Specify details such as CKAN platform address, CKAN and organization API keys. 
 
 ![Import from SPOD](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationImportFromSPOD.png)
-
-* **SPOD Mobile app** 
-The “What’s new” page has been introduced in the app mobile to show all activities in SPOD platform, it allows adding posts with image  of the own gallery or take a photo.
-![What's new in SPOD app](https://raw.githubusercontent.com/SPOD-Lab/Deployment/51615844016b92257f52808fb51847684a08bc29/Images/AppWhatsNew.png)
-
-* **Agora and maps**: a wizard helps to create a user-generate street maps adding all kinds of useful details.
-
-![Agora and map](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Agora+Maps.png)
+  * The imported dataset will be shown
+![A wizard shows datalet in Co-cocreationdata room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Agora+Maps.png)
+  *  Metadata and  notes to the co-created dataset will be shown
+  *  Publish notes to the co-created dataset
+  *  Here the publication of dataset with metadata and notes on the CKAN portal
+* Co-creation data room and shape geospatial file type (such as Shapefiles)
+  * The  “Import  ShapeFile” new button opens a wizard  to upload the shapefile (.zip)
+  * The shapefile in the Co-creation data room
