@@ -56,4 +56,4 @@ The Prato platform will be updated at the beginning of the next month (April 201
   * The  “Import  ShapeFile” new button opens a wizard  to upload the shapefile (.zip)
 ![The “Import  ShapeFile” new button opens a wizard  to upload the shapefile](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/2d2f232f34433a645a9521af773668eda81cc241/Images/ImportShapeFileIntoCKAN-7.png)
   * The shapefile in the Co-creation data room
-![The shapefile in the Co-creation data room](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/2d2f232f34433a645a9521af773668eda81cc241/Images/ImportShapeFileIntoCKAN-8.png))
+![The shapefile in the Co-creation data room](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/2d2f232f34433a645a9521af773668eda81cc241/Images/ImportShapeFileIntoCKAN-8.png)
