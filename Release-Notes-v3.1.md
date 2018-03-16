@@ -26,31 +26,23 @@ Fixed bugs in SPOD  mobile app:
   * Timeline and media slider dalatets show more descriptive fields in step 3 of the wizard of the Controllet. (GitHub issues #294, #360) 
 
 **Fixed Issues**
-All fixed issues are available on the Git Hub at following link
+All fixed issues are available on the Git Hub at following [link](https://github.com/routetopa/spod/milestone/17?closed=1)
 
 
 .....
 
-* **Introducing maplets  in My space and Agora**:  the map datalet, implemented in collaboration with Ancitel team, has been  introduced also in  Agora and My space of SPOD platform. A wizard helps to create a user-generate street maps adding all kinds of useful details.
- 	(Prato Feedback, December 20, 2016, #175)
-* **Cocreation**
-  * A new feature, a new “IMPORT FROM SPOD” button in the Cocreation data  rooms, allows to import  datasets from SPOD platform , i.e. selecting datasets stored on the SPOD platform (among the Open data providers ) or published in the Cocreation rooms.
-
-* **Mobile SPOD app**:  the new version (v. 1.3.0) introduces  the social  activities of the  What’s new page  allowing 
-comments with likes, photos (taken from gallery or take a picture)
-
-* **Silverdecisions 1.0**: it is now possible into MySpace to use the updated version of SilverDecisions 1.0. For specific documentation, you can access https://github.com/SilverDecisions/SilverDecisions/wiki/Documentation 
-
-## Minor features
-* **Cocreation media room**: Delete the photos in the gallery of the photos of the Cocreation data or media rooms 
-(Dublin Feedback, November 15 2017, issue of the GitHub #319 )
 
 ## Fixed Issues
 All fixed bugs are available at address on the GitHub at link (https://github.com/routetopa/spod/milestone/14?closed=1);
 
 **Notes**
-Upgrading to the new release (v.2.8) of the following platforms: spod.routetopa.eu, spod.databenc.it, prato.routetopa.eu.
-All the other platforms will be updated at the beginning of the next month.
+(1) Upgrading to the new release (v.3.1) of the following platforms: spod.routetopa.eu, spod.databenc.it, dublin-spod.routetopa.eu, nl-spod.routetopa.eu, issy.routetopa.eu.
+The Prato platform will be updated at the beginning of the next month (April 2018).
+(2)SPOD  app mobile 1.3.1 for SPOD v.3.1 requires to clear cache and data on  your Android phone (only  for previous installation of SPOD app):
+ * Updating SPOD app through Google Play
+ * Clear browsing app of your Chrome app    (more details are available at https://support.google.com/chrome/answer/2392709?co=GENIE.Platform%3DAndroid&hl=en )
+ * Clear cache and  data of SPOD app
+
 
 **Some screenshots of the main features in “Zaurak” (v.2.8) follow:**
 * Cocreation data room: import from SPOD platform
