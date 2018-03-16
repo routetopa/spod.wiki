@@ -45,15 +45,15 @@ The Prato platform will be updated at the beginning of the next month (April 201
 
 ![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-1.png)
   * The imported dataset will be shown
-![The dataset ](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-2.png))
+![The dataset ](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-2.png)
   *  Metadata and  notes to the co-created dataset will be shown
-![Metadata and  notes to the co-created dataset will be shown](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-3.png))
+![Metadata and  notes to the co-created dataset will be shown](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-3.png)
   *  Publish notes to the co-created dataset
-![Publish notes to the co-created dataset](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-4.png))
+![Publish notes to the co-created dataset](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-4.png)
   *  Here the publication of dataset with metadata and notes on the CKAN portal
-![The publication of dataset with metadata and notes on the CKAN portal](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-5.png))
+![The publication of dataset with metadata and notes on the CKAN portal](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-5.png)
 * Co-creation data room and shape geospatial file type (such as Shapefiles)
   * The  “Import  ShapeFile” new button opens a wizard  to upload the shapefile (.zip)
-![The publication of dataset with metadata and notes on the CKAN portal](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-5.png))
+![The publication of dataset with metadata and notes on the CKAN portal](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-6.png)
   * The shapefile in the Co-creation data room
-![The publication of dataset with metadata and notes on the CKAN portal](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-5.png))
+![The publication of dataset with metadata and notes on the CKAN portal](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-7.png)
