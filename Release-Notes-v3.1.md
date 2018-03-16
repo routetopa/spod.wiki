@@ -28,10 +28,6 @@ Fixed bugs in SPOD  mobile app:
 **Fixed Issues**
 All fixed issues are available on the Git Hub at following [link](https://github.com/routetopa/spod/milestone/17?closed=1)
 
-
-.....
-
-
 ## Fixed Issues
 All fixed bugs are available at address on the GitHub at link (https://github.com/routetopa/spod/milestone/14?closed=1);
 
@@ -43,17 +39,21 @@ The Prato platform will be updated at the beginning of the next month (April 201
  * Clear browsing app of your Chrome app    (more details are available at https://support.google.com/chrome/answer/2392709?co=GENIE.Platform%3DAndroid&hl=en )
  * Clear cache and  data of SPOD app
 
-
 **Some screenshots of the main features in “Zavijah” (v.3.1) follow:**
 * Publish into CKAN open data portal
   * Specify details such as CKAN platform address, CKAN and organization API keys. 
 
-![Import from SPOD](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CocreationImportFromSPOD.png)
+![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-1.png)
   * The imported dataset will be shown
-![A wizard shows datalet in Co-cocreationdata room](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Agora+Maps.png)
+![The dataset ](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-2.png))
   *  Metadata and  notes to the co-created dataset will be shown
+![Metadata and  notes to the co-created dataset will be shown](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-3.png))
   *  Publish notes to the co-created dataset
+![Publish notes to the co-created dataset](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-4.png))
   *  Here the publication of dataset with metadata and notes on the CKAN portal
+![The publication of dataset with metadata and notes on the CKAN portal](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-5.png))
 * Co-creation data room and shape geospatial file type (such as Shapefiles)
   * The  “Import  ShapeFile” new button opens a wizard  to upload the shapefile (.zip)
+![The publication of dataset with metadata and notes on the CKAN portal](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-5.png))
   * The shapefile in the Co-creation data room
+![The publication of dataset with metadata and notes on the CKAN portal](![Publish dataset in the CKAN portal](https://github.com/SPOD-Lab/Deployment/blob/master/Images/PublishIntoCKAN-5.png))
