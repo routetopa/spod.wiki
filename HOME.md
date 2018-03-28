@@ -44,9 +44,9 @@
 
  * [Manuals](https://github.com/routetopa/spod/wiki/Manuals) 
     * [Administrator Guide](http://spod.routetopa.eu/Manual/SPODAdministratorGuideCurrentVersion.pdf)
-    * [User Guide](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf)
-    *  <a href="http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf" target="blank">User Guide</a>
-    *[adjustable](http://google.com "Giiidd"){:target="_blank"}
+    * [User Guide](http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf){:target="_blank"}
+    * <a href="http://spod.routetopa.eu/Manual/SPODManualCurrentVersion.pdf" target="blank">User Guide</a>
+    * [adjustable](http://google.com "Giiidd"){:target="_blank"}
 
  * [Video](https://github.com/routetopa/spod/wiki/Video) 
     * [Italian videos](https://github.com/routetopa/spod/wiki/Italian-videos-for-SPOD-platform)
