@@ -1,4 +1,4 @@
-List of English videos in SPOD platform
+List of English videos for SPOD platform
 * <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" alt="SPOD video" width = 24px; height=24px;>  <a href="https://youtu.be/FrVzGfuTFG0" target="_blank"> A quick introduction v.2.3 </a>
 
 * <img src="https://cdn4.iconfinder.com/data/icons/bettericons/354/youtube-128.png" alt="SPOD video" width= 24px; height=24px;> <a href="https://youtu.be/38kVeZ9zOW8" target="_blank" >Create visualization with Open Data (Controllet) v.1.7</a>
