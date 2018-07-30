@@ -42,5 +42,8 @@ All fixed issues are available on the Git Hub at following [link](https://github
 **Some screenshots of the main features in “Zibal” (v.3.2) follow:**
 * SPOD and metadata standard: Choose the standard metadata (DCAT-AP or Common core)
   * When a new room created, the  dialog allows to choose different standard metadata   
-
 ![SPOD and metadata standard:](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MetadataDialog_1.png)
+  * The DCAT-AP metadata of SPOD platform, for example, allows to choose the dataset theme for the dataset classification according to  the Metadata Registry  (MDR)  data themes vocabulary
+![SPOD and metadata standard](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MetadataSPOD_2.png)
+* In addition, the metadata allows to choose the language of the dataset
+![SPOD and metadata standard](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MetadataSPODLan_3.png)
