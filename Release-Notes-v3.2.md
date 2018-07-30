@@ -30,7 +30,7 @@ All fixed issues are available on the Git Hub at following [link](https://github
 **Notes**
 (1) Upgrading to the new release (v.3.2) of the following platforms: spod.routetopa.eu, spod.databenc.it.
  * Updating SPOD app through Google Play
- * Clear browsing app of your Chrome app    (more details are available at https://support.google.com/chrome/answer/2392709?co=GENIE.Platform%3DAndroid&hl=en )
+ * Clear browsing app of your Chrome app    (more details are available at https://support.google.com/chrome/answer/2392709?co=GENIE.Platform%3DAndroid&hl=en)
  * Clear cache and  data of SPOD app
 
 ***
