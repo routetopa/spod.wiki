@@ -47,3 +47,8 @@ All fixed issues are available on the Git Hub at following [link](https://github
 ![SPOD and metadata standard](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MetadataSPOD_2.png)
 * In addition, the metadata allows to choose the language of the dataset
 ![SPOD and metadata standard](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MetadataSPODLan_3.png)
+* The Open Data portal allows to choose the language if the dataset is available in multiple languages
+![SPOD and CKAN](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CKAN_4.png)
+**Commentarium room with annotations**
+* In the cocreation room, the commentarium room is available  
+![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_5.png)
