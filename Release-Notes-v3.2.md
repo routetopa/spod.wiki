@@ -50,11 +50,9 @@ All fixed issues are available on the Git Hub at following [link](https://github
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_5.png)
   * The “Import  ” button allows to upload a document (any text or document ) (Only  the Owner (creator) of the room can edit/delete/upload)
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_6.png)
-  * All user can add comments  and annotations for the document and the  all comments will be visible on the right of the page: Highlight selected text (1) when creating a comment (2, 3)
+  * All user can add comments  and annotations for the document and the  all comments will be visible on the right of the page: Highlight selected text (see screnshot below (1)) when creating a comment (see screnshot below, (2, 3))
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_7.png)
-  * When navigating with the mouse on the text (1) , the  annotation is shown (2) on the right side of 
-the pages
+  * When navigating with the mouse on the text (see screnshot below (1)) , the  annotation is shown (see screnshot below (2)) on the right side of the pages
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_8.png)
-  * When navigating with the mouse on the text (1) , the  annotation is shown (2) on the right side of 
-the pages
+  * When navigating with the mouse on the text (see screnshot below (1)) , the  annotation is shown (see screnshot below (2)) on the right side of the pages
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_9.png)
