@@ -13,18 +13,19 @@ The Social Platform for Open Data (SPOD) allows easy discussions, effective co-c
 DCAT-AP, specification based on W3C’s Data Catalogue vocabulary, allows to describe metadata of datasets in Europe. This common metadata schema allows
      * Increase the discoverability of the open data 
      * Increase the re-use of the data
-     * Search across platforms with no difficulties of separate models or  different languages 
+     * Search across platforms with no difficulties of separate models or  different languages.
+ 
 The SPOD platform ([SPOD platform](http://spod.routetopa.eu/)) allows to choose the metadata standard (DCAT-AP-it or Dublin Core for now) in the cocreation rooms. In addition, SPOD platform allows to publish on the CKAN portal with DCAT-AP conform metadata.
+
+**Fixed Issues**
+
+All fixed issues are available on the Git Hub at following [link](https://github.com/routetopa/spod/milestone/17?closed=1).
 
 ***
 
   * SPOD Mobile app: SPOD app for Android is currently published and available on the Google Play Store, searching for content by  “SPOD Mobile” name
 (https://play.google.com/store/apps/details?id=eu.spod.isislab.spodapp&hl=en)
  
-
-**Fixed Issues**
-All fixed issues are available on the Git Hub at following [link](https://github.com/routetopa/spod/milestone/17?closed=1)
-
 
 **Notes**
 (1) Upgrading to the new release (v.3.2) of the following platforms: spod.routetopa.eu, spod.databenc.it.
