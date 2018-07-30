@@ -52,7 +52,5 @@ All fixed issues are available on the Git Hub at following [link](https://github
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_6.png)
   * All user can add comments  and annotations for the document and the  all comments will be visible on the right of the page: Highlight selected text (see screenshot below (1)) when creating a comment (see screenshot below, (2, 3))
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_7.png)
-  * When navigating with the mouse on the text (see screenshot below (1)) , the  annotation is shown (see screenshot below (2)) on the right side of the pages
-![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_8.png)
   * When navigating with the mouse on the text (see screenshot below (1)), the  annotation is shown (see screenshot below (2)) on the right side of the pages
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_9.png)
