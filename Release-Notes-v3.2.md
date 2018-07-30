@@ -1,6 +1,6 @@
 # SPOD "[Zibal](https://en.wikipedia.org/wiki/Zeta_Eridani)" (v. 3.2) 
 ### (July 31 2018)
-Our [Working Group](https://www.routetopa.eu/) is proud and happy to release the new version 3.2 of the Social Platform for Open Data (SPOD), the first one produced by the Working Group!. Our SPOD allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
+Our  <a href="https://www.routetopa.eu/" target="_blank">Working Group</a> is proud and happy to release the new version 3.2 of the Social Platform for Open Data (SPOD), the first one produced by the Working Group!. Our SPOD allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
 Among the most relevant new features of “Zibal” SPOD platform: 
 
 The Social Platform for Open Data (SPOD) allows easy discussions, effective co-creation and smooth social interactions around Open Data. 
