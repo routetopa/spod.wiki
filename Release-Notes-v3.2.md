@@ -25,9 +25,7 @@ All fixed issues are available on the Git Hub at following [link](https://github
 
   * SPOD Mobile app: SPOD app for Android is currently published and available on the Google Play Store, searching for content by  “SPOD Mobile” name
 (https://play.google.com/store/apps/details?id=eu.spod.isislab.spodapp&hl=en)
-* **Datalet**
-  * The link back to the datalet of a DKAN Open Data portal shows the dataUrl (Git Hub issue #363)  of the DKAN website
-  * Timeline and media slider dalatets show more descriptive fields in step 3 of the wizard of the Controllet. (GitHub issues #294, #360) 
+ 
 
 **Fixed Issues**
 All fixed issues are available on the Git Hub at following [link](https://github.com/routetopa/spod/milestone/17?closed=1)
@@ -40,25 +38,25 @@ All fixed issues are available on the Git Hub at following [link](https://github
  * Clear cache and  data of SPOD app
 
 **Some screenshots of the main features in “Zibal” (v.3.2) follow:**
-* SPOD and metadata standard: Choose the standard metadata (DCAT-AP or Common core)
+* **SPOD and metadata standard**: Choose the standard metadata (DCAT-AP or Common core)
   * When a new room created, the  dialog allows to choose different standard metadata   
 ![SPOD and metadata standard:](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MetadataDialog_1.png)
-  * The DCAT-AP metadata of SPOD platform, for example, allows to choose the dataset theme for the dataset classification according to  the Metadata Registry  (MDR)  data themes vocabulary
+  * The **DCAT-AP metadata** of SPOD platform, for example, allows to choose the dataset theme for the dataset classification according to  the Metadata Registry  (MDR)  data themes vocabulary
 ![SPOD and metadata standard](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MetadataSPOD_2.png)
-* In addition, the metadata allows to choose the language of the dataset
+  * In addition, the metadata allows to choose the language of the dataset
 ![SPOD and metadata standard](https://github.com/SPOD-Lab/Deployment/blob/master/Images/MetadataSPODLan_3.png)
-* The Open Data portal allows to choose the language if the dataset is available in multiple languages
+  * The Open Data portal allows to choose the language if the dataset is available in multiple languages
 ![SPOD and CKAN](https://github.com/SPOD-Lab/Deployment/blob/master/Images/CKAN_4.png)
-**Commentarium room with annotations**
-* In the cocreation room, the commentarium room is available  
+* **Commentarium room with annotations**
+  * In the cocreation room, the commentarium room is available  
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_5.png)
-* The  “Import  ” button allows to upload a document (any text or document ) (Only  the Owner (creator) of the room can edit/delete/upload)
+  * The “Import  ” button allows to upload a document (any text or document ) (Only  the Owner (creator) of the room can edit/delete/upload)
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_6.png)
-* All user can add comments  and annotations for the document and the  all comments will be visible on the right of the page: Highlight selected text (1) when creating a comment (2, 3)
+  * All user can add comments  and annotations for the document and the  all comments will be visible on the right of the page: Highlight selected text (1) when creating a comment (2, 3)
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_7.png)
-* When navigating with the mouse on the text (1) , the  annotation is shown (2) on the right side of 
+  * When navigating with the mouse on the text (1) , the  annotation is shown (2) on the right side of 
 the pages
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_8.png)
-* When navigating with the mouse on the text (1) , the  annotation is shown (2) on the right side of 
+  * When navigating with the mouse on the text (1) , the  annotation is shown (2) on the right side of 
 the pages
 ![Commentarium in SPOD ](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium_9.png)
