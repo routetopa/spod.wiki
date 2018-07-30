@@ -17,10 +17,6 @@ DCAT-AP, specification based on W3C’s Data Catalogue vocabulary, allows to des
      * Search across platforms with no difficulties of separate models or  different languages 
 The SPOD platform ([SPOD platform](http://spod.routetopa.eu/)) allows to choose the metadata standard (DCAT-AP-it or Dublin Core for now) in the cocreation rooms. In addition, SPOD platform allows to publish on the CKAN portal with DCAT-AP conform metadata.
 
-
-**Fixed main issues**
-All fixed issues are available on the Git Hub at following [link](https://github.com/routetopa/spod/issues?q=is%3Aissue+is%3Aclosed)
-
 ***
 
   * SPOD Mobile app: SPOD app for Android is currently published and available on the Google Play Store, searching for content by  “SPOD Mobile” name
@@ -36,6 +32,8 @@ All fixed issues are available on the Git Hub at following [link](https://github
  * Updating SPOD app through Google Play
  * Clear browsing app of your Chrome app    (more details are available at https://support.google.com/chrome/answer/2392709?co=GENIE.Platform%3DAndroid&hl=en )
  * Clear cache and  data of SPOD app
+
+***
 
 **Some screenshots of the main features in “Zibal” (v.3.2) follow:**
 * **SPOD and metadata standard**: Choose the standard metadata (DCAT-AP or Common core)
