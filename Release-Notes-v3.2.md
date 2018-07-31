@@ -7,9 +7,9 @@ The Social Platform for Open Data (SPOD) allows easy discussions, effective co-c
 
 ***
 ## Major features
-* "**Commentarium room**": a new type of Co-creation room.  A new feature has been introduced in the co-creation. Commentarium room allows the owner of the room to upload and modify a document, and adding comments; all invited users can only add annotations to the document (that is in read only) and it is possible to mark the text originally selected when user adds a comment. 
+* **Commentarium room**: a new type of Co-creation room.  A new feature has been introduced in the co-creation. Commentarium room allows the owner of the room to upload and modify a document, and adding comments; all invited users can only add annotations to the document (that is in read only) and it is possible to mark the text originally selected when user adds a comment. 
 
- * DCAT Application profile (**DCAT-AP**) for data portals in  Europe  has been introduced, in addition to the Dublin Core Metadata:
+ * **Multiple metadata profiles**: we have introduced now the possibility to use which metadata profile you want to use. We added DCAT application profile (DCAT-AP) besides Dublin Core Metadata. We will add new profiles as needed" . 
 DCAT-AP, specification based on W3C’s Data Catalogue vocabulary, allows to describe metadata of datasets in Europe. This common metadata schema allows
      * Increase the discoverability of the open data 
      * Increase the re-use of the data
