@@ -21,7 +21,7 @@ The Social Platform for Open Data (SPOD) allows easy discussions, effective co-c
   * A newly redesigned exporter  of an image for published datalets  with preset size for image post ideal for Facebook, 
  Twitter and Google+ or custom image sizes. 
  * Linking to the SPOD landing page (i.e. Datalet link): In SPOD, each published datalet offers its own link service allowing to share directly, on the social networks, the URL of the landing page  of a published SPOD datalet with additional information.
-* Chinese SPOD platform: SPOD platform  in the Chinese language for the project, that focuses on Mandarin-speaking communities and open government data usage in Taiwan,   led by Dr. Hsien-Lee Tseng, assistant professor of the Department of Public Administration and Management, National University of Tainan. The objectives are to have a ROUTE-TO-PA website translated to Mandarin Chinese and to publish more than one open datasets on TET platform.
-* A new service (i.e. CORS service) introduces an additional layer between the Controllet and any OPEN DATA portal to allow to visualize any dataset when CORS (Cross-Origin Resource Sharing) issues occur
+* **Chinese SPOD platform**: SPOD platform  in the Chinese language for the project, that focuses on Mandarin-speaking communities and open government data usage in Taiwan,   led by Dr. Hsien-Lee Tseng, assistant professor of the Department of Public Administration and Management, National University of Tainan. The objectives are to have a ROUTE-TO-PA website translated to Mandarin Chinese and to publish more than one open datasets on TET platform.
+* A new service (i.e. **CORS service**) introduces an additional layer between the Controllet and any OPEN DATA portal to allow to visualize any dataset when CORS (Cross-Origin Resource Sharing) issues occur
 
-
+# Controllet and new datalets:
