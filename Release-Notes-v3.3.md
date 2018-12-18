@@ -25,3 +25,4 @@ The Social Platform for Open Data (SPOD) allows easy discussions, effective co-c
 * A new service (i.e. **CORS service**) introduces an additional layer between the Controllet and any OPEN DATA portal to allow to visualize any dataset when CORS (Cross-Origin Resource Sharing) issues occur
 
 # Controllet and new datalets:
+![New datalets in the Controllet](https://github.com/SPOD-Lab/Deployment/blob/master/Images/Controllet-NewDatalets.png)
