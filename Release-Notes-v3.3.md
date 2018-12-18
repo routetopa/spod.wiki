@@ -7,11 +7,10 @@ The Social Platform for Open Data (SPOD) allows easy discussions, effective co-c
 
 ***
 ## Major features
-* **Commentarium room**:
-* **Deep2 **(DatalEt-Ecosystem Provide), that provides the list of all datalets and the visualization of each dataset, has been redesigned to improve high performance.
+* **Deep2** (DatalEt-Ecosystem Provide), that provides the list of all datalets and the visualization of each dataset, has been redesigned to improve high performance.
 
 * **Cocreation room**: 
   * A new User-friendly Interface in the Cocreation: 
     * Each cocreated  room shows more details, such as the description, the avatar of the owner of the room.
- In the main menu of the cocreation,  Member   shows  information such as the ownership of the room,  pending and accepted  invites for the cocreated room; Info  shows title and description of the room  
+    * In the main menu of the cocreation,  **Member ** shows  information such as the ownership of the room, pending and accepted  invites for the cocreated room; **Info** shows title and description of the room  
 * The form in the Cocreation introduces types of roles (the ownership and user rules): the ownership of the room can create, modify the form; all other users can add only new rows to the questionnaire.
