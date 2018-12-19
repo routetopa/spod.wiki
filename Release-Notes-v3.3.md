@@ -29,3 +29,8 @@ The Social Platform for Open Data (SPOD) allows easy discussions, effective co-c
 
 <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Controllet-NewDatalets.png" width="200" height="300">
 
+## Controllet: each datalet provides additional data:
+* Datalet Link is the web page with datalet and additional information
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/WebPage-2.png" width="200" height="200">
+ * Exporter service allows to customize images sizes for social networks. Select a size preset or input your custom dimensions to share an image post. Follow the recommended image dimensions for your favourite social network.
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Exporter-3.png" width="200" height="500">
