@@ -37,3 +37,20 @@ The Social Platform for Open Data (SPOD) allows easy discussions, effective co-c
  * Exporter service allows to customize images sizes for social networks. Select a size preset or input your custom dimensions to share an image post. Follow the recommended image dimensions for your favourite social network.
 
 <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Exporter-3.png" width="200" height="500">
+
+ * A dalatet of SPOD: Input your custom dimension 
+
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Exporter-4.png" width="200" height="200">
+
+## Commentarium room: roles, tags
+ * The roles have been introduced (the owner of the shared document and annotators)and the owner of the commentarium can add  new tags 
+
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium-1.png" width="200" height="200">
+
+ * When a comment is added to the document, tags are available by  typing the “#” character to see all tags
+
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium-2.png" width="200" height="200">
+
+ * Any user can see each comment with added tag
+
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium-3.png" width="200" height="200">
