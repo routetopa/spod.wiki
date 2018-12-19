@@ -1,4 +1,4 @@
-# SPOD "[Zosma](https://en.wikipedia.org/wiki/Zeta_Eridani)" (v. 3.3) 
+# SPOD "[Zosma](https://en.wikipedia.org/wiki/Delta_Leonis)" (v. 3.3) 
 ### (December 18 2018)
 Our  <a href="https://www.routetopa.eu/" target="_blank">Working Group</a> is proud and happy to release the new version 3.3 of the Social Platform for Open Data (SPOD), the first one produced by the Working Group!. Our SPOD allows easy discussions, effective co-creation and smooth social interactions around Open Data. <br>
 Among the most relevant new features of “Zosma” SPOD platform: 
