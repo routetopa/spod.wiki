@@ -54,3 +54,17 @@ The Social Platform for Open Data (SPOD) allows easy discussions, effective co-c
  * Any user can see each comment with added tag
 
 <img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium-3.png" width="200" height="200">
+
+## Cocreation room: a new User-friendly Interface  
+ * Title, description and the avatar for each cocreated room.
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Cocreation-1.jpg" width="200" height="200">
+
+ * In the main menu of the cocreation,  Member  and Info show user friendly  information
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Cocreation-2.png" width="200" height="200">
+
+ * The new User Interface to create  a new room
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Cocreation-3.png" width="200" height="200">
+
+# The Controllet faces up the following CORS violation error
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/CORS-Service.png" width="200" height="200">
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Corse-2.png" width="200" height="200">
