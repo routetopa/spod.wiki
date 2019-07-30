@@ -13,50 +13,22 @@ The Social Platform for Open Data (SPOD) allows easy discussions, effective co-c
     * In the Cocreation data room, the “Quality Check” new button allows data cleansing and data monitoring. 
     * The quality assessment has the objective to help the user in identifying heterogeneous columns - for instance, a column which contains all numbers except a small number of textual information.  
     * The privacy assessment aims to help the user in identifying privacy breaches within the dataset (i.e. person name and surname, e-mail, IBANs, telephone numbers).
-* Controllet  is enhanced  by  a step-by-step  quick guide: 
+* **Controllet  **is enhanced  by  a step-by-step  quick guide: 
   *A quick tour, in each step of the Controllet, highlights the main features.
 
 
-## Controllet and new datalets:
+## Quality and Privacy checks in the Cocreation data room
+* The “Column/Cell” tab recaps Type, Metatype, Privacy and Typo.  On the left there (see screenshot below (1)) is the evaluated dataset. 
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/00_QualityCheck.png">
 
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Controllet-NewDatalets.png" width="200" height="300">
+* On the right, there is the interactive survey of all the detected problems. (See screenshot below (2))
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/01_QualityCheck.png" >
 
-## Controllet: each datalet provides additional data:
-* Datalet Link is the web page with datalet and additional information
+* An example when a user clicks in the “type” section and if the problem occurs, the cell highlights with details and suggestions for any correction (see Details in popup).  The schema tab shows structural privacy breaches (such as email, phone, mobile phone, name surname and address).
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/02_QualityCheck.png">
 
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/WebPage-2.png" width="200" height="200">
 
- * Exporter service allows to customize images sizes for social networks. Select a size preset or input your custom dimensions to share an image post. Follow the recommended image dimensions for your favourite social network.
+## Controllet: A quick step-by-step guided Controllet tour 
+* A user-friendly quickly guide allows you to guide the user with the main features in each step of the Controllet. Clicking on the  ? button to start the quick tour.
+<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/04_GuideControllet.png">
 
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Exporter-3.png" width="200" height="500">
-
- * A dalatet of SPOD: Input your custom dimension 
-
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Exporter-4.png" width="200" height="200">
-
-## Commentarium room: roles, tags
- * The roles have been introduced (the owner of the shared document and annotators)and the owner of the commentarium can add  new tags 
-
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium-1.png" width="200" height="200">
-
- * When a comment is added to the document, tags are available by  typing the “#” character to see all tags
-
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium-2.png" width="200" height="200">
-
- * Any user can see each comment with added tag
-
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Commentarium-3.png" width="200" height="200">
-
-## Cocreation room: a new User-friendly Interface  
- * Title, description and the avatar for each cocreated room.
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Cocreation-1.jpg" width="200" height="200">
-
- * In the main menu of the cocreation,  Member  and Info show user friendly  information
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Cocreation-2.png" width="200" height="200">
-
- * The new User Interface to create  a new room
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Cocreation-3.png" width="200" height="200">
-
-# The Controllet faces up the following CORS violation error
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/CORS-Service.png" width="200" height="200">
-<img src="https://github.com/SPOD-Lab/Deployment/blob/master/Images/Corse-2.png" width="200" height="200">
