@@ -42,6 +42,8 @@
     * [3.0/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v3.0)
     * [3.1/SPOD](https://github.com/routetopa/spod/wiki/Release-Notes-v3.1)
     * [3.2/Zibal](https://github.com/routetopa/spod/wiki/Release-Notes-v3.2)
+    * [3.3/Zosma](https://github.com/routetopa/spod/wiki/Release-Notes-v3.3)
+    * [3.4/Raffaele](https://github.com/routetopa/spod/wiki/Release-Notes-v3.4)
 
 
  * [Manuals](https://github.com/routetopa/spod/wiki/Manuals)
